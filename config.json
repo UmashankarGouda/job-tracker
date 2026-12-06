@@ -9,7 +9,7 @@
       ],
       "pages_per_query": 1,
       "title_include": ["software dev(elopment)? engineer", "\\bSDE\\b"],
-      "title_exclude": ["\\bIII\\b", "\\bIV\\b", "\\bSr\\.?\\b", "senior", "principal", "manager", "\\blead\\b", "staff"]
+      "title_exclude": ["\\bIII\\b", "\\bIV\\b", "\\bSr\\.?\\b", "senior", "principal", "manager", "\\blead\\b", "staff","\\bII\\b"]
     },
     "fresher": {
       "enabled": true,
@@ -30,7 +30,7 @@
     "locations": ["India"],
     "sde": {
       "searches": [
-        { "q": "software engineer", "target_level": ["EARLY", "MID"] },
+        { "q": "software engineer", "target_level": ["EARLY"] },
         { "q": "software engineer", "target_level": ["INTERN_AND_APPRENTICE"] }
       ],
       "pages_per_search": 3,
