@@ -1,6 +1,810 @@
 {
  "amazon": {
   "failures": 0,
+  "open": [
+   {
+    "id": "10615646",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "November 27, 2026",
+    "title": "Software Development Engineer, Finance Technology",
+    "url": "https://www.amazon.jobs/en/jobs/10615646/software-development-engineer-finance-technology"
+   },
+   {
+    "id": "10610382",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 23, 2026",
+    "title": "Software Development Engineer , PaySec, StoreSec",
+    "url": "https://www.amazon.jobs/en/jobs/10610382/software-development-engineer-paysec-storesec"
+   },
+   {
+    "id": "10610616",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "November 20, 2026",
+    "title": "Software Development Engineer",
+    "url": "https://www.amazon.jobs/en/jobs/10610616/software-development-engineer"
+   },
+   {
+    "id": "10621187",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  4, 2026",
+    "title": "Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra)",
+    "url": "https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra"
+   },
+   {
+    "id": "10606051",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 18, 2026",
+    "title": "Software Development Engineer, ASA",
+    "url": "https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa"
+   },
+   {
+    "id": "10607570",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 18, 2026",
+    "title": "Software Development Engineer, Last Mile Platform Services, SDE",
+    "url": "https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde"
+   },
+   {
+    "id": "10607822",
+    "kind": "SDE",
+    "level": "",
+    "location": "Gurugram, Haryana, IND",
+    "posted": "November 18, 2026",
+    "title": "Software Development Engineer, Last Mile Platform Services, SDE",
+    "url": "https://www.amazon.jobs/en/jobs/10607822/software-development-engineer-last-mile-platform-services-sde"
+   },
+   {
+    "id": "10605092",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 13, 2026",
+    "title": "Software Development Engineer, SW-Device OS",
+    "url": "https://www.amazon.jobs/en/jobs/10605092/software-development-engineer-sw-device-os"
+   },
+   {
+    "id": "10602542",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "November 11, 2026",
+    "title": "Software Development Engineer, Customer Experience and Business Trends",
+    "url": "https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends"
+   },
+   {
+    "id": "10616535",
+    "kind": "SDE",
+    "level": "",
+    "location": "Gurugram, Haryana, IND",
+    "posted": "November 30, 2026",
+    "title": "Software Development Engineer - Contractor, RoW SC Tech",
+    "url": "https://www.amazon.jobs/en/jobs/10616535/software-development-engineer-contractor-row-sc-tech"
+   },
+   {
+    "id": "10600480",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  2, 2026",
+    "title": "Software Development Engineer, Just Walk Out",
+    "url": "https://www.amazon.jobs/en/jobs/10600480/software-development-engineer-just-walk-out"
+   },
+   {
+    "id": "10618395",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  1, 2026",
+    "title": "Software Development Engineer, FinTech General Ledger",
+    "url": "https://www.amazon.jobs/en/jobs/10618395/software-development-engineer-fintech-general-ledger"
+   },
+   {
+    "id": "10601865",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  2, 2026",
+    "title": "Software Development Engineer, ESI",
+    "url": "https://www.amazon.jobs/en/jobs/10601865/software-development-engineer-esi"
+   },
+   {
+    "id": "10596459",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November  4, 2026",
+    "title": "Software Development Engineer, Alexa Connectivity Devices",
+    "url": "https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices"
+   },
+   {
+    "id": "10605712",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 16, 2026",
+    "title": "Software Development Engineer, Amazon Business India",
+    "url": "https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india"
+   },
+   {
+    "id": "10603992",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 13, 2026",
+    "title": "Software Development Engineer, IN Amazon Business",
+    "url": "https://www.amazon.jobs/en/jobs/10603992/software-development-engineer-in-amazon-business"
+   },
+   {
+    "id": "10593656",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "October 30, 2026",
+    "title": "Software Development Engineer",
+    "url": "https://www.amazon.jobs/en/jobs/10593656/software-development-engineer"
+   },
+   {
+    "id": "10602100",
+    "kind": "SDE",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "November 17, 2026",
+    "title": "Software Development Engineer - Agentic Data Infrastructure, Partner Data And Analytics",
+    "url": "https://www.amazon.jobs/en/jobs/10602100/software-development-engineer-agentic-data-infrastructure-partner-data-and-analytics"
+   },
+   {
+    "id": "10596193",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  2, 2026",
+    "title": "Software Development Engineer, Buyer Fraud Prevention",
+    "url": "https://www.amazon.jobs/en/jobs/10596193/software-development-engineer-buyer-fraud-prevention"
+   },
+   {
+    "id": "10593781",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "November 11, 2026",
+    "title": "Software Development Engineer, ESI",
+    "url": "https://www.amazon.jobs/en/jobs/10593781/software-development-engineer-esi"
+   },
+   {
+    "id": "10592247",
+    "kind": "SDE",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "October 29, 2026",
+    "title": "Software Development Engineer, Alexa Connections",
+    "url": "https://www.amazon.jobs/en/jobs/10592247/software-development-engineer-alexa-connections"
+   },
+   {
+    "id": "10597850",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "November  5, 2026",
+    "title": "Software Development Engineer, DSP Tech",
+    "url": "https://www.amazon.jobs/en/jobs/10597850/software-development-engineer-dsp-tech"
+   },
+   {
+    "id": "10590891",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "October 28, 2026",
+    "title": "Software Development Engineer, Amazon Regulatory and Trade Services (ARTS Tech)",
+    "url": "https://www.amazon.jobs/en/jobs/10590891/software-development-engineer-amazon-regulatory-and-trade-services-arts-tech"
+   },
+   {
+    "id": "10589519",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "October 27, 2026",
+    "title": "Software Development Engineer - Connectivity, Emerging Device Software",
+    "url": "https://www.amazon.jobs/en/jobs/10589519/software-development-engineer-connectivity-emerging-device-software"
+   },
+   {
+    "id": "10592583",
+    "kind": "SDE",
+    "level": "",
+    "location": "Gurugram, Haryana, IND",
+    "posted": "November  5, 2026",
+    "title": "Software Development Engineer, Trust Sensitive & Content Intelligence",
+    "url": "https://www.amazon.jobs/en/jobs/10592583/software-development-engineer-trust-sensitive-content-intelligence"
+   },
+   {
+    "id": "10612911",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 24, 2026",
+    "title": "Software Development Engineer, Finance Technology, FinTech TAX",
+    "url": "https://www.amazon.jobs/en/jobs/10612911/software-development-engineer-finance-technology-fintech-tax"
+   },
+   {
+    "id": "10590907",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November  3, 2026",
+    "title": "Software Development Engineer, RBS Tech",
+    "url": "https://www.amazon.jobs/en/jobs/10590907/software-development-engineer-rbs-tech"
+   },
+   {
+    "id": "10586505",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November  3, 2026",
+    "title": "Software Development Engineer, Alexa LLM Inference, Capacity, & Efficiency",
+    "url": "https://www.amazon.jobs/en/jobs/10586505/software-development-engineer-alexa-llm-inference-capacity-efficiency"
+   },
+   {
+    "id": "10587759",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "October 23, 2026",
+    "title": "Software Development Engineer, Amazon Photos",
+    "url": "https://www.amazon.jobs/en/jobs/10587759/software-development-engineer-amazon-photos"
+   },
+   {
+    "id": "10590909",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 10, 2026",
+    "title": "Software Development Engineer, RBS Tech",
+    "url": "https://www.amazon.jobs/en/jobs/10590909/software-development-engineer-rbs-tech"
+   },
+   {
+    "id": "10580361",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "October 23, 2026",
+    "title": "Software Development Engineer, Prime Video Experience Tech",
+    "url": "https://www.amazon.jobs/en/jobs/10580361/software-development-engineer-prime-video-experience-tech"
+   },
+   {
+    "id": "10580008",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "October 15, 2026",
+    "title": "Software Development Engineer I",
+    "url": "https://www.amazon.jobs/en/jobs/10580008/software-development-engineer-i"
+   },
+   {
+    "id": "10580010",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "October 15, 2026",
+    "title": "Software Development Engineer I FTC",
+    "url": "https://www.amazon.jobs/en/jobs/10580010/software-development-engineer-i-ftc"
+   },
+   {
+    "id": "10620761",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  4, 2026",
+    "title": "Data Engineer I, ISS Central Science and Analytics",
+    "url": "https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics"
+   },
+   {
+    "id": "10620780",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  4, 2026",
+    "title": "Transportation Representative, Transportation Representative",
+    "url": "https://www.amazon.jobs/en/jobs/10620780/transportation-representative-transportation-representative"
+   },
+   {
+    "id": "10620866",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-IT, PSME ABBO Verification Operations-Variable",
+    "url": "https://www.amazon.jobs/en/jobs/10620866/investigation-specialist-it-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10620865",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-IT, PSME ABBO Verification Operations-Variable",
+    "url": "https://www.amazon.jobs/en/jobs/10620865/investigation-specialist-it-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10620864",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-IT, PSME ABBO Verification Operations-Variable",
+    "url": "https://www.amazon.jobs/en/jobs/10620864/investigation-specialist-it-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10617494",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  1, 2026",
+    "title": "Investigation Specialist, AbbizOps",
+    "url": "https://www.amazon.jobs/en/jobs/10617494/investigation-specialist-abbizops"
+   },
+   {
+    "id": "10620863",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-IT, PSME ABBO Verification Operations-Variable",
+    "url": "https://www.amazon.jobs/en/jobs/10620863/investigation-specialist-it-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10620861",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-ES, PSME ABBO Verification Operations-Variable",
+    "url": "https://www.amazon.jobs/en/jobs/10620861/investigation-specialist-es-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10620860",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-ES, PSME ABBO Verification Operations-Variable",
+    "url": "https://www.amazon.jobs/en/jobs/10620860/investigation-specialist-es-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10620858",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
+    "url": "https://www.amazon.jobs/en/jobs/10620858/investigation-specialist-de-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10620857",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
+    "url": "https://www.amazon.jobs/en/jobs/10620857/investigation-specialist-de-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10620854",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
+    "url": "https://www.amazon.jobs/en/jobs/10620854/investigation-specialist-de-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10620853",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
+    "url": "https://www.amazon.jobs/en/jobs/10620853/investigation-specialist-de-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10620852",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
+    "url": "https://www.amazon.jobs/en/jobs/10620852/investigation-specialist-de-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10620851",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
+    "url": "https://www.amazon.jobs/en/jobs/10620851/investigation-specialist-de-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10620856",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
+    "url": "https://www.amazon.jobs/en/jobs/10620856/investigation-specialist-de-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10620850",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)",
+    "url": "https://www.amazon.jobs/en/jobs/10620850/investigation-specialist-fr-amazon-business-biz-operations-abbizops"
+   },
+   {
+    "id": "10620849",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)",
+    "url": "https://www.amazon.jobs/en/jobs/10620849/investigation-specialist-fr-amazon-business-biz-operations-abbizops"
+   },
+   {
+    "id": "10620855",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
+    "url": "https://www.amazon.jobs/en/jobs/10620855/investigation-specialist-de-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10620874",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  4, 2026",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
+    "url": "https://www.amazon.jobs/en/jobs/10620874/investigation-specialist-de-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10620798",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Mumbai, Maharashtra, IND",
+    "posted": "December  4, 2026",
+    "title": "SPS Associate, SPS",
+    "url": "https://www.amazon.jobs/en/jobs/10620798/sps-associate-sps"
+   },
+   {
+    "id": "10620797",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Kolkata, West Bengal, IND",
+    "posted": "December  4, 2026",
+    "title": "SPS Associate, SPS",
+    "url": "https://www.amazon.jobs/en/jobs/10620797/sps-associate-sps"
+   },
+   {
+    "id": "10616350",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "November 30, 2026",
+    "title": "Transportation Specialist, EU Fleet",
+    "url": "https://www.amazon.jobs/en/jobs/10616350/transportation-specialist-eu-fleet"
+   },
+   {
+    "id": "10616239",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 30, 2026",
+    "title": "Investigation Specialist - EN (KYC)",
+    "url": "https://www.amazon.jobs/en/jobs/10616239/investigation-specialist-en-kyc"
+   },
+   {
+    "id": "10617616",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December  1, 2026",
+    "title": "Associate, Quality Services",
+    "url": "https://www.amazon.jobs/en/jobs/10617616/associate-quality-services"
+   },
+   {
+    "id": "10617513",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December  1, 2026",
+    "title": "Associate, Quality Services",
+    "url": "https://www.amazon.jobs/en/jobs/10617513/associate-quality-services"
+   },
+   {
+    "id": "10621403",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  4, 2026",
+    "title": "VOD-LC Specialist, Amazon Flex, Voice Of Driver – Listening Channels",
+    "url": "https://www.amazon.jobs/en/jobs/10621403/vod-lc-specialist-amazon-flex-voice-of-driver-listening-channels"
+   },
+   {
+    "id": "10615801",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Mumbai, Maharashtra, IND",
+    "posted": "November 27, 2026",
+    "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
+    "url": "https://www.amazon.jobs/en/jobs/10615801/data-center-logistics-specialist-data-center-logistics-specialist"
+   },
+   {
+    "id": "10618731",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Kanpur, Uttar Pradesh, IND",
+    "posted": "December  2, 2026",
+    "title": "CTL- AMZL, CTL- AMZL",
+    "url": "https://www.amazon.jobs/en/jobs/10618731/ctl-amzl-ctl-amzl"
+   },
+   {
+    "id": "10617514",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December  1, 2026",
+    "title": "Associate, Quality Services",
+    "url": "https://www.amazon.jobs/en/jobs/10617514/associate-quality-services"
+   },
+   {
+    "id": "10620601",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  3, 2026",
+    "title": "German AI Benchmarking Specialist, SP Support , International Seller Growth",
+    "url": "https://www.amazon.jobs/en/jobs/10620601/german-ai-benchmarking-specialist-sp-support-international-seller-growth"
+   },
+   {
+    "id": "10617505",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December  1, 2026",
+    "title": "Associate, Quality Services, Address Intelligence and Experience (AIX)",
+    "url": "https://www.amazon.jobs/en/jobs/10617505/associate-quality-services-address-intelligence-and-experience-aix"
+   },
+   {
+    "id": "10618692",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  2, 2026",
+    "title": "Transportation Specialist, India Transport Execution",
+    "url": "https://www.amazon.jobs/en/jobs/10618692/transportation-specialist-india-transport-execution"
+   },
+   {
+    "id": "10615143",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Mumbai, Maharashtra, IND",
+    "posted": "November 26, 2026",
+    "title": "Data Center Technician, Data Center Operations (DCO)",
+    "url": "https://www.amazon.jobs/en/jobs/10615143/data-center-technician-data-center-operations-dco"
+   },
+   {
+    "id": "10616345",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Mumbai, Maharashtra, IND",
+    "posted": "November 30, 2026",
+    "title": "Operations Executive, External Fulfillment",
+    "url": "https://www.amazon.jobs/en/jobs/10616345/operations-executive-external-fulfillment"
+   },
+   {
+    "id": "10620351",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  3, 2026",
+    "title": "Content Editor, CS4 (Customer Service Stores Solutions) Content",
+    "url": "https://www.amazon.jobs/en/jobs/10620351/content-editor-cs4-customer-service-stores-solutions-content"
+   },
+   {
+    "id": "10618216",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  1, 2026",
+    "title": "Applied Scientist I, Print On Demand Science",
+    "url": "https://www.amazon.jobs/en/jobs/10618216/applied-scientist-i-print-on-demand-science"
+   },
+   {
+    "id": "10618215",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  1, 2026",
+    "title": "Applied Scientist, Print On Demand Science",
+    "url": "https://www.amazon.jobs/en/jobs/10618215/applied-scientist-print-on-demand-science"
+   },
+   {
+    "id": "10615630",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 27, 2026",
+    "title": "Business Analyst, WHS Data",
+    "url": "https://www.amazon.jobs/en/jobs/10615630/business-analyst-whs-data"
+   },
+   {
+    "id": "10615279",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "November 26, 2026",
+    "title": "Transportation Specialist, India Transport Execution",
+    "url": "https://www.amazon.jobs/en/jobs/10615279/transportation-specialist-india-transport-execution"
+   },
+   {
+    "id": "10612553",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 24, 2026",
+    "title": "SPS Associate, SPS",
+    "url": "https://www.amazon.jobs/en/jobs/10612553/sps-associate-sps"
+   },
+   {
+    "id": "10617622",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Karnataka, IND",
+    "posted": "December  1, 2026",
+    "title": "CST Operations Executive, IN External Fulfillment",
+    "url": "https://www.amazon.jobs/en/jobs/10617622/cst-operations-executive-in-external-fulfillment"
+   },
+   {
+    "id": "10614693",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  2, 2026",
+    "title": "Risk Specialist I, AWS Payments and Fraud Prevention",
+    "url": "https://www.amazon.jobs/en/jobs/10614693/risk-specialist-i-aws-payments-and-fraud-prevention"
+   },
+   {
+    "id": "10617968",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  1, 2026",
+    "title": "Digital Content Associate, Amazon Music",
+    "url": "https://www.amazon.jobs/en/jobs/10617968/digital-content-associate-amazon-music"
+   },
+   {
+    "id": "10618700",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Gurugram, Haryana, IND",
+    "posted": "December  2, 2026",
+    "title": "Account Management executive - DSP , DSP Program Team",
+    "url": "https://www.amazon.jobs/en/jobs/10618700/account-management-executive-dsp-dsp-program-team"
+   },
+   {
+    "id": "10611191",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 23, 2026",
+    "title": "Sourcing Recruiter, Amazon University Talent Acquisition",
+    "url": "https://www.amazon.jobs/en/jobs/10611191/sourcing-recruiter-amazon-university-talent-acquisition"
+   },
+   {
+    "id": "10618655",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  2, 2026",
+    "title": "Financial Analyst, GFS FP&A",
+    "url": "https://www.amazon.jobs/en/jobs/10618655/financial-analyst-gfs-fp-a"
+   },
+   {
+    "id": "10615347",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 26, 2026",
+    "title": "Simulation Engineer",
+    "url": "https://www.amazon.jobs/en/jobs/10615347/simulation-engineer"
+   },
+   {
+    "id": "10611128",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 25, 2026",
+    "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
+    "url": "https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition"
+   },
+   {
+    "id": "10611254",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "November 23, 2026",
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10611254/associate-ml-data-operations-go-ai-operations"
+   },
+   {
+    "id": "10611291",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "November 23, 2026",
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10611291/associate-ml-data-operations-go-ai-operations"
+   },
+   {
+    "id": "10611253",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "November 23, 2026",
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10611253/associate-ml-data-operations-go-ai-operations"
+   },
+   {
+    "id": "10618778",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  2, 2026",
+    "title": "Transportation Representative",
+    "url": "https://www.amazon.jobs/en/jobs/10618778/transportation-representative"
+   },
+   {
+    "id": "10618777",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  2, 2026",
+    "title": "Transportation Representative",
+    "url": "https://www.amazon.jobs/en/jobs/10618777/transportation-representative"
+   },
+   {
+    "id": "10615185",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Guwahati, Assam, IND",
+    "posted": "November 26, 2026",
+    "title": "CTL-EDSP, AMZL",
+    "url": "https://www.amazon.jobs/en/jobs/10615185/ctl-edsp-amzl"
+   },
+   {
+    "id": "10616638",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "November 30, 2026",
+    "title": "Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility",
+    "url": "https://www.amazon.jobs/en/jobs/10616638/testing-associate-accessibility-trust-privacy-accessibility-accessibility"
+   }
+  ],
+  "open_updated": "2026-12-06 08:35 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -670,6 +1474,108 @@
  },
  "google": {
   "failures": 0,
+  "open": [
+   {
+    "id": "82556746068828870",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "",
+    "title": "Web Solutions Engineer I, YouTube",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/82556746068828870-web-solutions-engineer-i-youtube"
+   },
+   {
+    "id": "90911900568560326",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Gurugram, Haryana, India",
+    "posted": "",
+    "title": "Account Strategist, Google Customer Solutions",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/90911900568560326-account-strategist-google-customer-solutions"
+   },
+   {
+    "id": "80720527290704582",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Gurugram, Haryana, India",
+    "posted": "",
+    "title": "Search and PMAX Specialist, LCS India",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/80720527290704582-search-and-pmax-specialist-lcs-india"
+   },
+   {
+    "id": "133022797554164422",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Gurugram, Haryana, India",
+    "posted": "",
+    "title": "Sales Specialist, Accelerated Growth Team, Google Customer Solution",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/133022797554164422-sales-specialist-accelerated-growth-team-google-customer-solution"
+   },
+   {
+    "id": "111448128854336198",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Pune, Maharashtra, India",
+    "posted": "",
+    "title": "Data Engineer",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/111448128854336198-data-engineer"
+   },
+   {
+    "id": "105262628623786694",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Mumbai, Maharashtra, India",
+    "posted": "",
+    "title": "Data Center Facilities Technician I, Electrical",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/105262628623786694-data-center-facilities-technician-i-electrical"
+   },
+   {
+    "id": "107032842344506054",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Mumbai, Maharashtra, India",
+    "posted": "",
+    "title": "Data Center Facilities Technician, Controls",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/107032842344506054-data-center-facilities-technician-controls"
+   },
+   {
+    "id": "93068632354890438",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Mumbai, Maharashtra, India",
+    "posted": "",
+    "title": "Data Center Facilities Technician, Electrical",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/93068632354890438-data-center-facilities-technician-electrical"
+   },
+   {
+    "id": "96475915810153158",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "",
+    "title": "Data Engineer",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
+   },
+   {
+    "id": "108715629858431686",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Gurgaon, Haryana, India",
+    "posted": "",
+    "title": "Cloud Engineer, Data and AI",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai"
+   },
+   {
+    "id": "124359162665542342",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Mumbai, Maharashtra, India",
+    "posted": "",
+    "title": "Data Center Technician, Server Operation",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/124359162665542342-data-center-technician-server-operation"
+   }
+  ],
+  "open_updated": "2026-12-06 08:35 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -772,5 +1678,6 @@
    }
   }
  },
+ "jobs_page_announced": true,
  "last_checked_day": "2026-12-06"
 }
