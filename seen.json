@@ -1,0 +1,776 @@
+{
+ "amazon": {
+  "failures": 0,
+  "seeded": [
+   "SDE",
+   "Fresher"
+  ],
+  "seen": {
+   "10577073": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Dev Engineer II"
+   },
+   "10580008": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer I"
+   },
+   "10580010": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer I FTC"
+   },
+   "10580066": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Amazon FinAuto - Travel & Events"
+   },
+   "10580072": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Amazon FinAuto - Travel & Events"
+   },
+   "10580361": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Prime Video Experience Tech"
+   },
+   "10585995": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Prime Benefits"
+   },
+   "10586505": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Alexa LLM Inference, Capacity, & Efficiency"
+   },
+   "10587759": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Amazon Photos"
+   },
+   "10588111": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Dev Engineer II, Amazon Business"
+   },
+   "10589519": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer - Connectivity, Emerging Device Software"
+   },
+   "10590891": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Amazon Regulatory and Trade Services (ARTS Tech)"
+   },
+   "10590907": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, RBS Tech"
+   },
+   "10590909": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, RBS Tech"
+   },
+   "10592247": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Alexa Connections"
+   },
+   "10592289": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, AFT Sortation, AFT Mansort"
+   },
+   "10592583": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Trust Sensitive & Content Intelligence"
+   },
+   "10593656": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer"
+   },
+   "10593781": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, ESI"
+   },
+   "10594146": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Dev Engineer II, Minerva"
+   },
+   "10594189": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II , Amazon Pay"
+   },
+   "10594535": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, AFT Flow, AFT OB&Flow"
+   },
+   "10596193": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Buyer Fraud Prevention"
+   },
+   "10596459": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Alexa Connectivity Devices"
+   },
+   "10596460": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Alexa Connectivity Devices"
+   },
+   "10596462": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Alexa Connectivity Devices"
+   },
+   "10596464": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Alexa Connectivity Devices"
+   },
+   "10597850": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, DSP Tech"
+   },
+   "10598131": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Dev Engineer II, Alexa AI - Personalization and Delivery Experiences"
+   },
+   "10598377": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Last Mile"
+   },
+   "10600480": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Just Walk Out"
+   },
+   "10601865": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, ESI"
+   },
+   "10602100": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer - Agentic Data Infrastructure, Partner Data And Analytics"
+   },
+   "10602542": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Customer Experience and Business Trends"
+   },
+   "10603086": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Dev Engineer II, Alexa AI"
+   },
+   "10603415": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Alexa 3P Experiences, Alexa 3P Experiences"
+   },
+   "10603674": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Amazon Music International Tech"
+   },
+   "10603987": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Amazon Now (Tez)"
+   },
+   "10603992": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, IN Amazon Business"
+   },
+   "10605092": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, SW-Device OS"
+   },
+   "10605152": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, EU Off-Amazon Selection, EU International Technologies (EU INTech)"
+   },
+   "10605712": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Amazon Business India"
+   },
+   "10606051": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, ASA"
+   },
+   "10607545": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Dev Engineer II , Last Mile Delivery Prdct&Tech"
+   },
+   "10607560": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Prime Video Sports"
+   },
+   "10607570": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Last Mile Platform Services, SDE"
+   },
+   "10607819": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Edge Intelli"
+   },
+   "10607822": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Last Mile Platform Services, SDE"
+   },
+   "10608163": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Account Compliance Tech"
+   },
+   "10608894": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "SDE II , AWS IoT Fleet Management"
+   },
+   "10609444": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Sales Abuse Prevention"
+   },
+   "10610382": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer , PaySec, StoreSec"
+   },
+   "10610616": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer"
+   },
+   "10611128": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Dev Engineer I, Amazon University Talent Acquisition"
+   },
+   "10611191": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Sourcing Recruiter, Amazon University Talent Acquisition"
+   },
+   "10611253": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Associate, ML Data Operations, GO-AI Operations"
+   },
+   "10611254": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Associate, ML Data Operations, GO-AI Operations"
+   },
+   "10611291": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Associate, ML Data Operations, GO-AI Operations"
+   },
+   "10611676": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, ICON"
+   },
+   "10612553": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "SPS Associate, SPS"
+   },
+   "10612630": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II- (Android/ios), Last Mile Platform Services, SDE"
+   },
+   "10612719": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "SDE II, Seller Fulfillment Technology (International FBA Team)"
+   },
+   "10612729": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "SDE II, Seller Fulfillment Technology (International FBA Team)"
+   },
+   "10612742": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "SDE II, Seller Fulfillment Technology (International FBA Team)"
+   },
+   "10612911": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Finance Technology, FinTech TAX"
+   },
+   "10613545": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II"
+   },
+   "10614382": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II"
+   },
+   "10614693": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Risk Specialist I, AWS Payments and Fraud Prevention"
+   },
+   "10615108": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Prime Benefits"
+   },
+   "10615143": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Data Center Technician, Data Center Operations (DCO)"
+   },
+   "10615185": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "CTL-EDSP, AMZL"
+   },
+   "10615279": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Transportation Specialist, India Transport Execution"
+   },
+   "10615347": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Simulation Engineer"
+   },
+   "10615630": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Business Analyst, WHS Data"
+   },
+   "10615646": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Finance Technology"
+   },
+   "10615801": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Data Center Logistics Specialist, Data Center Logistics Specialist"
+   },
+   "10616239": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist - EN (KYC)"
+   },
+   "10616301": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Dev Engineer II, Amazon International Seller Services"
+   },
+   "10616345": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Operations Executive, External Fulfillment"
+   },
+   "10616350": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Transportation Specialist, EU Fleet"
+   },
+   "10616535": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer - Contractor, RoW SC Tech"
+   },
+   "10616638": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility"
+   },
+   "10617178": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, FinTech"
+   },
+   "10617494": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist, AbbizOps"
+   },
+   "10617505": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Associate, Quality Services, Address Intelligence and Experience (AIX)"
+   },
+   "10617513": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Associate, Quality Services"
+   },
+   "10617514": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Associate, Quality Services"
+   },
+   "10617521": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, AB ESI"
+   },
+   "10617616": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Associate, Quality Services"
+   },
+   "10617622": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "CST Operations Executive, IN External Fulfillment"
+   },
+   "10617926": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Featured Merchant Algorithm"
+   },
+   "10617968": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Digital Content Associate, Amazon Music"
+   },
+   "10618215": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Applied Scientist, Print On Demand Science"
+   },
+   "10618216": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Applied Scientist I, Print On Demand Science"
+   },
+   "10618395": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, FinTech General Ledger"
+   },
+   "10618655": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Financial Analyst, GFS FP&A"
+   },
+   "10618692": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Transportation Specialist, India Transport Execution"
+   },
+   "10618700": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Account Management executive - DSP , DSP Program Team"
+   },
+   "10618731": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "CTL- AMZL, CTL- AMZL"
+   },
+   "10618777": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Transportation Representative"
+   },
+   "10618778": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Transportation Representative"
+   },
+   "10619831": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Dev Engineer II, Amazon Commute Solutions, GREF Tech"
+   },
+   "10620122": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, AFT Flow, AFT OB&Flow"
+   },
+   "10620123": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, AFT Flow, AFT OB&Flow"
+   },
+   "10620351": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Content Editor, CS4 (Customer Service Stores Solutions) Content"
+   },
+   "10620601": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "German AI Benchmarking Specialist, SP Support , International Seller Growth"
+   },
+   "10620731": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Amazon Business"
+   },
+   "10620761": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Data Engineer I, ISS Central Science and Analytics"
+   },
+   "10620766": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer II, Selling Partner Promotions, Selling Partner Promotions"
+   },
+   "10620780": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Transportation Representative, Transportation Representative"
+   },
+   "10620797": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "SPS Associate, SPS"
+   },
+   "10620798": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "SPS Associate, SPS"
+   },
+   "10620849": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)"
+   },
+   "10620850": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)"
+   },
+   "10620851": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable"
+   },
+   "10620852": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable"
+   },
+   "10620853": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable"
+   },
+   "10620854": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable"
+   },
+   "10620855": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable"
+   },
+   "10620856": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable"
+   },
+   "10620857": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable"
+   },
+   "10620858": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable"
+   },
+   "10620860": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-ES, PSME ABBO Verification Operations-Variable"
+   },
+   "10620861": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-ES, PSME ABBO Verification Operations-Variable"
+   },
+   "10620863": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-IT, PSME ABBO Verification Operations-Variable"
+   },
+   "10620864": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-IT, PSME ABBO Verification Operations-Variable"
+   },
+   "10620865": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-IT, PSME ABBO Verification Operations-Variable"
+   },
+   "10620866": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-IT, PSME ABBO Verification Operations-Variable"
+   },
+   "10620874": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable"
+   },
+   "10621187": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra)"
+   },
+   "10621367": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer - II, Sales Technology, Amazon Advertising"
+   },
+   "10621403": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "VOD-LC Specialist, Amazon Flex, Voice Of Driver – Listening Channels"
+   }
+  }
+ },
+ "google": {
+  "failures": 0,
+  "seeded": [
+   "SDE",
+   "Fresher"
+  ],
+  "seen": {
+   "105262628623786694": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Data Center Facilities Technician I, Electrical"
+   },
+   "107032842344506054": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Data Center Facilities Technician, Controls"
+   },
+   "108715629858431686": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Cloud Engineer, Data and AI"
+   },
+   "109696625353335494": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Engineer III, Networking, GGN WANForms"
+   },
+   "111448128854336198": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Data Engineer"
+   },
+   "112342031807718086": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Engineer III, Infrastructure, Google Cloud"
+   },
+   "124359162665542342": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Data Center Technician, Server Operation"
+   },
+   "127964514711675590": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Engineer III, Networking, Google Cloud"
+   },
+   "130896050276704966": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Engineer III, Security/Privacy, gTech Risk"
+   },
+   "133022797554164422": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Sales Specialist, Accelerated Growth Team, Google Customer Solution"
+   },
+   "139822508172812998": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Engineer III, Datacenter Networking, Google Cloud"
+   },
+   "75184274717713094": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Engineer, Knowledge Catalog Data Products"
+   },
+   "76723548046926534": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Engineer III, Core Systems"
+   },
+   "77458101271175878": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "SDE",
+    "title": "Software Engineer, Spanner Data Protection, Infra Spanner"
+   },
+   "80720527290704582": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Search and PMAX Specialist, LCS India"
+   },
+   "82556746068828870": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Web Solutions Engineer I, YouTube"
+   },
+   "90911900568560326": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Account Strategist, Google Customer Solutions"
+   },
+   "93068632354890438": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Data Center Facilities Technician, Electrical"
+   },
+   "96475915810153158": {
+    "first_seen": "2026-12-06 08:17 UTC",
+    "kind": "Fresher",
+    "title": "Data Engineer"
+   }
+  }
+ },
+ "last_checked_day": "2026-12-06"
+}
