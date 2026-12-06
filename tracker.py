@@ -21,6 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 CONFIG_FILE = ROOT / "config.json"
 STATE_FILE = ROOT / "seen.json"
+JOBS_FILE = ROOT / "JOBS.md"  # human-readable list of every open matching job
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -242,6 +243,64 @@ def watch_enabled(company_cfg: dict, kind: str) -> bool:
     return bool(section) and section.get("enabled", True)
 
 
+def jobs_page_url() -> str:
+    """Link to JOBS.md on GitHub (only known when running in GitHub Actions)."""
+    server, repo = os.environ.get("GITHUB_SERVER_URL"), os.environ.get("GITHUB_REPOSITORY")
+    return f"{server}/{repo}/blob/{os.environ.get('GITHUB_REF_NAME', 'main')}/JOBS.md" if server and repo else ""
+
+
+# ---------------------------------------------------------------- JOBS.md
+
+def _posted_key(job: dict) -> float:
+    try:
+        return datetime.strptime(job.get("posted", ""), "%B %d, %Y").timestamp()
+    except ValueError:
+        return 0.0
+
+
+def _md(text: str) -> str:
+    return (text or "").replace("|", "\\|").replace("[", "\\[").replace("]", "\\]").strip()
+
+
+def write_jobs_page(state: dict, now: str) -> None:
+    now_dt = datetime.strptime(now, "%Y-%m-%d %H:%M UTC").replace(tzinfo=timezone.utc)
+    sections = []
+    for company, (key, _) in SOURCES.items():
+        src = state.get(key, {})
+        for kind in ("SDE", "Fresher"):
+            jobs = [j for j in src.get("open", []) if j["kind"] == kind]
+            if not jobs and kind not in src.get("seeded", []):
+                continue
+            seen = src.get("seen", {})
+            first_seen = lambda j: seen.get(j["id"], {}).get("first_seen", "")
+            jobs.sort(key=lambda j: (first_seen(j), _posted_key(j)), reverse=True)
+
+            third = "Posted" if key == "amazon" else "Level"
+            icon = "🎓" if kind == "Fresher" else "💻"
+            rows = [f"## {icon} {company} · {kind} ({len(jobs)})", ""]
+            if src.get("open_updated"):
+                rows += [f"_Updated {src['open_updated']}_", ""]
+            rows += [f"| Role | Location | {third} | Tracker found |", "|---|---|---|---|"]
+            for j in jobs:
+                found = first_seen(j)
+                try:
+                    fresh = (now_dt - datetime.strptime(found, "%Y-%m-%d %H:%M UTC")
+                             .replace(tzinfo=timezone.utc)).total_seconds() < 86400
+                except ValueError:
+                    fresh = False
+                col3 = j.get("posted") if key == "amazon" else j.get("level")
+                rows.append(f"| {'🆕 ' if fresh else ''}[{_md(j['title'])}]({j['url']}) | {_md(j.get('location', ''))} "
+                            f"| {_md(col3 or '')} | {found[:10]} |")
+            sections.append("\n".join(rows))
+
+    header = (
+        "# Open jobs\n\n"
+        f"Every open job the tracker currently matches, newest first. Refreshed every 15 minutes "
+        f"(last run {now}). 🆕 = found in the last 24 hours. Tap a role to open it.\n"
+    )
+    JOBS_FILE.write_text(header + "\n" + "\n\n".join(sections) + "\n", encoding="utf-8")
+
+
 def main() -> int:
     for stream in (sys.stdout, sys.stderr):  # emoji-safe printing on Windows consoles
         if hasattr(stream, "reconfigure"):
@@ -276,6 +335,11 @@ def main() -> int:
         for j in new:
             src["seen"][j["id"]] = {"title": j["title"], "kind": j["kind"], "first_seen": now}
         src["failures"] = 0
+        src["open"] = [
+            {k: j.get(k, "") for k in ("id", "kind", "title", "location", "level", "posted", "url")}
+            for j in jobs if j["kind"] in active
+        ]
+        src["open_updated"] = now
 
         for kind in active:
             total = sum(1 for j in jobs if j["kind"] == kind)
@@ -291,12 +355,18 @@ def main() -> int:
     # Save first, so a notification problem can never cause repeat alerts.
     # last_checked_day changes daily even when nothing is new, so the repo
     # stays active and GitHub never pauses the schedule for inactivity.
-    state["last_checked_day"] = now[:10]
-    STATE_FILE.write_text(json.dumps(state, indent=1, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
-
+    page = jobs_page_url()
     if len(messages) > MAX_MESSAGES_PER_RUN:
         extra = len(messages) - MAX_MESSAGES_PER_RUN
-        messages = messages[:MAX_MESSAGES_PER_RUN] + [f"…and {extra} more new jobs. Check the careers sites."]
+        where = f"See them all: {page}" if page else "Check JOBS.md in the repo."
+        messages = messages[:MAX_MESSAGES_PER_RUN] + [f"…and {extra} more new jobs. {where}"]
+    if page and not state.get("jobs_page_announced"):
+        messages.append(f"📋 Every open job is now listed here, refreshed every 15 minutes: {page}")
+        state["jobs_page_announced"] = True
+
+    state["last_checked_day"] = now[:10]
+    STATE_FILE.write_text(json.dumps(state, indent=1, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
+    write_jobs_page(state, now)
     for msg in messages:
         send_telegram(msg)
 

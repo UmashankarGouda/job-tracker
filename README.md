@@ -17,6 +17,7 @@ need to be on. It keeps two watch lists:
 | `config.json` | What to watch: countries, search terms, title filters |
 | `.github/workflows/track.yml` | Runs the checker every 15 minutes |
 | `seen.json` | Created automatically. Jobs already alerted, so you never get the same one twice |
+| `JOBS.md` | Created automatically. **Every currently open matching job** with links, newest first. Open it on GitHub anytime |
 
 ---
 
