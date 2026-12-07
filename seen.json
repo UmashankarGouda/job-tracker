@@ -327,6 +327,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10620780/transportation-representative-transportation-representative"
    },
    {
+    "id": "10619873",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  7, 2026",
+    "title": "Transportation Representative",
+    "url": "https://www.amazon.jobs/en/jobs/10619873/transportation-representative"
+   },
+   {
     "id": "10620866",
     "kind": "Fresher",
     "level": "",
@@ -759,6 +768,24 @@
     "url": "https://www.amazon.jobs/en/jobs/10617622/cst-operations-executive-in-external-fulfillment"
    },
    {
+    "id": "10620765",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  7, 2026",
+    "title": "AIT Quality Assurance SME, Audits and Insights Team, Audit and Insights Team",
+    "url": "https://www.amazon.jobs/en/jobs/10620765/ait-quality-assurance-sme-audits-and-insights-team-audit-and-insights-team"
+   },
+   {
+    "id": "10621936",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  7, 2026",
+    "title": "Risk Specialist I, AWS Payments and Fraud Prevention",
+    "url": "https://www.amazon.jobs/en/jobs/10621936/risk-specialist-i-aws-payments-and-fraud-prevention"
+   },
+   {
     "id": "10614693",
     "kind": "Fresher",
     "level": "",
@@ -847,27 +874,9 @@
     "posted": "November 23, 2026",
     "title": "Associate, ML Data Operations, GO-AI Operations",
     "url": "https://www.amazon.jobs/en/jobs/10611253/associate-ml-data-operations-go-ai-operations"
-   },
-   {
-    "id": "10618778",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  2, 2026",
-    "title": "Transportation Representative",
-    "url": "https://www.amazon.jobs/en/jobs/10618778/transportation-representative"
-   },
-   {
-    "id": "10618777",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  2, 2026",
-    "title": "Transportation Representative",
-    "url": "https://www.amazon.jobs/en/jobs/10618777/transportation-representative"
    }
   ],
-  "open_updated": "2026-12-07 11:52 UTC",
+  "open_updated": "2026-12-07 15:58 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1393,6 +1402,11 @@
     "kind": "SDE",
     "title": "Software Dev Engineer II, Amazon Commute Solutions, GREF Tech"
    },
+   "10619873": {
+    "first_seen": "2026-12-07 15:58 UTC",
+    "kind": "Fresher",
+    "title": "Transportation Representative"
+   },
    "10620122": {
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "SDE",
@@ -1422,6 +1436,11 @@
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "Fresher",
     "title": "Data Engineer I, ISS Central Science and Analytics"
+   },
+   "10620765": {
+    "first_seen": "2026-12-07 15:58 UTC",
+    "kind": "Fresher",
+    "title": "AIT Quality Assurance SME, Audits and Insights Team, Audit and Insights Team"
    },
    "10620766": {
     "first_seen": "2026-12-06 08:17 UTC",
@@ -1577,6 +1596,11 @@
     "first_seen": "2026-12-07 11:52 UTC",
     "kind": "Fresher",
     "title": "SPS Associate, SPS"
+   },
+   "10621936": {
+    "first_seen": "2026-12-07 15:58 UTC",
+    "kind": "Fresher",
+    "title": "Risk Specialist I, AWS Payments and Fraud Prevention"
    }
   }
  },
@@ -1674,7 +1698,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai"
    }
   ],
-  "open_updated": "2026-12-07 11:52 UTC",
+  "open_updated": "2026-12-07 15:58 UTC",
   "seeded": [
    "SDE",
    "Fresher"

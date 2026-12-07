@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-07 11:52 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-07 15:58 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (34)
 
-_Updated 2026-12-07 11:52 UTC_
+_Updated 2026-12-07 15:58 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -43,12 +43,15 @@ _Updated 2026-12-07 11:52 UTC_
 | [Software Development Engineer I](https://www.amazon.jobs/en/jobs/10580008/software-development-engineer-i) | Hyderabad, Telangana, IND | October 15, 2026 | 2026-12-06 |
 | [Software Development Engineer I FTC](https://www.amazon.jobs/en/jobs/10580010/software-development-engineer-i-ftc) | Hyderabad, Telangana, IND | October 15, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (62)
+## 🎓 Amazon · Fresher (63)
 
-_Updated 2026-12-07 11:52 UTC_
+_Updated 2026-12-07 15:58 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
+| 🆕 [Transportation Representative](https://www.amazon.jobs/en/jobs/10619873/transportation-representative) | Hyderabad, Telangana, IND | December  7, 2026 | 2026-12-07 |
+| 🆕 [AIT Quality Assurance SME, Audits and Insights Team, Audit and Insights Team](https://www.amazon.jobs/en/jobs/10620765/ait-quality-assurance-sme-audits-and-insights-team-audit-and-insights-team) | Hyderabad, Telangana, IND | December  7, 2026 | 2026-12-07 |
+| 🆕 [Risk Specialist I, AWS Payments and Fraud Prevention](https://www.amazon.jobs/en/jobs/10621936/risk-specialist-i-aws-payments-and-fraud-prevention) | Bengaluru, Karnataka, IND | December  7, 2026 | 2026-12-07 |
 | 🆕 [RE Contract Administrator, Real Estate](https://www.amazon.jobs/en/jobs/10621740/re-contract-administrator-real-estate) | Gurugram, Haryana, IND | December  7, 2026 | 2026-12-07 |
 | 🆕 [SPS Associate, SPS](https://www.amazon.jobs/en/jobs/10621807/sps-associate-sps) | Bengaluru, Karnataka, IND | December  7, 2026 | 2026-12-07 |
 | 🆕 [SPS Associate, SPS](https://www.amazon.jobs/en/jobs/10621808/sps-associate-sps) | Mumbai, Maharashtra, IND | December  7, 2026 | 2026-12-07 |
@@ -87,8 +90,6 @@ _Updated 2026-12-07 11:52 UTC_
 | [Risk Specialist I, AWS Payments and Fraud Prevention](https://www.amazon.jobs/en/jobs/10614693/risk-specialist-i-aws-payments-and-fraud-prevention) | Hyderabad, Telangana, IND | December  2, 2026 | 2026-12-06 |
 | [Account Management executive - DSP , DSP Program Team](https://www.amazon.jobs/en/jobs/10618700/account-management-executive-dsp-dsp-program-team) | Gurugram, Haryana, IND | December  2, 2026 | 2026-12-06 |
 | [Financial Analyst, GFS FP&A](https://www.amazon.jobs/en/jobs/10618655/financial-analyst-gfs-fp-a) | Bengaluru, Karnataka, IND | December  2, 2026 | 2026-12-06 |
-| [Transportation Representative](https://www.amazon.jobs/en/jobs/10618778/transportation-representative) | Hyderabad, Telangana, IND | December  2, 2026 | 2026-12-06 |
-| [Transportation Representative](https://www.amazon.jobs/en/jobs/10618777/transportation-representative) | Hyderabad, Telangana, IND | December  2, 2026 | 2026-12-06 |
 | [Investigation Specialist, AbbizOps](https://www.amazon.jobs/en/jobs/10617494/investigation-specialist-abbizops) | Bengaluru, Karnataka, IND | December  1, 2026 | 2026-12-06 |
 | [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10617616/associate-quality-services) | Chennai, Tamil Nadu, IND | December  1, 2026 | 2026-12-06 |
 | [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10617513/associate-quality-services) | Chennai, Tamil Nadu, IND | December  1, 2026 | 2026-12-06 |
@@ -114,14 +115,14 @@ _Updated 2026-12-07 11:52 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-07 11:52 UTC_
+_Updated 2026-12-07 15:58 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (10)
 
-_Updated 2026-12-07 11:52 UTC_
+_Updated 2026-12-07 15:58 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
