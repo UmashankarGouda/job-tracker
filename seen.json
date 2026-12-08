@@ -3,6 +3,24 @@
   "failures": 0,
   "open": [
    {
+    "id": "10622990",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  8, 2026",
+    "title": "Software Development Engineer, Vendor Experience",
+    "url": "https://www.amazon.jobs/en/jobs/10622990/software-development-engineer-vendor-experience"
+   },
+   {
+    "id": "10622919",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  8, 2026",
+    "title": "Software Development Engineer, Device OS",
+    "url": "https://www.amazon.jobs/en/jobs/10622919/software-development-engineer-device-os"
+   },
+   {
     "id": "10615646",
     "kind": "SDE",
     "level": "",
@@ -10,6 +28,15 @@
     "posted": "November 27, 2026",
     "title": "Software Development Engineer, Finance Technology",
     "url": "https://www.amazon.jobs/en/jobs/10615646/software-development-engineer-finance-technology"
+   },
+   {
+    "id": "10622890",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  8, 2026",
+    "title": "Software Development Engineer, Seller and AM GenAI Tools",
+    "url": "https://www.amazon.jobs/en/jobs/10622890/software-development-engineer-seller-and-am-genai-tools"
    },
    {
     "id": "10610382",
@@ -282,22 +309,22 @@
     "url": "https://www.amazon.jobs/en/jobs/10580361/software-development-engineer-prime-video-experience-tech"
    },
    {
-    "id": "10580008",
+    "id": "10623018",
     "kind": "SDE",
     "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "October 15, 2026",
-    "title": "Software Development Engineer I",
-    "url": "https://www.amazon.jobs/en/jobs/10580008/software-development-engineer-i"
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  8, 2026",
+    "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
+    "url": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition"
    },
    {
-    "id": "10580010",
-    "kind": "SDE",
+    "id": "10622932",
+    "kind": "Fresher",
     "level": "",
     "location": "Hyderabad, Telangana, IND",
-    "posted": "October 15, 2026",
-    "title": "Software Development Engineer I FTC",
-    "url": "https://www.amazon.jobs/en/jobs/10580010/software-development-engineer-i-ftc"
+    "posted": "December  8, 2026",
+    "title": "Tax Analyst, US International Tax",
+    "url": "https://www.amazon.jobs/en/jobs/10622932/tax-analyst-us-international-tax"
    },
    {
     "id": "10621740",
@@ -615,15 +642,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10615801/data-center-logistics-specialist-data-center-logistics-specialist"
    },
    {
-    "id": "10618731",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Kanpur, Uttar Pradesh, IND",
-    "posted": "December  2, 2026",
-    "title": "CTL- AMZL, CTL- AMZL",
-    "url": "https://www.amazon.jobs/en/jobs/10618731/ctl-amzl-ctl-amzl"
-   },
-   {
     "id": "10621767",
     "kind": "Fresher",
     "level": "",
@@ -786,6 +804,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10616230/associate-ml-data-operations-go-ai-operations"
    },
    {
+    "id": "10623095",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Telangana, IND",
+    "posted": "December  8, 2026",
+    "title": "Transportation Representative, AV",
+    "url": "https://www.amazon.jobs/en/jobs/10623095/transportation-representative-av"
+   },
+   {
     "id": "10612553",
     "kind": "Fresher",
     "level": "",
@@ -840,6 +867,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10617968/digital-content-associate-amazon-music"
    },
    {
+    "id": "10616803",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  8, 2026",
+    "title": "Data Engineer I",
+    "url": "https://www.amazon.jobs/en/jobs/10616803/data-engineer-i"
+   },
+   {
     "id": "10618700",
     "kind": "Fresher",
     "level": "",
@@ -847,72 +883,9 @@
     "posted": "December  2, 2026",
     "title": "Account Management executive - DSP , DSP Program Team",
     "url": "https://www.amazon.jobs/en/jobs/10618700/account-management-executive-dsp-dsp-program-team"
-   },
-   {
-    "id": "10611191",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November 23, 2026",
-    "title": "Sourcing Recruiter, Amazon University Talent Acquisition",
-    "url": "https://www.amazon.jobs/en/jobs/10611191/sourcing-recruiter-amazon-university-talent-acquisition"
-   },
-   {
-    "id": "10618655",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  2, 2026",
-    "title": "Financial Analyst, GFS FP&A",
-    "url": "https://www.amazon.jobs/en/jobs/10618655/financial-analyst-gfs-fp-a"
-   },
-   {
-    "id": "10615347",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November 26, 2026",
-    "title": "Simulation Engineer",
-    "url": "https://www.amazon.jobs/en/jobs/10615347/simulation-engineer"
-   },
-   {
-    "id": "10611128",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November 25, 2026",
-    "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
-    "url": "https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition"
-   },
-   {
-    "id": "10611254",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "November 23, 2026",
-    "title": "Associate, ML Data Operations, GO-AI Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10611254/associate-ml-data-operations-go-ai-operations"
-   },
-   {
-    "id": "10611291",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "November 23, 2026",
-    "title": "Associate, ML Data Operations, GO-AI Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10611291/associate-ml-data-operations-go-ai-operations"
-   },
-   {
-    "id": "10611253",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "November 23, 2026",
-    "title": "Associate, ML Data Operations, GO-AI Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10611253/associate-ml-data-operations-go-ai-operations"
    }
   ],
-  "open_updated": "2026-12-08 04:55 UTC",
+  "open_updated": "2026-12-08 16:14 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1338,6 +1311,11 @@
     "kind": "Fresher",
     "title": "Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility"
    },
+   "10616803": {
+    "first_seen": "2026-12-08 16:14 UTC",
+    "kind": "Fresher",
+    "title": "Data Engineer I"
+   },
    "10617178": {
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "SDE",
@@ -1657,6 +1635,36 @@
     "first_seen": "2026-12-08 04:55 UTC",
     "kind": "Fresher",
     "title": "Quality Assurance Engineer I, Amazon Leo"
+   },
+   "10622890": {
+    "first_seen": "2026-12-08 16:14 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Seller and AM GenAI Tools"
+   },
+   "10622919": {
+    "first_seen": "2026-12-08 16:14 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Device OS"
+   },
+   "10622932": {
+    "first_seen": "2026-12-08 16:14 UTC",
+    "kind": "Fresher",
+    "title": "Tax Analyst, US International Tax"
+   },
+   "10622990": {
+    "first_seen": "2026-12-08 16:14 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Vendor Experience"
+   },
+   "10623018": {
+    "first_seen": "2026-12-08 16:14 UTC",
+    "kind": "SDE",
+    "title": "Software Dev Engineer I, Amazon University Talent Acquisition"
+   },
+   "10623095": {
+    "first_seen": "2026-12-08 16:14 UTC",
+    "kind": "Fresher",
+    "title": "Transportation Representative, AV"
    }
   }
  },
@@ -1763,7 +1771,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai"
    }
   ],
-  "open_updated": "2026-12-08 04:55 UTC",
+  "open_updated": "2026-12-08 16:14 UTC",
   "seeded": [
    "SDE",
    "Fresher"
