@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-07 15:58 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-08 04:55 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (34)
 
-_Updated 2026-12-07 15:58 UTC_
+_Updated 2026-12-08 04:55 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -43,12 +43,16 @@ _Updated 2026-12-07 15:58 UTC_
 | [Software Development Engineer I](https://www.amazon.jobs/en/jobs/10580008/software-development-engineer-i) | Hyderabad, Telangana, IND | October 15, 2026 | 2026-12-06 |
 | [Software Development Engineer I FTC](https://www.amazon.jobs/en/jobs/10580010/software-development-engineer-i-ftc) | Hyderabad, Telangana, IND | October 15, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (63)
+## 🎓 Amazon · Fresher (67)
 
-_Updated 2026-12-07 15:58 UTC_
+_Updated 2026-12-08 04:55 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
+| 🆕 [Quality Assurance Engineer I, Amazon Leo](https://www.amazon.jobs/en/jobs/10622856/quality-assurance-engineer-i-amazon-leo) | Bengaluru, Karnataka, IND | December  8, 2026 | 2026-12-08 |
+| 🆕 [System Development Engineer, SNOW](https://www.amazon.jobs/en/jobs/10622196/system-development-engineer-snow) | Hyderabad, Telangana, IND | December  7, 2026 | 2026-12-08 |
+| 🆕 [Digital Marketing Associate, Optimus](https://www.amazon.jobs/en/jobs/10622554/digital-marketing-associate-optimus) | Chennai, Tamil Nadu, IND | December  7, 2026 | 2026-12-08 |
+| 🆕 [Digital Marketing Associate, Optimus](https://www.amazon.jobs/en/jobs/10622556/digital-marketing-associate-optimus) | Chennai, Tamil Nadu, IND | December  7, 2026 | 2026-12-08 |
 | 🆕 [Transportation Representative](https://www.amazon.jobs/en/jobs/10619873/transportation-representative) | Hyderabad, Telangana, IND | December  7, 2026 | 2026-12-07 |
 | 🆕 [AIT Quality Assurance SME, Audits and Insights Team, Audit and Insights Team](https://www.amazon.jobs/en/jobs/10620765/ait-quality-assurance-sme-audits-and-insights-team-audit-and-insights-team) | Hyderabad, Telangana, IND | December  7, 2026 | 2026-12-07 |
 | 🆕 [Risk Specialist I, AWS Payments and Fraud Prevention](https://www.amazon.jobs/en/jobs/10621936/risk-specialist-i-aws-payments-and-fraud-prevention) | Bengaluru, Karnataka, IND | December  7, 2026 | 2026-12-07 |
@@ -115,17 +119,18 @@ _Updated 2026-12-07 15:58 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-07 15:58 UTC_
+_Updated 2026-12-08 04:55 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
-## 🎓 Google · Fresher (10)
+## 🎓 Google · Fresher (11)
 
-_Updated 2026-12-07 15:58 UTC_
+_Updated 2026-12-08 04:55 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
+| 🆕 [Data Center Technician, Server Operation](https://www.google.com/about/careers/applications/jobs/results/79555345612972742-data-center-technician-server-operation) | Mumbai, Maharashtra, India | Early | 2026-12-08 |
 | [Web Solutions Engineer I, YouTube](https://www.google.com/about/careers/applications/jobs/results/82556746068828870-web-solutions-engineer-i-youtube) | Bengaluru, Karnataka, India | Early | 2026-12-06 |
 | [Account Strategist, Google Customer Solutions](https://www.google.com/about/careers/applications/jobs/results/90911900568560326-account-strategist-google-customer-solutions) | Gurugram, Haryana, India | Early | 2026-12-06 |
 | [Search and PMAX Specialist, LCS India](https://www.google.com/about/careers/applications/jobs/results/80720527290704582-search-and-pmax-specialist-lcs-india) | Gurugram, Haryana, India | Early | 2026-12-06 |

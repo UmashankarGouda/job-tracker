@@ -327,6 +327,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10620780/transportation-representative-transportation-representative"
    },
    {
+    "id": "10622856",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  8, 2026",
+    "title": "Quality Assurance Engineer I, Amazon Leo",
+    "url": "https://www.amazon.jobs/en/jobs/10622856/quality-assurance-engineer-i-amazon-leo"
+   },
+   {
     "id": "10619873",
     "kind": "Fresher",
     "level": "",
@@ -624,6 +633,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10621767/risk-specialist-i-transportation-controllership"
    },
    {
+    "id": "10622196",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  7, 2026",
+    "title": "System Development Engineer, SNOW",
+    "url": "https://www.amazon.jobs/en/jobs/10622196/system-development-engineer-snow"
+   },
+   {
     "id": "10617514",
     "kind": "Fresher",
     "level": "",
@@ -658,6 +676,15 @@
     "posted": "December  2, 2026",
     "title": "Transportation Specialist, India Transport Execution",
     "url": "https://www.amazon.jobs/en/jobs/10618692/transportation-specialist-india-transport-execution"
+   },
+   {
+    "id": "10622554",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December  7, 2026",
+    "title": "Digital Marketing Associate, Optimus",
+    "url": "https://www.amazon.jobs/en/jobs/10622554/digital-marketing-associate-optimus"
    },
    {
     "id": "10621750",
@@ -721,6 +748,15 @@
     "posted": "November 27, 2026",
     "title": "Business Analyst, WHS Data",
     "url": "https://www.amazon.jobs/en/jobs/10615630/business-analyst-whs-data"
+   },
+   {
+    "id": "10622556",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December  7, 2026",
+    "title": "Digital Marketing Associate, Optimus",
+    "url": "https://www.amazon.jobs/en/jobs/10622556/digital-marketing-associate-optimus"
    },
    {
     "id": "10615279",
@@ -876,7 +912,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10611253/associate-ml-data-operations-go-ai-operations"
    }
   ],
-  "open_updated": "2026-12-07 15:58 UTC",
+  "open_updated": "2026-12-08 04:55 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1601,12 +1637,41 @@
     "first_seen": "2026-12-07 15:58 UTC",
     "kind": "Fresher",
     "title": "Risk Specialist I, AWS Payments and Fraud Prevention"
+   },
+   "10622196": {
+    "first_seen": "2026-12-08 04:55 UTC",
+    "kind": "Fresher",
+    "title": "System Development Engineer, SNOW"
+   },
+   "10622554": {
+    "first_seen": "2026-12-08 04:55 UTC",
+    "kind": "Fresher",
+    "title": "Digital Marketing Associate, Optimus"
+   },
+   "10622556": {
+    "first_seen": "2026-12-08 04:55 UTC",
+    "kind": "Fresher",
+    "title": "Digital Marketing Associate, Optimus"
+   },
+   "10622856": {
+    "first_seen": "2026-12-08 04:55 UTC",
+    "kind": "Fresher",
+    "title": "Quality Assurance Engineer I, Amazon Leo"
    }
   }
  },
  "google": {
   "failures": 0,
   "open": [
+   {
+    "id": "79555345612972742",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Mumbai, Maharashtra, India",
+    "posted": "",
+    "title": "Data Center Technician, Server Operation",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/79555345612972742-data-center-technician-server-operation"
+   },
    {
     "id": "82556746068828870",
     "kind": "Fresher",
@@ -1698,7 +1763,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai"
    }
   ],
-  "open_updated": "2026-12-07 15:58 UTC",
+  "open_updated": "2026-12-08 04:55 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1774,6 +1839,11 @@
     "kind": "SDE",
     "title": "Software Engineer, Spanner Data Protection, Infra Spanner"
    },
+   "79555345612972742": {
+    "first_seen": "2026-12-08 04:55 UTC",
+    "kind": "Fresher",
+    "title": "Data Center Technician, Server Operation"
+   },
    "80720527290704582": {
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "Fresher",
@@ -1802,5 +1872,5 @@
   }
  },
  "jobs_page_announced": true,
- "last_checked_day": "2026-12-07"
+ "last_checked_day": "2026-12-08"
 }
