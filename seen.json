@@ -3,6 +3,15 @@
   "failures": 0,
   "open": [
    {
+    "id": "10624127",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  9, 2026",
+    "title": "Software Development Engineer",
+    "url": "https://www.amazon.jobs/en/jobs/10624127/software-development-engineer"
+   },
+   {
     "id": "10622990",
     "kind": "SDE",
     "level": "",
@@ -19,6 +28,15 @@
     "posted": "December  8, 2026",
     "title": "Software Development Engineer, Device OS",
     "url": "https://www.amazon.jobs/en/jobs/10622919/software-development-engineer-device-os"
+   },
+   {
+    "id": "10613775",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "November 25, 2026",
+    "title": "Software Development Engineer",
+    "url": "https://www.amazon.jobs/en/jobs/10613775/software-development-engineer"
    },
    {
     "id": "10615646",
@@ -210,15 +228,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10596193/software-development-engineer-buyer-fraud-prevention"
    },
    {
-    "id": "10593781",
-    "kind": "SDE",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "November 11, 2026",
-    "title": "Software Development Engineer, ESI",
-    "url": "https://www.amazon.jobs/en/jobs/10593781/software-development-engineer-esi"
-   },
-   {
     "id": "10592247",
     "kind": "SDE",
     "level": "",
@@ -226,15 +235,6 @@
     "posted": "October 29, 2026",
     "title": "Software Development Engineer, Alexa Connections",
     "url": "https://www.amazon.jobs/en/jobs/10592247/software-development-engineer-alexa-connections"
-   },
-   {
-    "id": "10597850",
-    "kind": "SDE",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "November  5, 2026",
-    "title": "Software Development Engineer, DSP Tech",
-    "url": "https://www.amazon.jobs/en/jobs/10597850/software-development-engineer-dsp-tech"
    },
    {
     "id": "10590891",
@@ -309,13 +309,22 @@
     "url": "https://www.amazon.jobs/en/jobs/10590909/software-development-engineer-rbs-tech"
    },
    {
-    "id": "10580361",
-    "kind": "SDE",
+    "id": "10624350",
+    "kind": "Fresher",
     "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "October 23, 2026",
-    "title": "Software Development Engineer, Prime Video Experience Tech",
-    "url": "https://www.amazon.jobs/en/jobs/10580361/software-development-engineer-prime-video-experience-tech"
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  9, 2026",
+    "title": "Trainer, L&D",
+    "url": "https://www.amazon.jobs/en/jobs/10624350/trainer-l-d"
+   },
+   {
+    "id": "10624279",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  9, 2026",
+    "title": "Tax Analyst I, Withholding Tax",
+    "url": "https://www.amazon.jobs/en/jobs/10624279/tax-analyst-i-withholding-tax"
    },
    {
     "id": "10623018",
@@ -334,6 +343,15 @@
     "posted": "December  8, 2026",
     "title": "Tax Analyst, US International Tax",
     "url": "https://www.amazon.jobs/en/jobs/10622932/tax-analyst-us-international-tax"
+   },
+   {
+    "id": "10624124",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Gurugram, Haryana, IND",
+    "posted": "December  9, 2026",
+    "title": "ICQA Research Analyst, ICQA",
+    "url": "https://www.amazon.jobs/en/jobs/10624124/icqa-research-analyst-icqa"
    },
    {
     "id": "10621740",
@@ -370,6 +388,15 @@
     "posted": "December  8, 2026",
     "title": "Quality Assurance Engineer I, Amazon Leo",
     "url": "https://www.amazon.jobs/en/jobs/10622856/quality-assurance-engineer-i-amazon-leo"
+   },
+   {
+    "id": "10624106",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  9, 2026",
+    "title": "System Development Engineer",
+    "url": "https://www.amazon.jobs/en/jobs/10624106/system-development-engineer"
    },
    {
     "id": "10619873",
@@ -651,6 +678,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10615801/data-center-logistics-specialist-data-center-logistics-specialist"
    },
    {
+    "id": "10624191",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  9, 2026",
+    "title": "Transportation Representative",
+    "url": "https://www.amazon.jobs/en/jobs/10624191/transportation-representative"
+   },
+   {
     "id": "10621767",
     "kind": "Fresher",
     "level": "",
@@ -768,13 +804,13 @@
     "url": "https://www.amazon.jobs/en/jobs/10618215/applied-scientist-print-on-demand-science"
    },
    {
-    "id": "10615630",
+    "id": "10624113",
     "kind": "Fresher",
     "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November 27, 2026",
-    "title": "Business Analyst, WHS Data",
-    "url": "https://www.amazon.jobs/en/jobs/10615630/business-analyst-whs-data"
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  9, 2026",
+    "title": "Business Analyst I, ROC Analytics",
+    "url": "https://www.amazon.jobs/en/jobs/10624113/business-analyst-i-roc-analytics"
    },
    {
     "id": "10622556",
@@ -883,18 +919,9 @@
     "posted": "December  8, 2026",
     "title": "Data Engineer I",
     "url": "https://www.amazon.jobs/en/jobs/10616803/data-engineer-i"
-   },
-   {
-    "id": "10618700",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Gurugram, Haryana, IND",
-    "posted": "December  2, 2026",
-    "title": "Account Management executive - DSP , DSP Program Team",
-    "url": "https://www.amazon.jobs/en/jobs/10618700/account-management-executive-dsp-dsp-program-team"
    }
   ],
-  "open_updated": "2026-12-09 01:55 UTC",
+  "open_updated": "2026-12-09 14:18 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1229,6 +1256,11 @@
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "SDE",
     "title": "Software Development Engineer II"
+   },
+   "10613775": {
+    "first_seen": "2026-12-09 14:18 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer"
    },
    "10614382": {
     "first_seen": "2026-12-06 08:17 UTC",
@@ -1679,6 +1711,41 @@
     "first_seen": "2026-12-09 01:55 UTC",
     "kind": "SDE",
     "title": "Software Development Engineer, Amazon"
+   },
+   "10624106": {
+    "first_seen": "2026-12-09 14:18 UTC",
+    "kind": "Fresher",
+    "title": "System Development Engineer"
+   },
+   "10624113": {
+    "first_seen": "2026-12-09 14:18 UTC",
+    "kind": "Fresher",
+    "title": "Business Analyst I, ROC Analytics"
+   },
+   "10624124": {
+    "first_seen": "2026-12-09 14:18 UTC",
+    "kind": "Fresher",
+    "title": "ICQA Research Analyst, ICQA"
+   },
+   "10624127": {
+    "first_seen": "2026-12-09 14:18 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer"
+   },
+   "10624191": {
+    "first_seen": "2026-12-09 14:18 UTC",
+    "kind": "Fresher",
+    "title": "Transportation Representative"
+   },
+   "10624279": {
+    "first_seen": "2026-12-09 14:18 UTC",
+    "kind": "Fresher",
+    "title": "Tax Analyst I, Withholding Tax"
+   },
+   "10624350": {
+    "first_seen": "2026-12-09 14:18 UTC",
+    "kind": "Fresher",
+    "title": "Trainer, L&D"
    }
   }
  },
@@ -1785,7 +1852,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai"
    }
   ],
-  "open_updated": "2026-12-09 01:55 UTC",
+  "open_updated": "2026-12-09 14:18 UTC",
   "seeded": [
    "SDE",
    "Fresher"
