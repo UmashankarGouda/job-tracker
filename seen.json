@@ -66,6 +66,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra"
    },
    {
+    "id": "10623362",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December  8, 2026",
+    "title": "Software Development Engineer, Amazon",
+    "url": "https://www.amazon.jobs/en/jobs/10623362/software-development-engineer-amazon"
+   },
+   {
     "id": "10606051",
     "kind": "SDE",
     "level": "",
@@ -885,7 +894,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10618700/account-management-executive-dsp-dsp-program-team"
    }
   ],
-  "open_updated": "2026-12-08 16:14 UTC",
+  "open_updated": "2026-12-09 01:55 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1665,6 +1674,11 @@
     "first_seen": "2026-12-08 16:14 UTC",
     "kind": "Fresher",
     "title": "Transportation Representative, AV"
+   },
+   "10623362": {
+    "first_seen": "2026-12-09 01:55 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Amazon"
    }
   }
  },
@@ -1771,7 +1785,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai"
    }
   ],
-  "open_updated": "2026-12-08 16:14 UTC",
+  "open_updated": "2026-12-09 01:55 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1880,5 +1894,5 @@
   }
  },
  "jobs_page_announced": true,
- "last_checked_day": "2026-12-08"
+ "last_checked_day": "2026-12-09"
 }

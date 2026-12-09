@@ -1,13 +1,14 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-08 16:14 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-09 01:55 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
-## 💻 Amazon · SDE (35)
+## 💻 Amazon · SDE (36)
 
-_Updated 2026-12-08 16:14 UTC_
+_Updated 2026-12-09 01:55 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
+| 🆕 [Software Development Engineer, Amazon](https://www.amazon.jobs/en/jobs/10623362/software-development-engineer-amazon) | Bengaluru, Karnataka, IND | December  8, 2026 | 2026-12-09 |
 | 🆕 [Software Development Engineer, Vendor Experience](https://www.amazon.jobs/en/jobs/10622990/software-development-engineer-vendor-experience) | Bengaluru, Karnataka, IND | December  8, 2026 | 2026-12-08 |
 | 🆕 [Software Development Engineer, Device OS](https://www.amazon.jobs/en/jobs/10622919/software-development-engineer-device-os) | Bengaluru, Karnataka, IND | December  8, 2026 | 2026-12-08 |
 | 🆕 [Software Development Engineer, Seller and AM GenAI Tools](https://www.amazon.jobs/en/jobs/10622890/software-development-engineer-seller-and-am-genai-tools) | Hyderabad, Telangana, IND | December  8, 2026 | 2026-12-08 |
@@ -46,7 +47,7 @@ _Updated 2026-12-08 16:14 UTC_
 
 ## 🎓 Amazon · Fresher (63)
 
-_Updated 2026-12-08 16:14 UTC_
+_Updated 2026-12-09 01:55 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -116,14 +117,14 @@ _Updated 2026-12-08 16:14 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-08 16:14 UTC_
+_Updated 2026-12-09 01:55 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (11)
 
-_Updated 2026-12-08 16:14 UTC_
+_Updated 2026-12-09 01:55 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
