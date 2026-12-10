@@ -255,15 +255,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10589519/software-development-engineer-connectivity-emerging-device-software"
    },
    {
-    "id": "10592583",
-    "kind": "SDE",
-    "level": "",
-    "location": "Gurugram, Haryana, IND",
-    "posted": "November  5, 2026",
-    "title": "Software Development Engineer, Trust Sensitive & Content Intelligence",
-    "url": "https://www.amazon.jobs/en/jobs/10592583/software-development-engineer-trust-sensitive-content-intelligence"
-   },
-   {
     "id": "10612911",
     "kind": "SDE",
     "level": "",
@@ -309,6 +300,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10590909/software-development-engineer-rbs-tech"
    },
    {
+    "id": "10625261",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 10, 2026",
+    "title": "Data Engineer I, Data Engineer I",
+    "url": "https://www.amazon.jobs/en/jobs/10625261/data-engineer-i-data-engineer-i"
+   },
+   {
     "id": "10624350",
     "kind": "Fresher",
     "level": "",
@@ -316,6 +316,15 @@
     "posted": "December  9, 2026",
     "title": "Trainer, L&D",
     "url": "https://www.amazon.jobs/en/jobs/10624350/trainer-l-d"
+   },
+   {
+    "id": "10624370",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Pune, Maharashtra, IND",
+    "posted": "December  9, 2026",
+    "title": "BI Financial Analyst, AFFS Accounting Onboarding",
+    "url": "https://www.amazon.jobs/en/jobs/10624370/bi-financial-analyst-affs-accounting-onboarding"
    },
    {
     "id": "10624279",
@@ -354,6 +363,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10624124/icqa-research-analyst-icqa"
    },
    {
+    "id": "10624251",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 10, 2026",
+    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions",
+    "url": "https://www.amazon.jobs/en/jobs/10624251/support-engineer-intelligent-document-processing-cors-rapid-solutions"
+   },
+   {
     "id": "10621740",
     "kind": "Fresher",
     "level": "",
@@ -381,6 +399,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10620780/transportation-representative-transportation-representative"
    },
    {
+    "id": "10624548",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December  9, 2026",
+    "title": "System Development Engineer, AFT Support",
+    "url": "https://www.amazon.jobs/en/jobs/10624548/system-development-engineer-aft-support"
+   },
+   {
     "id": "10622856",
     "kind": "Fresher",
     "level": "",
@@ -388,6 +415,15 @@
     "posted": "December  8, 2026",
     "title": "Quality Assurance Engineer I, Amazon Leo",
     "url": "https://www.amazon.jobs/en/jobs/10622856/quality-assurance-engineer-i-amazon-leo"
+   },
+   {
+    "id": "10625256",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 10, 2026",
+    "title": "Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility, Accessibility",
+    "url": "https://www.amazon.jobs/en/jobs/10625256/testing-associate-accessibility-trust-privacy-accessibility-accessibility-accessibility"
    },
    {
     "id": "10624106",
@@ -687,15 +723,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10624191/transportation-representative"
    },
    {
-    "id": "10621767",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  7, 2026",
-    "title": "Risk Specialist I, Transportation Controllership",
-    "url": "https://www.amazon.jobs/en/jobs/10621767/risk-specialist-i-transportation-controllership"
-   },
-   {
     "id": "10622196",
     "kind": "Fresher",
     "level": "",
@@ -874,54 +901,9 @@
     "posted": "December  1, 2026",
     "title": "CST Operations Executive, IN External Fulfillment",
     "url": "https://www.amazon.jobs/en/jobs/10617622/cst-operations-executive-in-external-fulfillment"
-   },
-   {
-    "id": "10620765",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  7, 2026",
-    "title": "AIT Quality Assurance SME, Audits and Insights Team, Audit and Insights Team",
-    "url": "https://www.amazon.jobs/en/jobs/10620765/ait-quality-assurance-sme-audits-and-insights-team-audit-and-insights-team"
-   },
-   {
-    "id": "10621936",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  7, 2026",
-    "title": "Risk Specialist I, AWS Payments and Fraud Prevention",
-    "url": "https://www.amazon.jobs/en/jobs/10621936/risk-specialist-i-aws-payments-and-fraud-prevention"
-   },
-   {
-    "id": "10614693",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  2, 2026",
-    "title": "Risk Specialist I, AWS Payments and Fraud Prevention",
-    "url": "https://www.amazon.jobs/en/jobs/10614693/risk-specialist-i-aws-payments-and-fraud-prevention"
-   },
-   {
-    "id": "10617968",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  1, 2026",
-    "title": "Digital Content Associate, Amazon Music",
-    "url": "https://www.amazon.jobs/en/jobs/10617968/digital-content-associate-amazon-music"
-   },
-   {
-    "id": "10616803",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  8, 2026",
-    "title": "Data Engineer I",
-    "url": "https://www.amazon.jobs/en/jobs/10616803/data-engineer-i"
    }
   ],
-  "open_updated": "2026-12-09 14:18 UTC",
+  "open_updated": "2026-12-10 05:10 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1737,6 +1719,11 @@
     "kind": "Fresher",
     "title": "Transportation Representative"
    },
+   "10624251": {
+    "first_seen": "2026-12-10 05:10 UTC",
+    "kind": "Fresher",
+    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions"
+   },
    "10624279": {
     "first_seen": "2026-12-09 14:18 UTC",
     "kind": "Fresher",
@@ -1746,6 +1733,26 @@
     "first_seen": "2026-12-09 14:18 UTC",
     "kind": "Fresher",
     "title": "Trainer, L&D"
+   },
+   "10624370": {
+    "first_seen": "2026-12-10 05:10 UTC",
+    "kind": "Fresher",
+    "title": "BI Financial Analyst, AFFS Accounting Onboarding"
+   },
+   "10624548": {
+    "first_seen": "2026-12-10 05:10 UTC",
+    "kind": "Fresher",
+    "title": "System Development Engineer, AFT Support"
+   },
+   "10625256": {
+    "first_seen": "2026-12-10 05:10 UTC",
+    "kind": "Fresher",
+    "title": "Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility, Accessibility"
+   },
+   "10625261": {
+    "first_seen": "2026-12-10 05:10 UTC",
+    "kind": "Fresher",
+    "title": "Data Engineer I, Data Engineer I"
    }
   }
  },
@@ -1852,7 +1859,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai"
    }
   ],
-  "open_updated": "2026-12-09 14:18 UTC",
+  "open_updated": "2026-12-10 05:10 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1961,5 +1968,5 @@
   }
  },
  "jobs_page_announced": true,
- "last_checked_day": "2026-12-09"
+ "last_checked_day": "2026-12-10"
 }
