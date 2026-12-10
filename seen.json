@@ -66,15 +66,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10610382/software-development-engineer-paysec-storesec"
    },
    {
-    "id": "10610616",
-    "kind": "SDE",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "November 20, 2026",
-    "title": "Software Development Engineer",
-    "url": "https://www.amazon.jobs/en/jobs/10610616/software-development-engineer"
-   },
-   {
     "id": "10621187",
     "kind": "SDE",
     "level": "",
@@ -273,15 +264,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10590907/software-development-engineer-rbs-tech"
    },
    {
-    "id": "10586505",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November  3, 2026",
-    "title": "Software Development Engineer, Alexa LLM Inference, Capacity, & Efficiency",
-    "url": "https://www.amazon.jobs/en/jobs/10586505/software-development-engineer-alexa-llm-inference-capacity-efficiency"
-   },
-   {
     "id": "10587759",
     "kind": "SDE",
     "level": "",
@@ -298,6 +280,15 @@
     "posted": "November 10, 2026",
     "title": "Software Development Engineer, RBS Tech",
     "url": "https://www.amazon.jobs/en/jobs/10590909/software-development-engineer-rbs-tech"
+   },
+   {
+    "id": "10580008",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "October 15, 2026",
+    "title": "Software Development Engineer I",
+    "url": "https://www.amazon.jobs/en/jobs/10580008/software-development-engineer-i"
    },
    {
     "id": "10625261",
@@ -345,15 +336,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition"
    },
    {
-    "id": "10622932",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  8, 2026",
-    "title": "Tax Analyst, US International Tax",
-    "url": "https://www.amazon.jobs/en/jobs/10622932/tax-analyst-us-international-tax"
-   },
-   {
     "id": "10624124",
     "kind": "Fresher",
     "level": "",
@@ -372,13 +354,13 @@
     "url": "https://www.amazon.jobs/en/jobs/10624251/support-engineer-intelligent-document-processing-cors-rapid-solutions"
    },
    {
-    "id": "10621740",
+    "id": "10625579",
     "kind": "Fresher",
     "level": "",
-    "location": "Gurugram, Haryana, IND",
-    "posted": "December  7, 2026",
-    "title": "RE Contract Administrator, Real Estate",
-    "url": "https://www.amazon.jobs/en/jobs/10621740/re-contract-administrator-real-estate"
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 10, 2026",
+    "title": "Associate Mktplace Consultant, Account Management, UAE Marketplace",
+    "url": "https://www.amazon.jobs/en/jobs/10625579/associate-mktplace-consultant-account-management-uae-marketplace"
    },
    {
     "id": "10620761",
@@ -397,6 +379,15 @@
     "posted": "December  4, 2026",
     "title": "Transportation Representative, Transportation Representative",
     "url": "https://www.amazon.jobs/en/jobs/10620780/transportation-representative-transportation-representative"
+   },
+   {
+    "id": "10624381",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 10, 2026",
+    "title": "Investigation Specialist, TORX Ops - VAR",
+    "url": "https://www.amazon.jobs/en/jobs/10624381/investigation-specialist-torx-ops-var"
    },
    {
     "id": "10624548",
@@ -498,6 +489,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10620861/investigation-specialist-es-psme-abbo-verification-operations-variable"
    },
    {
+    "id": "10619902",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 10, 2026",
+    "title": "Fin Ops Analyst - AP, Global AP Retail -Finops",
+    "url": "https://www.amazon.jobs/en/jobs/10619902/fin-ops-analyst-ap-global-ap-retail-finops"
+   },
+   {
     "id": "10620860",
     "kind": "Fresher",
     "level": "",
@@ -568,6 +568,15 @@
     "posted": "December  4, 2026",
     "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
     "url": "https://www.amazon.jobs/en/jobs/10620856/investigation-specialist-de-psme-abbo-verification-operations-variable"
+   },
+   {
+    "id": "10625382",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Delhi, Delhi, IND",
+    "posted": "December 10, 2026",
+    "title": "Trainer, L&D",
+    "url": "https://www.amazon.jobs/en/jobs/10625382/trainer-l-d"
    },
    {
     "id": "10620850",
@@ -696,6 +705,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10617513/associate-quality-services"
    },
    {
+    "id": "10624110",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Gurugram, Haryana, IND",
+    "posted": "December 10, 2026",
+    "title": "Applied Scientist I, Amazon Supply Chain Services",
+    "url": "https://www.amazon.jobs/en/jobs/10624110/applied-scientist-i-amazon-supply-chain-services"
+   },
+   {
     "id": "10621403",
     "kind": "Fresher",
     "level": "",
@@ -813,6 +831,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10620351/content-editor-cs4-customer-service-stores-solutions-content"
    },
    {
+    "id": "10624591",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 10, 2026",
+    "title": "Quality Assurance Engineer I, Alexa Subscriptions and Monetization",
+    "url": "https://www.amazon.jobs/en/jobs/10624591/quality-assurance-engineer-i-alexa-subscriptions-and-monetization"
+   },
+   {
     "id": "10618216",
     "kind": "Fresher",
     "level": "",
@@ -856,54 +883,9 @@
     "posted": "November 26, 2026",
     "title": "Transportation Specialist, India Transport Execution",
     "url": "https://www.amazon.jobs/en/jobs/10615279/transportation-specialist-india-transport-execution"
-   },
-   {
-    "id": "10616229",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Visakhapatnam, Andhra Pradesh, IND",
-    "posted": "December  7, 2026",
-    "title": "Associate, ML Data Operations, GO-AI Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10616229/associate-ml-data-operations-go-ai-operations"
-   },
-   {
-    "id": "10616230",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  7, 2026",
-    "title": "Associate, ML Data Operations, GO-AI Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10616230/associate-ml-data-operations-go-ai-operations"
-   },
-   {
-    "id": "10623095",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Telangana, IND",
-    "posted": "December  8, 2026",
-    "title": "Transportation Representative, AV",
-    "url": "https://www.amazon.jobs/en/jobs/10623095/transportation-representative-av"
-   },
-   {
-    "id": "10612553",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November 24, 2026",
-    "title": "SPS Associate, SPS",
-    "url": "https://www.amazon.jobs/en/jobs/10612553/sps-associate-sps"
-   },
-   {
-    "id": "10617622",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Karnataka, IND",
-    "posted": "December  1, 2026",
-    "title": "CST Operations Executive, IN External Fulfillment",
-    "url": "https://www.amazon.jobs/en/jobs/10617622/cst-operations-executive-in-external-fulfillment"
    }
   ],
-  "open_updated": "2026-12-10 05:10 UTC",
+  "open_updated": "2026-12-10 20:54 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1444,6 +1426,11 @@
     "kind": "Fresher",
     "title": "Transportation Representative"
    },
+   "10619902": {
+    "first_seen": "2026-12-10 20:54 UTC",
+    "kind": "Fresher",
+    "title": "Fin Ops Analyst - AP, Global AP Retail -Finops"
+   },
    "10620122": {
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "SDE",
@@ -1699,6 +1686,11 @@
     "kind": "Fresher",
     "title": "System Development Engineer"
    },
+   "10624110": {
+    "first_seen": "2026-12-10 20:54 UTC",
+    "kind": "Fresher",
+    "title": "Applied Scientist I, Amazon Supply Chain Services"
+   },
    "10624113": {
     "first_seen": "2026-12-09 14:18 UTC",
     "kind": "Fresher",
@@ -1739,10 +1731,20 @@
     "kind": "Fresher",
     "title": "BI Financial Analyst, AFFS Accounting Onboarding"
    },
+   "10624381": {
+    "first_seen": "2026-12-10 20:54 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Specialist, TORX Ops - VAR"
+   },
    "10624548": {
     "first_seen": "2026-12-10 05:10 UTC",
     "kind": "Fresher",
     "title": "System Development Engineer, AFT Support"
+   },
+   "10624591": {
+    "first_seen": "2026-12-10 20:54 UTC",
+    "kind": "Fresher",
+    "title": "Quality Assurance Engineer I, Alexa Subscriptions and Monetization"
    },
    "10625256": {
     "first_seen": "2026-12-10 05:10 UTC",
@@ -1753,12 +1755,31 @@
     "first_seen": "2026-12-10 05:10 UTC",
     "kind": "Fresher",
     "title": "Data Engineer I, Data Engineer I"
+   },
+   "10625382": {
+    "first_seen": "2026-12-10 20:54 UTC",
+    "kind": "Fresher",
+    "title": "Trainer, L&D"
+   },
+   "10625579": {
+    "first_seen": "2026-12-10 20:54 UTC",
+    "kind": "Fresher",
+    "title": "Associate Mktplace Consultant, Account Management, UAE Marketplace"
    }
   }
  },
  "google": {
   "failures": 0,
   "open": [
+   {
+    "id": "139460656104383174",
+    "kind": "Fresher",
+    "level": "Intern & Apprentice",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "",
+    "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174-customer-and-partner-solutions-engineering-intern-bsms-summer-2027-english"
+   },
    {
     "id": "79555345612972742",
     "kind": "Fresher",
@@ -1859,7 +1880,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai"
    }
   ],
-  "open_updated": "2026-12-10 05:10 UTC",
+  "open_updated": "2026-12-10 20:54 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1914,6 +1935,11 @@
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "Fresher",
     "title": "Sales Specialist, Accelerated Growth Team, Google Customer Solution"
+   },
+   "139460656104383174": {
+    "first_seen": "2026-12-10 20:54 UTC",
+    "kind": "Fresher",
+    "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)"
    },
    "139822508172812998": {
     "first_seen": "2026-12-06 08:17 UTC",
