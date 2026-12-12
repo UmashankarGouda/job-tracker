@@ -1,15 +1,15 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-12 03:57 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-12 19:25 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (34)
 
-_Updated 2026-12-12 03:57 UTC_
+_Updated 2026-12-12 19:25 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
 | 🆕 [Software Development Engineer, RBS Tech](https://www.amazon.jobs/en/jobs/10590906/software-development-engineer-rbs-tech) | Bengaluru, Karnataka, IND | December 11, 2026 | 2026-12-12 |
-| 🆕 [Software Development Engineer, Amazon Time & Pay Innovation](https://www.amazon.jobs/en/jobs/10624515/software-development-engineer-amazon-time-pay-innovation) | Hyderabad, Telangana, IND | December 11, 2026 | 2026-12-11 |
+| [Software Development Engineer, Amazon Time & Pay Innovation](https://www.amazon.jobs/en/jobs/10624515/software-development-engineer-amazon-time-pay-innovation) | Hyderabad, Telangana, IND | December 11, 2026 | 2026-12-11 |
 | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10624127/software-development-engineer) | Hyderabad, Telangana, IND | December  9, 2026 | 2026-12-09 |
 | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10613775/software-development-engineer) | Hyderabad, Telangana, IND | November 25, 2026 | 2026-12-09 |
 | [Software Development Engineer, Amazon](https://www.amazon.jobs/en/jobs/10623362/software-development-engineer-amazon) | Bengaluru, Karnataka, IND | December  8, 2026 | 2026-12-09 |
@@ -45,13 +45,13 @@ _Updated 2026-12-12 03:57 UTC_
 
 ## 🎓 Amazon · Fresher (63)
 
-_Updated 2026-12-12 03:57 UTC_
+_Updated 2026-12-12 19:25 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
 | 🆕 [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10620747/central-operations-support-executive-in-external-fulfillment) | Karnataka, IND | December 11, 2026 | 2026-12-12 |
-| 🆕 [Financial Analyst, GFS FP&A](https://www.amazon.jobs/en/jobs/10626671/financial-analyst-gfs-fp-a) | Bengaluru, Karnataka, IND | December 11, 2026 | 2026-12-11 |
-| 🆕 [VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10626387/vrmo-seller-onboard-asc-chinese-in-person-verification-var) | Bengaluru, Karnataka, IND | December 10, 2026 | 2026-12-11 |
+| [Financial Analyst, GFS FP&A](https://www.amazon.jobs/en/jobs/10626671/financial-analyst-gfs-fp-a) | Bengaluru, Karnataka, IND | December 11, 2026 | 2026-12-11 |
+| [VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10626387/vrmo-seller-onboard-asc-chinese-in-person-verification-var) | Bengaluru, Karnataka, IND | December 10, 2026 | 2026-12-11 |
 | [Investigation Specialist, TORX Ops - VAR](https://www.amazon.jobs/en/jobs/10624381/investigation-specialist-torx-ops-var) | Bengaluru, Karnataka, IND | December 10, 2026 | 2026-12-10 |
 | [Fin Ops Analyst - AP, Global AP Retail -Finops](https://www.amazon.jobs/en/jobs/10619902/fin-ops-analyst-ap-global-ap-retail-finops) | Hyderabad, Telangana, IND | December 10, 2026 | 2026-12-10 |
 | [Trainer, L&D](https://www.amazon.jobs/en/jobs/10625382/trainer-l-d) | Delhi, Delhi, IND | December 10, 2026 | 2026-12-10 |
@@ -108,14 +108,14 @@ _Updated 2026-12-12 03:57 UTC_
 | [Associate, Quality Services, Address Intelligence and Experience (AIX)](https://www.amazon.jobs/en/jobs/10617505/associate-quality-services-address-intelligence-and-experience-aix) | Chennai, Tamil Nadu, IND | December  1, 2026 | 2026-12-06 |
 | [Applied Scientist I, Print On Demand Science](https://www.amazon.jobs/en/jobs/10618216/applied-scientist-i-print-on-demand-science) | Bengaluru, Karnataka, IND | December  1, 2026 | 2026-12-06 |
 | [Applied Scientist, Print On Demand Science](https://www.amazon.jobs/en/jobs/10618215/applied-scientist-print-on-demand-science) | Bengaluru, Karnataka, IND | December  1, 2026 | 2026-12-06 |
-| [Transportation Specialist, EU Fleet](https://www.amazon.jobs/en/jobs/10616350/transportation-specialist-eu-fleet) | Hyderabad, Telangana, IND | November 30, 2026 | 2026-12-06 |
+| [Transportation Specialist, EU Fleet](https://www.amazon.jobs/en/jobs/10616350/transportation-specialist-eu-fleet) | Mumbai, Maharashtra, IND | November 30, 2026 | 2026-12-06 |
 | [Investigation Specialist - EN (KYC)](https://www.amazon.jobs/en/jobs/10616239/investigation-specialist-en-kyc) | Bengaluru, Karnataka, IND | November 30, 2026 | 2026-12-06 |
 | [Operations Executive, External Fulfillment](https://www.amazon.jobs/en/jobs/10616345/operations-executive-external-fulfillment) | Mumbai, Maharashtra, IND | November 30, 2026 | 2026-12-06 |
 | [Data Center Logistics Specialist, Data Center Logistics Specialist](https://www.amazon.jobs/en/jobs/10615801/data-center-logistics-specialist-data-center-logistics-specialist) | Mumbai, Maharashtra, IND | November 27, 2026 | 2026-12-06 |
 
 ## 💻 Google · SDE (1)
 
-_Updated 2026-12-12 03:57 UTC_
+_Updated 2026-12-12 19:25 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
@@ -123,7 +123,7 @@ _Updated 2026-12-12 03:57 UTC_
 
 ## 🎓 Google · Fresher (13)
 
-_Updated 2026-12-12 03:57 UTC_
+_Updated 2026-12-12 19:25 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
