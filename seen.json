@@ -291,6 +291,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10590909/software-development-engineer-rbs-tech"
    },
    {
+    "id": "10590906",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 11, 2026",
+    "title": "Software Development Engineer, RBS Tech",
+    "url": "https://www.amazon.jobs/en/jobs/10590906/software-development-engineer-rbs-tech"
+   },
+   {
     "id": "10625261",
     "kind": "Fresher",
     "level": "",
@@ -370,6 +379,15 @@
     "posted": "December  4, 2026",
     "title": "Data Engineer I, ISS Central Science and Analytics",
     "url": "https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics"
+   },
+   {
+    "id": "10620747",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Karnataka, IND",
+    "posted": "December 11, 2026",
+    "title": "Central Operations Support Executive, IN External Fulfillment",
+    "url": "https://www.amazon.jobs/en/jobs/10620747/central-operations-support-executive-in-external-fulfillment"
    },
    {
     "id": "10620780",
@@ -813,15 +831,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10621750/transportation-specialist-i-relay-ops"
    },
    {
-    "id": "10615143",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Mumbai, Maharashtra, IND",
-    "posted": "November 26, 2026",
-    "title": "Data Center Technician, Data Center Operations (DCO)",
-    "url": "https://www.amazon.jobs/en/jobs/10615143/data-center-technician-data-center-operations-dco"
-   },
-   {
     "id": "10616345",
     "kind": "Fresher",
     "level": "",
@@ -867,7 +876,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10618215/applied-scientist-print-on-demand-science"
    }
   ],
-  "open_updated": "2026-12-11 10:47 UTC",
+  "open_updated": "2026-12-12 03:57 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -932,6 +941,11 @@
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "SDE",
     "title": "Software Development Engineer, Amazon Regulatory and Trade Services (ARTS Tech)"
+   },
+   "10590906": {
+    "first_seen": "2026-12-12 03:57 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, RBS Tech"
    },
    "10590907": {
     "first_seen": "2026-12-06 08:17 UTC",
@@ -1438,6 +1452,11 @@
     "kind": "SDE",
     "title": "Software Development Engineer II, Amazon Business"
    },
+   "10620747": {
+    "first_seen": "2026-12-12 03:57 UTC",
+    "kind": "Fresher",
+    "title": "Central Operations Support Executive, IN External Fulfillment"
+   },
    "10620761": {
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "Fresher",
@@ -1769,6 +1788,24 @@
   "failures": 0,
   "open": [
    {
+    "id": "142947946210435782",
+    "kind": "SDE",
+    "level": "Early",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "",
+    "title": "Software Engineer, Security/Privacy",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-securityprivacy"
+   },
+   {
+    "id": "120323570323595974",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Navi Mumbai, Maharashtra, India",
+    "posted": "",
+    "title": "Data Center Technician",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/120323570323595974-data-center-technician"
+   },
+   {
     "id": "139460656104383174",
     "kind": "Fresher",
     "level": "Intern & Apprentice",
@@ -1877,7 +1914,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai"
    }
   ],
-  "open_updated": "2026-12-11 10:47 UTC",
+  "open_updated": "2026-12-12 03:57 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1913,6 +1950,11 @@
     "kind": "SDE",
     "title": "Software Engineer III, Infrastructure, Google Cloud"
    },
+   "120323570323595974": {
+    "first_seen": "2026-12-12 03:57 UTC",
+    "kind": "Fresher",
+    "title": "Data Center Technician"
+   },
    "124359162665542342": {
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "Fresher",
@@ -1942,6 +1984,11 @@
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "SDE",
     "title": "Software Engineer III, Datacenter Networking, Google Cloud"
+   },
+   "142947946210435782": {
+    "first_seen": "2026-12-12 03:57 UTC",
+    "kind": "SDE",
+    "title": "Software Engineer, Security/Privacy"
    },
    "75184274717713094": {
     "first_seen": "2026-12-06 08:17 UTC",
@@ -1991,5 +2038,5 @@
   }
  },
  "jobs_page_announced": true,
- "last_checked_day": "2026-12-11"
+ "last_checked_day": "2026-12-12"
 }
