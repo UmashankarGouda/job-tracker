@@ -21,6 +21,24 @@
     "url": "https://www.amazon.jobs/en/jobs/10622990/software-development-engineer-vendor-experience"
    },
    {
+    "id": "10627463",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 13, 2026",
+    "title": "Software Development Engineer, Time & Pay Innovation",
+    "url": "https://www.amazon.jobs/en/jobs/10627463/software-development-engineer-time-pay-innovation"
+   },
+   {
+    "id": "10627460",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 13, 2026",
+    "title": "Software Development Engineer, Time & Pay Innovation",
+    "url": "https://www.amazon.jobs/en/jobs/10627460/software-development-engineer-time-pay-innovation"
+   },
+   {
     "id": "10622919",
     "kind": "SDE",
     "level": "",
@@ -705,6 +723,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10616350/transportation-specialist-eu-fleet"
    },
    {
+    "id": "10627519",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 13, 2026",
+    "title": "ICQA Research Analyst, ICQA",
+    "url": "https://www.amazon.jobs/en/jobs/10627519/icqa-research-analyst-icqa"
+   },
+   {
     "id": "10616239",
     "kind": "Fresher",
     "level": "",
@@ -813,6 +840,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10618692/transportation-specialist-india-transport-execution"
    },
    {
+    "id": "10626666",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 12, 2026",
+    "title": "Business Analyst Support, IES Titan",
+    "url": "https://www.amazon.jobs/en/jobs/10626666/business-analyst-support-ies-titan"
+   },
+   {
     "id": "10622554",
     "kind": "Fresher",
     "level": "",
@@ -856,27 +892,9 @@
     "posted": "December 10, 2026",
     "title": "Quality Assurance Engineer I, Alexa Subscriptions and Monetization",
     "url": "https://www.amazon.jobs/en/jobs/10624591/quality-assurance-engineer-i-alexa-subscriptions-and-monetization"
-   },
-   {
-    "id": "10618216",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  1, 2026",
-    "title": "Applied Scientist I, Print On Demand Science",
-    "url": "https://www.amazon.jobs/en/jobs/10618216/applied-scientist-i-print-on-demand-science"
-   },
-   {
-    "id": "10618215",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  1, 2026",
-    "title": "Applied Scientist, Print On Demand Science",
-    "url": "https://www.amazon.jobs/en/jobs/10618215/applied-scientist-print-on-demand-science"
    }
   ],
-  "open_updated": "2026-12-12 19:25 UTC",
+  "open_updated": "2026-12-13 08:06 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1777,10 +1795,30 @@
     "kind": "Fresher",
     "title": "VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR"
    },
+   "10626666": {
+    "first_seen": "2026-12-13 08:06 UTC",
+    "kind": "Fresher",
+    "title": "Business Analyst Support, IES Titan"
+   },
    "10626671": {
     "first_seen": "2026-12-11 10:47 UTC",
     "kind": "Fresher",
     "title": "Financial Analyst, GFS FP&A"
+   },
+   "10627460": {
+    "first_seen": "2026-12-13 08:06 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Time & Pay Innovation"
+   },
+   "10627463": {
+    "first_seen": "2026-12-13 08:06 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Time & Pay Innovation"
+   },
+   "10627519": {
+    "first_seen": "2026-12-13 08:06 UTC",
+    "kind": "Fresher",
+    "title": "ICQA Research Analyst, ICQA"
    }
   }
  },
@@ -1914,7 +1952,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai"
    }
   ],
-  "open_updated": "2026-12-12 19:25 UTC",
+  "open_updated": "2026-12-13 08:06 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2038,5 +2076,5 @@
   }
  },
  "jobs_page_announced": true,
- "last_checked_day": "2026-12-12"
+ "last_checked_day": "2026-12-13"
 }
