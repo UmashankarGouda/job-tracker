@@ -3,6 +3,15 @@
   "failures": 0,
   "open": [
    {
+    "id": "10627794",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 14, 2026",
+    "title": "SDE I Intern, Amazon University Talent Acquisition",
+    "url": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition"
+   },
+   {
     "id": "10624127",
     "kind": "SDE",
     "level": "",
@@ -309,13 +318,13 @@
     "url": "https://www.amazon.jobs/en/jobs/10590909/software-development-engineer-rbs-tech"
    },
    {
-    "id": "10590906",
-    "kind": "SDE",
+    "id": "10627853",
+    "kind": "Fresher",
     "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December 11, 2026",
-    "title": "Software Development Engineer, RBS Tech",
-    "url": "https://www.amazon.jobs/en/jobs/10590906/software-development-engineer-rbs-tech"
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 14, 2026",
+    "title": "Oracle Applications Functional Analyst - FinTech, FinTech OFA CashApp",
+    "url": "https://www.amazon.jobs/en/jobs/10627853/oracle-applications-functional-analyst-fintech-fintech-ofa-cashapp"
    },
    {
     "id": "10625261",
@@ -325,6 +334,15 @@
     "posted": "December 10, 2026",
     "title": "Data Engineer I, Data Engineer I",
     "url": "https://www.amazon.jobs/en/jobs/10625261/data-engineer-i-data-engineer-i"
+   },
+   {
+    "id": "10627762",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 14, 2026",
+    "title": "Systems Development Engineer I, FO Support, FO Support",
+    "url": "https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support"
    },
    {
     "id": "10624350",
@@ -345,13 +363,22 @@
     "url": "https://www.amazon.jobs/en/jobs/10624370/bi-financial-analyst-affs-accounting-onboarding"
    },
    {
-    "id": "10624279",
+    "id": "10627803",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Kolkata, West Bengal, IND",
+    "posted": "December 14, 2026",
+    "title": "CTL-EDSP, AMZL",
+    "url": "https://www.amazon.jobs/en/jobs/10627803/ctl-edsp-amzl"
+   },
+   {
+    "id": "10627636",
     "kind": "Fresher",
     "level": "",
     "location": "Hyderabad, Telangana, IND",
-    "posted": "December  9, 2026",
-    "title": "Tax Analyst I, Withholding Tax",
-    "url": "https://www.amazon.jobs/en/jobs/10624279/tax-analyst-i-withholding-tax"
+    "posted": "December 14, 2026",
+    "title": "System Development Engineer, Salesforce & AWS Developer, Amazon Shipping",
+    "url": "https://www.amazon.jobs/en/jobs/10627636/system-development-engineer-salesforce-aws-developer-amazon-shipping"
    },
    {
     "id": "10626387",
@@ -372,13 +399,49 @@
     "url": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition"
    },
    {
-    "id": "10624124",
+    "id": "10627598",
     "kind": "Fresher",
     "level": "",
-    "location": "Gurugram, Haryana, IND",
-    "posted": "December  9, 2026",
-    "title": "ICQA Research Analyst, ICQA",
-    "url": "https://www.amazon.jobs/en/jobs/10624124/icqa-research-analyst-icqa"
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 14, 2026",
+    "title": "EF Operation Executive, Vendor flex",
+    "url": "https://www.amazon.jobs/en/jobs/10627598/ef-operation-executive-vendor-flex"
+   },
+   {
+    "id": "10627648",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 14, 2026",
+    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions",
+    "url": "https://www.amazon.jobs/en/jobs/10627648/support-engineer-intelligent-document-processing-cors-rapid-solutions"
+   },
+   {
+    "id": "10627646",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 14, 2026",
+    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions",
+    "url": "https://www.amazon.jobs/en/jobs/10627646/support-engineer-intelligent-document-processing-cors-rapid-solutions"
+   },
+   {
+    "id": "10627647",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 14, 2026",
+    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions",
+    "url": "https://www.amazon.jobs/en/jobs/10627647/support-engineer-intelligent-document-processing-cors-rapid-solutions"
+   },
+   {
+    "id": "10627639",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 14, 2026",
+    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions",
+    "url": "https://www.amazon.jobs/en/jobs/10627639/support-engineer-intelligent-document-processing-cors-rapid-solutions"
    },
    {
     "id": "10624251",
@@ -397,6 +460,15 @@
     "posted": "December  4, 2026",
     "title": "Data Engineer I, ISS Central Science and Analytics",
     "url": "https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics"
+   },
+   {
+    "id": "10627850",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 14, 2026",
+    "title": "ACES Analyst I, ATS ACES",
+    "url": "https://www.amazon.jobs/en/jobs/10627850/aces-analyst-i-ats-aces"
    },
    {
     "id": "10620747",
@@ -442,6 +514,42 @@
     "posted": "December  8, 2026",
     "title": "Quality Assurance Engineer I, Amazon Leo",
     "url": "https://www.amazon.jobs/en/jobs/10622856/quality-assurance-engineer-i-amazon-leo"
+   },
+   {
+    "id": "10627644",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 14, 2026",
+    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions",
+    "url": "https://www.amazon.jobs/en/jobs/10627644/support-engineer-intelligent-document-processing-cors-rapid-solutions"
+   },
+   {
+    "id": "10627624",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 14, 2026",
+    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions",
+    "url": "https://www.amazon.jobs/en/jobs/10627624/support-engineer-intelligent-document-processing-cors-rapid-solutions"
+   },
+   {
+    "id": "10627825",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 14, 2026",
+    "title": "System Development Engineer, Amazon Global Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10627825/system-development-engineer-amazon-global-logistics"
+   },
+   {
+    "id": "10627824",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 14, 2026",
+    "title": "System Development Engineer, Amazon Global Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10627824/system-development-engineer-amazon-global-logistics"
    },
    {
     "id": "10625256",
@@ -777,15 +885,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10621403/vod-lc-specialist-amazon-flex-voice-of-driver-listening-channels"
    },
    {
-    "id": "10615801",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Mumbai, Maharashtra, IND",
-    "posted": "November 27, 2026",
-    "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
-    "url": "https://www.amazon.jobs/en/jobs/10615801/data-center-logistics-specialist-data-center-logistics-specialist"
-   },
-   {
     "id": "10624191",
     "kind": "Fresher",
     "level": "",
@@ -811,90 +910,9 @@
     "posted": "December  1, 2026",
     "title": "Associate, Quality Services",
     "url": "https://www.amazon.jobs/en/jobs/10617514/associate-quality-services"
-   },
-   {
-    "id": "10620601",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  3, 2026",
-    "title": "German AI Benchmarking Specialist, SP Support , International Seller Growth",
-    "url": "https://www.amazon.jobs/en/jobs/10620601/german-ai-benchmarking-specialist-sp-support-international-seller-growth"
-   },
-   {
-    "id": "10617505",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "December  1, 2026",
-    "title": "Associate, Quality Services, Address Intelligence and Experience (AIX)",
-    "url": "https://www.amazon.jobs/en/jobs/10617505/associate-quality-services-address-intelligence-and-experience-aix"
-   },
-   {
-    "id": "10618692",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  2, 2026",
-    "title": "Transportation Specialist, India Transport Execution",
-    "url": "https://www.amazon.jobs/en/jobs/10618692/transportation-specialist-india-transport-execution"
-   },
-   {
-    "id": "10626666",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December 12, 2026",
-    "title": "Business Analyst Support, IES Titan",
-    "url": "https://www.amazon.jobs/en/jobs/10626666/business-analyst-support-ies-titan"
-   },
-   {
-    "id": "10622554",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "December  7, 2026",
-    "title": "Digital Marketing Associate, Optimus",
-    "url": "https://www.amazon.jobs/en/jobs/10622554/digital-marketing-associate-optimus"
-   },
-   {
-    "id": "10621750",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  7, 2026",
-    "title": "Transportation Specialist I, Relay Ops",
-    "url": "https://www.amazon.jobs/en/jobs/10621750/transportation-specialist-i-relay-ops"
-   },
-   {
-    "id": "10616345",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Mumbai, Maharashtra, IND",
-    "posted": "November 30, 2026",
-    "title": "Operations Executive, External Fulfillment",
-    "url": "https://www.amazon.jobs/en/jobs/10616345/operations-executive-external-fulfillment"
-   },
-   {
-    "id": "10620351",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  3, 2026",
-    "title": "Content Editor, CS4 (Customer Service Stores Solutions) Content",
-    "url": "https://www.amazon.jobs/en/jobs/10620351/content-editor-cs4-customer-service-stores-solutions-content"
-   },
-   {
-    "id": "10624591",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 10, 2026",
-    "title": "Quality Assurance Engineer I, Alexa Subscriptions and Monetization",
-    "url": "https://www.amazon.jobs/en/jobs/10624591/quality-assurance-engineer-i-alexa-subscriptions-and-monetization"
    }
   ],
-  "open_updated": "2026-12-13 23:47 UTC",
+  "open_updated": "2026-12-14 12:32 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1819,6 +1837,81 @@
     "first_seen": "2026-12-13 08:06 UTC",
     "kind": "Fresher",
     "title": "ICQA Research Analyst, ICQA"
+   },
+   "10627598": {
+    "first_seen": "2026-12-14 12:32 UTC",
+    "kind": "Fresher",
+    "title": "EF Operation Executive, Vendor flex"
+   },
+   "10627624": {
+    "first_seen": "2026-12-14 12:32 UTC",
+    "kind": "Fresher",
+    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions"
+   },
+   "10627636": {
+    "first_seen": "2026-12-14 12:32 UTC",
+    "kind": "Fresher",
+    "title": "System Development Engineer, Salesforce & AWS Developer, Amazon Shipping"
+   },
+   "10627639": {
+    "first_seen": "2026-12-14 12:32 UTC",
+    "kind": "Fresher",
+    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions"
+   },
+   "10627644": {
+    "first_seen": "2026-12-14 12:32 UTC",
+    "kind": "Fresher",
+    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions"
+   },
+   "10627646": {
+    "first_seen": "2026-12-14 12:32 UTC",
+    "kind": "Fresher",
+    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions"
+   },
+   "10627647": {
+    "first_seen": "2026-12-14 12:32 UTC",
+    "kind": "Fresher",
+    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions"
+   },
+   "10627648": {
+    "first_seen": "2026-12-14 12:32 UTC",
+    "kind": "Fresher",
+    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions"
+   },
+   "10627762": {
+    "first_seen": "2026-12-14 12:32 UTC",
+    "kind": "Fresher",
+    "title": "Systems Development Engineer I, FO Support, FO Support"
+   },
+   "10627794": {
+    "first_seen": "2026-12-14 12:32 UTC",
+    "kind": "SDE",
+    "title": "SDE I Intern, Amazon University Talent Acquisition"
+   },
+   "10627803": {
+    "first_seen": "2026-12-14 12:32 UTC",
+    "kind": "Fresher",
+    "title": "CTL-EDSP, AMZL"
+   },
+   "10627824": {
+    "first_seen": "2026-12-14 12:32 UTC",
+    "kind": "Fresher",
+    "title": "System Development Engineer, Amazon Global Logistics"
+   },
+   "10627825": {
+    "first_seen": "2026-12-14 12:32 UTC",
+    "kind": "Fresher",
+    "title": "System Development Engineer, Amazon Global Logistics"
+   },
+   "10627850": {
+    "first_seen": "2026-12-14 12:32 UTC",
+    "kind": "Fresher",
+    "title": "ACES Analyst I, ATS ACES"
+   },
+   "10627853": {
+    "first_seen": "2026-12-14 12:32 UTC",
+    "kind": "Fresher",
+    "title": "Oracle Applications Functional Analyst - FinTech, FinTech OFA CashApp"
    }
   }
  },
@@ -1833,6 +1926,15 @@
     "posted": "",
     "title": "Software Engineer, Security/Privacy",
     "url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-securityprivacy"
+   },
+   {
+    "id": "108715629858431686",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Gurgaon, Haryana, India",
+    "posted": "",
+    "title": "Cloud Engineer, Data and AI",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai"
    },
    {
     "id": "120323570323595974",
@@ -1941,18 +2043,9 @@
     "posted": "",
     "title": "Data Engineer",
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
-   },
-   {
-    "id": "108715629858431686",
-    "kind": "Fresher",
-    "level": "Early",
-    "location": "Gurgaon, Haryana, India",
-    "posted": "",
-    "title": "Cloud Engineer, Data and AI",
-    "url": "https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai"
    }
   ],
-  "open_updated": "2026-12-13 23:47 UTC",
+  "open_updated": "2026-12-14 12:32 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2076,5 +2169,5 @@
   }
  },
  "jobs_page_announced": true,
- "last_checked_day": "2026-12-13"
+ "last_checked_day": "2026-12-14"
 }
