@@ -147,6 +147,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10605092/software-development-engineer-sw-device-os"
    },
    {
+    "id": "10631343",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 16, 2026",
+    "title": "Software Development Engineer, Advertising Trust, Advertising Trust Tech",
+    "url": "https://www.amazon.jobs/en/jobs/10631343/software-development-engineer-advertising-trust-advertising-trust-tech"
+   },
+   {
     "id": "10602542",
     "kind": "SDE",
     "level": "",
@@ -555,7 +564,7 @@
     "id": "10620780",
     "kind": "Fresher",
     "level": "",
-    "location": "Hyderabad, Telangana, IND",
+    "location": "Mumbai, Maharashtra, IND",
     "posted": "December  4, 2026",
     "title": "Transportation Representative, Transportation Representative",
     "url": "https://www.amazon.jobs/en/jobs/10620780/transportation-representative-transportation-representative"
@@ -829,36 +838,9 @@
     "posted": "December  4, 2026",
     "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
     "url": "https://www.amazon.jobs/en/jobs/10620857/investigation-specialist-de-psme-abbo-verification-operations-variable"
-   },
-   {
-    "id": "10620854",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  4, 2026",
-    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
-    "url": "https://www.amazon.jobs/en/jobs/10620854/investigation-specialist-de-psme-abbo-verification-operations-variable"
-   },
-   {
-    "id": "10620853",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  4, 2026",
-    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
-    "url": "https://www.amazon.jobs/en/jobs/10620853/investigation-specialist-de-psme-abbo-verification-operations-variable"
-   },
-   {
-    "id": "10620852",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  4, 2026",
-    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
-    "url": "https://www.amazon.jobs/en/jobs/10620852/investigation-specialist-de-psme-abbo-verification-operations-variable"
    }
   ],
-  "open_updated": "2026-12-16 15:48 UTC",
+  "open_updated": "2026-12-16 22:54 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1998,6 +1980,11 @@
     "first_seen": "2026-12-16 15:48 UTC",
     "kind": "Fresher",
     "title": "Device Associate, Alexa AI, Alexa ADE DA team"
+   },
+   "10631343": {
+    "first_seen": "2026-12-16 22:54 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Advertising Trust, Advertising Trust Tech"
    }
   }
  },
@@ -2149,7 +2136,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-16 15:48 UTC",
+  "open_updated": "2026-12-16 22:54 UTC",
   "seeded": [
    "SDE",
    "Fresher"
