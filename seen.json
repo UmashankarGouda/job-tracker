@@ -48,15 +48,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10627460/software-development-engineer-time-pay-innovation"
    },
    {
-    "id": "10622919",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  8, 2026",
-    "title": "Software Development Engineer, Device OS",
-    "url": "https://www.amazon.jobs/en/jobs/10622919/software-development-engineer-device-os"
-   },
-   {
     "id": "10618709",
     "kind": "SDE",
     "level": "",
@@ -291,15 +282,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10624515/software-development-engineer-amazon-time-pay-innovation"
    },
    {
-    "id": "10612911",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November 24, 2026",
-    "title": "Software Development Engineer, Finance Technology, FinTech TAX",
-    "url": "https://www.amazon.jobs/en/jobs/10612911/software-development-engineer-finance-technology-fintech-tax"
-   },
-   {
     "id": "10629346",
     "kind": "Fresher",
     "level": "",
@@ -343,6 +325,15 @@
     "posted": "December 14, 2026",
     "title": "Quality Assurance Engineer I, Alexa Connectivity Devices",
     "url": "https://www.amazon.jobs/en/jobs/10628384/quality-assurance-engineer-i-alexa-connectivity-devices"
+   },
+   {
+    "id": "10629155",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 15, 2026",
+    "title": "Associate Site Merchandiser, Amazon Prime",
+    "url": "https://www.amazon.jobs/en/jobs/10629155/associate-site-merchandiser-amazon-prime"
    },
    {
     "id": "10627853",
@@ -406,6 +397,15 @@
     "posted": "December 14, 2026",
     "title": "System Development Engineer, Salesforce & AWS Developer, Amazon Shipping",
     "url": "https://www.amazon.jobs/en/jobs/10627636/system-development-engineer-salesforce-aws-developer-amazon-shipping"
+   },
+   {
+    "id": "10630592",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 16, 2026",
+    "title": "Risk Specialist - Spanish, SPIV-IPI",
+    "url": "https://www.amazon.jobs/en/jobs/10630592/risk-specialist-spanish-spiv-ipi"
    },
    {
     "id": "10626387",
@@ -525,6 +525,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10624251/support-engineer-intelligent-document-processing-cors-rapid-solutions"
    },
    {
+    "id": "10630623",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 16, 2026",
+    "title": "Device Associate, Alexa AI, Alexa ADE DA team",
+    "url": "https://www.amazon.jobs/en/jobs/10630623/device-associate-alexa-ai-alexa-ade-da-team"
+   },
+   {
     "id": "10620761",
     "kind": "Fresher",
     "level": "",
@@ -570,6 +579,96 @@
     "url": "https://www.amazon.jobs/en/jobs/10622856/quality-assurance-engineer-i-amazon-leo"
    },
    {
+    "id": "10627494",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 16, 2026",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10627494/campaign-ops-associate-gss-campaign-operations"
+   },
+   {
+    "id": "10626799",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 16, 2026",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10626799/campaign-ops-associate-gss-campaign-operations"
+   },
+   {
+    "id": "10626797",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 16, 2026",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10626797/campaign-ops-associate-gss-campaign-operations"
+   },
+   {
+    "id": "10628118",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 16, 2026",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10628118/campaign-ops-associate-gss-campaign-operations"
+   },
+   {
+    "id": "10626798",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 16, 2026",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10626798/campaign-ops-associate-gss-campaign-operations"
+   },
+   {
+    "id": "10628131",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 16, 2026",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10628131/campaign-ops-associate-gss-campaign-operations"
+   },
+   {
+    "id": "10626795",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 16, 2026",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10626795/campaign-ops-associate-gss-campaign-operations"
+   },
+   {
+    "id": "10626796",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 16, 2026",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10626796/campaign-ops-associate-gss-campaign-operations"
+   },
+   {
+    "id": "10626794",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 16, 2026",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10626794/campaign-ops-associate-gss-campaign-operations"
+   },
+   {
+    "id": "10628120",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 16, 2026",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10628120/campaign-ops-associate-gss-campaign-operations"
+   },
+   {
     "id": "10627644",
     "kind": "Fresher",
     "level": "",
@@ -586,6 +685,15 @@
     "posted": "December 14, 2026",
     "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions",
     "url": "https://www.amazon.jobs/en/jobs/10627624/support-engineer-intelligent-document-processing-cors-rapid-solutions"
+   },
+   {
+    "id": "10628119",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 16, 2026",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10628119/campaign-ops-associate-gss-campaign-operations"
    },
    {
     "id": "10627825",
@@ -748,144 +856,9 @@
     "posted": "December  4, 2026",
     "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
     "url": "https://www.amazon.jobs/en/jobs/10620852/investigation-specialist-de-psme-abbo-verification-operations-variable"
-   },
-   {
-    "id": "10620851",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  4, 2026",
-    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
-    "url": "https://www.amazon.jobs/en/jobs/10620851/investigation-specialist-de-psme-abbo-verification-operations-variable"
-   },
-   {
-    "id": "10620856",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  4, 2026",
-    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
-    "url": "https://www.amazon.jobs/en/jobs/10620856/investigation-specialist-de-psme-abbo-verification-operations-variable"
-   },
-   {
-    "id": "10625382",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Delhi, Delhi, IND",
-    "posted": "December 10, 2026",
-    "title": "Trainer, L&D",
-    "url": "https://www.amazon.jobs/en/jobs/10625382/trainer-l-d"
-   },
-   {
-    "id": "10626671",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December 11, 2026",
-    "title": "Financial Analyst, GFS FP&A",
-    "url": "https://www.amazon.jobs/en/jobs/10626671/financial-analyst-gfs-fp-a"
-   },
-   {
-    "id": "10620850",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  4, 2026",
-    "title": "Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)",
-    "url": "https://www.amazon.jobs/en/jobs/10620850/investigation-specialist-fr-amazon-business-biz-operations-abbizops"
-   },
-   {
-    "id": "10620849",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  4, 2026",
-    "title": "Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)",
-    "url": "https://www.amazon.jobs/en/jobs/10620849/investigation-specialist-fr-amazon-business-biz-operations-abbizops"
-   },
-   {
-    "id": "10620855",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  4, 2026",
-    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
-    "url": "https://www.amazon.jobs/en/jobs/10620855/investigation-specialist-de-psme-abbo-verification-operations-variable"
-   },
-   {
-    "id": "10620874",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  4, 2026",
-    "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
-    "url": "https://www.amazon.jobs/en/jobs/10620874/investigation-specialist-de-psme-abbo-verification-operations-variable"
-   },
-   {
-    "id": "10620798",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Mumbai, Maharashtra, IND",
-    "posted": "December  4, 2026",
-    "title": "SPS Associate, SPS",
-    "url": "https://www.amazon.jobs/en/jobs/10620798/sps-associate-sps"
-   },
-   {
-    "id": "10620797",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Kolkata, West Bengal, IND",
-    "posted": "December  4, 2026",
-    "title": "SPS Associate, SPS",
-    "url": "https://www.amazon.jobs/en/jobs/10620797/sps-associate-sps"
-   },
-   {
-    "id": "10621807",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  7, 2026",
-    "title": "SPS Associate, SPS",
-    "url": "https://www.amazon.jobs/en/jobs/10621807/sps-associate-sps"
-   },
-   {
-    "id": "10621808",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Mumbai, Maharashtra, IND",
-    "posted": "December  7, 2026",
-    "title": "SPS Associate, SPS",
-    "url": "https://www.amazon.jobs/en/jobs/10621808/sps-associate-sps"
-   },
-   {
-    "id": "10621806",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Mumbai, Maharashtra, IND",
-    "posted": "December  7, 2026",
-    "title": "SPS Associate, SPS",
-    "url": "https://www.amazon.jobs/en/jobs/10621806/sps-associate-sps"
-   },
-   {
-    "id": "10621805",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Kolkata, West Bengal, IND",
-    "posted": "December  7, 2026",
-    "title": "SPS Associate, SPS",
-    "url": "https://www.amazon.jobs/en/jobs/10621805/sps-associate-sps"
-   },
-   {
-    "id": "10616350",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Mumbai, Maharashtra, IND",
-    "posted": "November 30, 2026",
-    "title": "Transportation Specialist, EU Fleet",
-    "url": "https://www.amazon.jobs/en/jobs/10616350/transportation-specialist-eu-fleet"
    }
   ],
-  "open_updated": "2026-12-16 04:49 UTC",
+  "open_updated": "2026-12-16 15:48 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1801,6 +1774,36 @@
     "kind": "Fresher",
     "title": "Financial Analyst, GFS FP&A"
    },
+   "10626794": {
+    "first_seen": "2026-12-16 15:48 UTC",
+    "kind": "Fresher",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations"
+   },
+   "10626795": {
+    "first_seen": "2026-12-16 15:48 UTC",
+    "kind": "Fresher",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations"
+   },
+   "10626796": {
+    "first_seen": "2026-12-16 15:48 UTC",
+    "kind": "Fresher",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations"
+   },
+   "10626797": {
+    "first_seen": "2026-12-16 15:48 UTC",
+    "kind": "Fresher",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations"
+   },
+   "10626798": {
+    "first_seen": "2026-12-16 15:48 UTC",
+    "kind": "Fresher",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations"
+   },
+   "10626799": {
+    "first_seen": "2026-12-16 15:48 UTC",
+    "kind": "Fresher",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations"
+   },
    "10627460": {
     "first_seen": "2026-12-13 08:06 UTC",
     "kind": "SDE",
@@ -1810,6 +1813,11 @@
     "first_seen": "2026-12-13 08:06 UTC",
     "kind": "SDE",
     "title": "Software Development Engineer, Time & Pay Innovation"
+   },
+   "10627494": {
+    "first_seen": "2026-12-16 15:48 UTC",
+    "kind": "Fresher",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations"
    },
    "10627519": {
     "first_seen": "2026-12-13 08:06 UTC",
@@ -1901,6 +1909,26 @@
     "kind": "Fresher",
     "title": "Quality Assurance Engineer I, Alexa Connectivity Devices"
    },
+   "10628118": {
+    "first_seen": "2026-12-16 15:48 UTC",
+    "kind": "Fresher",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations"
+   },
+   "10628119": {
+    "first_seen": "2026-12-16 15:48 UTC",
+    "kind": "Fresher",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations"
+   },
+   "10628120": {
+    "first_seen": "2026-12-16 15:48 UTC",
+    "kind": "Fresher",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations"
+   },
+   "10628131": {
+    "first_seen": "2026-12-16 15:48 UTC",
+    "kind": "Fresher",
+    "title": "Campaign Ops Associate, GSS-Campaign Operations"
+   },
    "10628139": {
     "first_seen": "2026-12-15 10:20 UTC",
     "kind": "Fresher",
@@ -1936,6 +1964,11 @@
     "kind": "Fresher",
     "title": "Quality Assurance Engineer I, Alexa Connectivity Devices"
    },
+   "10629155": {
+    "first_seen": "2026-12-16 15:48 UTC",
+    "kind": "Fresher",
+    "title": "Associate Site Merchandiser, Amazon Prime"
+   },
    "10629346": {
     "first_seen": "2026-12-16 04:49 UTC",
     "kind": "Fresher",
@@ -1955,6 +1988,16 @@
     "first_seen": "2026-12-16 04:49 UTC",
     "kind": "Fresher",
     "title": "VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR"
+   },
+   "10630592": {
+    "first_seen": "2026-12-16 15:48 UTC",
+    "kind": "Fresher",
+    "title": "Risk Specialist - Spanish, SPIV-IPI"
+   },
+   "10630623": {
+    "first_seen": "2026-12-16 15:48 UTC",
+    "kind": "Fresher",
+    "title": "Device Associate, Alexa AI, Alexa ADE DA team"
    }
   }
  },
@@ -2106,7 +2149,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-16 04:49 UTC",
+  "open_updated": "2026-12-16 15:48 UTC",
   "seeded": [
    "SDE",
    "Fresher"
