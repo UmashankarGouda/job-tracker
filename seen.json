@@ -300,31 +300,13 @@
     "url": "https://www.amazon.jobs/en/jobs/10612911/software-development-engineer-finance-technology-fintech-tax"
    },
    {
-    "id": "10590907",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November  3, 2026",
-    "title": "Software Development Engineer, RBS Tech",
-    "url": "https://www.amazon.jobs/en/jobs/10590907/software-development-engineer-rbs-tech"
-   },
-   {
-    "id": "10587759",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "October 23, 2026",
-    "title": "Software Development Engineer, Amazon Photos",
-    "url": "https://www.amazon.jobs/en/jobs/10587759/software-development-engineer-amazon-photos"
-   },
-   {
-    "id": "10628178",
+    "id": "10629346",
     "kind": "Fresher",
     "level": "",
     "location": "Mumbai, Maharashtra, IND",
     "posted": "December 15, 2026",
-    "title": "Transportation Specialist, EU Fleet",
-    "url": "https://www.amazon.jobs/en/jobs/10628178/transportation-specialist-eu-fleet"
+    "title": "HR Associate Partner",
+    "url": "https://www.amazon.jobs/en/jobs/10629346/hr-associate-partner"
    },
    {
     "id": "10628177",
@@ -334,24 +316,6 @@
     "posted": "December 15, 2026",
     "title": "Transportation Specialist, EU Fleet",
     "url": "https://www.amazon.jobs/en/jobs/10628177/transportation-specialist-eu-fleet"
-   },
-   {
-    "id": "10628172",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Delhi, IND",
-    "posted": "December 14, 2026",
-    "title": "Transportation Specialist, EU Fleet",
-    "url": "https://www.amazon.jobs/en/jobs/10628172/transportation-specialist-eu-fleet"
-   },
-   {
-    "id": "10628173",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Uttar Pradesh, IND",
-    "posted": "December 14, 2026",
-    "title": "Transportation Specialist, EU Fleet",
-    "url": "https://www.amazon.jobs/en/jobs/10628173/transportation-specialist-eu-fleet"
    },
    {
     "id": "10627610",
@@ -451,6 +415,33 @@
     "posted": "December 10, 2026",
     "title": "VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR",
     "url": "https://www.amazon.jobs/en/jobs/10626387/vrmo-seller-onboard-asc-chinese-in-person-verification-var"
+   },
+   {
+    "id": "10630272",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 15, 2026",
+    "title": "VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR",
+    "url": "https://www.amazon.jobs/en/jobs/10630272/vrmo-seller-onboard-asc-chinese-in-person-verification-var"
+   },
+   {
+    "id": "10630276",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 15, 2026",
+    "title": "VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR",
+    "url": "https://www.amazon.jobs/en/jobs/10630276/vrmo-seller-onboard-asc-chinese-in-person-verification-var"
+   },
+   {
+    "id": "10630274",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 15, 2026",
+    "title": "VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR",
+    "url": "https://www.amazon.jobs/en/jobs/10630274/vrmo-seller-onboard-asc-chinese-in-person-verification-var"
    },
    {
     "id": "10628139",
@@ -892,36 +883,9 @@
     "posted": "November 30, 2026",
     "title": "Transportation Specialist, EU Fleet",
     "url": "https://www.amazon.jobs/en/jobs/10616350/transportation-specialist-eu-fleet"
-   },
-   {
-    "id": "10627519",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December 13, 2026",
-    "title": "ICQA Research Analyst, ICQA",
-    "url": "https://www.amazon.jobs/en/jobs/10627519/icqa-research-analyst-icqa"
-   },
-   {
-    "id": "10616239",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November 30, 2026",
-    "title": "Investigation Specialist - EN (KYC)",
-    "url": "https://www.amazon.jobs/en/jobs/10616239/investigation-specialist-en-kyc"
-   },
-   {
-    "id": "10617616",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "December  1, 2026",
-    "title": "Associate, Quality Services",
-    "url": "https://www.amazon.jobs/en/jobs/10617616/associate-quality-services"
    }
   ],
-  "open_updated": "2026-12-15 10:20 UTC",
+  "open_updated": "2026-12-16 04:49 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1971,6 +1935,26 @@
     "first_seen": "2026-12-15 10:20 UTC",
     "kind": "Fresher",
     "title": "Quality Assurance Engineer I, Alexa Connectivity Devices"
+   },
+   "10629346": {
+    "first_seen": "2026-12-16 04:49 UTC",
+    "kind": "Fresher",
+    "title": "HR Associate Partner"
+   },
+   "10630272": {
+    "first_seen": "2026-12-16 04:49 UTC",
+    "kind": "Fresher",
+    "title": "VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR"
+   },
+   "10630274": {
+    "first_seen": "2026-12-16 04:49 UTC",
+    "kind": "Fresher",
+    "title": "VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR"
+   },
+   "10630276": {
+    "first_seen": "2026-12-16 04:49 UTC",
+    "kind": "Fresher",
+    "title": "VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR"
    }
   }
  },
@@ -1985,6 +1969,24 @@
     "posted": "",
     "title": "Software Engineer, Security/Privacy",
     "url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-securityprivacy"
+   },
+   {
+    "id": "112458042095608518",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Navi Mumbai, Maharashtra, India",
+    "posted": "",
+    "title": "Administrative Business Partner (English)",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/112458042095608518-administrative-business-partner-english"
+   },
+   {
+    "id": "106915403979989702",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Mumbai, Maharashtra, India",
+    "posted": "",
+    "title": "Account Strategist, Commerce, Mid-Market Sales, Google Customer Solutions",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/106915403979989702-account-strategist-commerce-midmarket-sales-google-customer-solutions"
    },
    {
     "id": "137199115304870598",
@@ -2104,7 +2106,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-15 10:20 UTC",
+  "open_updated": "2026-12-16 04:49 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2114,6 +2116,11 @@
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "Fresher",
     "title": "Data Center Facilities Technician I, Electrical"
+   },
+   "106915403979989702": {
+    "first_seen": "2026-12-16 04:49 UTC",
+    "kind": "Fresher",
+    "title": "Account Strategist, Commerce, Mid-Market Sales, Google Customer Solutions"
    },
    "107032842344506054": {
     "first_seen": "2026-12-06 08:17 UTC",
@@ -2139,6 +2146,11 @@
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "SDE",
     "title": "Software Engineer III, Infrastructure, Google Cloud"
+   },
+   "112458042095608518": {
+    "first_seen": "2026-12-16 04:49 UTC",
+    "kind": "Fresher",
+    "title": "Administrative Business Partner (English)"
    },
    "120323570323595974": {
     "first_seen": "2026-12-12 03:57 UTC",
@@ -2233,5 +2245,5 @@
   }
  },
  "jobs_page_announced": true,
- "last_checked_day": "2026-12-15"
+ "last_checked_day": "2026-12-16"
 }

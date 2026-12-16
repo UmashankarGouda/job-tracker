@@ -1,15 +1,15 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-15 10:20 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-16 04:49 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
-## 💻 Amazon · SDE (36)
+## 💻 Amazon · SDE (34)
 
-_Updated 2026-12-15 10:20 UTC_
+_Updated 2026-12-16 04:49 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
 | 🆕 [Software Development Engineer, Prime Video - Linear Experience](https://www.amazon.jobs/en/jobs/10618709/software-development-engineer-prime-video-linear-experience) | Bengaluru, Karnataka, IND | December 15, 2026 | 2026-12-15 |
-| 🆕 [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
+| [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
 | [Software Development Engineer, Time & Pay Innovation](https://www.amazon.jobs/en/jobs/10627463/software-development-engineer-time-pay-innovation) | Hyderabad, Telangana, IND | December 13, 2026 | 2026-12-13 |
 | [Software Development Engineer, Time & Pay Innovation](https://www.amazon.jobs/en/jobs/10627460/software-development-engineer-time-pay-innovation) | Hyderabad, Telangana, IND | December 13, 2026 | 2026-12-13 |
 | [Software Development Engineer, Amazon Time & Pay Innovation](https://www.amazon.jobs/en/jobs/10624515/software-development-engineer-amazon-time-pay-innovation) | Hyderabad, Telangana, IND | December 11, 2026 | 2026-12-11 |
@@ -38,43 +38,41 @@ _Updated 2026-12-15 10:20 UTC_
 | [Software Development Engineer, IN Amazon Business](https://www.amazon.jobs/en/jobs/10603992/software-development-engineer-in-amazon-business) | Bengaluru, Karnataka, IND | November 13, 2026 | 2026-12-06 |
 | [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) | Hyderabad, Telangana, IND | November 11, 2026 | 2026-12-06 |
 | [Software Development Engineer, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | November  4, 2026 | 2026-12-06 |
-| [Software Development Engineer, RBS Tech](https://www.amazon.jobs/en/jobs/10590907/software-development-engineer-rbs-tech) | Bengaluru, Karnataka, IND | November  3, 2026 | 2026-12-06 |
 | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10593656/software-development-engineer) | Hyderabad, Telangana, IND | October 30, 2026 | 2026-12-06 |
 | [Software Development Engineer, Alexa Connections](https://www.amazon.jobs/en/jobs/10592247/software-development-engineer-alexa-connections) | Chennai, Tamil Nadu, IND | October 29, 2026 | 2026-12-06 |
 | [Software Development Engineer, Amazon Regulatory and Trade Services (ARTS Tech)](https://www.amazon.jobs/en/jobs/10590891/software-development-engineer-amazon-regulatory-and-trade-services-arts-tech) | Bengaluru, Karnataka, IND | October 28, 2026 | 2026-12-06 |
 | [Software Development Engineer - Connectivity, Emerging Device Software](https://www.amazon.jobs/en/jobs/10589519/software-development-engineer-connectivity-emerging-device-software) | Bengaluru, Karnataka, IND | October 27, 2026 | 2026-12-06 |
-| [Software Development Engineer, Amazon Photos](https://www.amazon.jobs/en/jobs/10587759/software-development-engineer-amazon-photos) | Bengaluru, Karnataka, IND | October 23, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (66)
+## 🎓 Amazon · Fresher (64)
 
-_Updated 2026-12-15 10:20 UTC_
+_Updated 2026-12-16 04:49 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
-| 🆕 [Transportation Specialist, EU Fleet](https://www.amazon.jobs/en/jobs/10628178/transportation-specialist-eu-fleet) | Mumbai, Maharashtra, IND | December 15, 2026 | 2026-12-15 |
+| 🆕 [HR Associate Partner](https://www.amazon.jobs/en/jobs/10629346/hr-associate-partner) | Mumbai, Maharashtra, IND | December 15, 2026 | 2026-12-16 |
+| 🆕 [VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10630272/vrmo-seller-onboard-asc-chinese-in-person-verification-var) | Bengaluru, Karnataka, IND | December 15, 2026 | 2026-12-16 |
+| 🆕 [VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10630276/vrmo-seller-onboard-asc-chinese-in-person-verification-var) | Bengaluru, Karnataka, IND | December 15, 2026 | 2026-12-16 |
+| 🆕 [VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10630274/vrmo-seller-onboard-asc-chinese-in-person-verification-var) | Bengaluru, Karnataka, IND | December 15, 2026 | 2026-12-16 |
 | 🆕 [Transportation Specialist, EU Fleet](https://www.amazon.jobs/en/jobs/10628177/transportation-specialist-eu-fleet) | Andhra Pradesh, IND | December 15, 2026 | 2026-12-15 |
-| 🆕 [Transportation Specialist, EU Fleet](https://www.amazon.jobs/en/jobs/10628172/transportation-specialist-eu-fleet) | Delhi, IND | December 14, 2026 | 2026-12-15 |
-| 🆕 [Transportation Specialist, EU Fleet](https://www.amazon.jobs/en/jobs/10628173/transportation-specialist-eu-fleet) | Uttar Pradesh, IND | December 14, 2026 | 2026-12-15 |
 | 🆕 [Data Center Security Intern, Data Center Security](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | Mumbai, Maharashtra, IND | December 14, 2026 | 2026-12-15 |
 | 🆕 [Quality Assurance Engineer I, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10628059/quality-assurance-engineer-i-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-15 |
 | 🆕 [Quality Assurance Engineer I, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10628384/quality-assurance-engineer-i-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-15 |
 | 🆕 [Risk Specialist I, Transportation Controllership](https://www.amazon.jobs/en/jobs/10628139/risk-specialist-i-transportation-controllership) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-15 |
 | 🆕 [System Development Engineer I, Transportation Financial System](https://www.amazon.jobs/en/jobs/10628226/system-development-engineer-i-transportation-financial-system) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-15 |
-| 🆕 [Oracle Applications Functional Analyst - FinTech, FinTech OFA CashApp](https://www.amazon.jobs/en/jobs/10627853/oracle-applications-functional-analyst-fintech-fintech-ofa-cashapp) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-14 |
-| 🆕 [Systems Development Engineer I, FO Support, FO Support](https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-14 |
-| 🆕 [CTL-EDSP, AMZL](https://www.amazon.jobs/en/jobs/10627803/ctl-edsp-amzl) | Kolkata, West Bengal, IND | December 14, 2026 | 2026-12-14 |
-| 🆕 [System Development Engineer, Salesforce & AWS Developer, Amazon Shipping](https://www.amazon.jobs/en/jobs/10627636/system-development-engineer-salesforce-aws-developer-amazon-shipping) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-14 |
-| 🆕 [EF Operation Executive, Vendor flex](https://www.amazon.jobs/en/jobs/10627598/ef-operation-executive-vendor-flex) | Chennai, Tamil Nadu, IND | December 14, 2026 | 2026-12-14 |
-| 🆕 [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10627648/support-engineer-intelligent-document-processing-cors-rapid-solutions) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
-| 🆕 [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10627646/support-engineer-intelligent-document-processing-cors-rapid-solutions) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
-| 🆕 [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10627647/support-engineer-intelligent-document-processing-cors-rapid-solutions) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
-| 🆕 [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10627639/support-engineer-intelligent-document-processing-cors-rapid-solutions) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
-| 🆕 [ACES Analyst I, ATS ACES](https://www.amazon.jobs/en/jobs/10627850/aces-analyst-i-ats-aces) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
-| 🆕 [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10627644/support-engineer-intelligent-document-processing-cors-rapid-solutions) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
-| 🆕 [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10627624/support-engineer-intelligent-document-processing-cors-rapid-solutions) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
-| 🆕 [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10627825/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-14 |
-| 🆕 [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10627824/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-14 |
-| [ICQA Research Analyst, ICQA](https://www.amazon.jobs/en/jobs/10627519/icqa-research-analyst-icqa) | Bengaluru, Karnataka, IND | December 13, 2026 | 2026-12-13 |
+| [Oracle Applications Functional Analyst - FinTech, FinTech OFA CashApp](https://www.amazon.jobs/en/jobs/10627853/oracle-applications-functional-analyst-fintech-fintech-ofa-cashapp) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-14 |
+| [Systems Development Engineer I, FO Support, FO Support](https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-14 |
+| [CTL-EDSP, AMZL](https://www.amazon.jobs/en/jobs/10627803/ctl-edsp-amzl) | Kolkata, West Bengal, IND | December 14, 2026 | 2026-12-14 |
+| [System Development Engineer, Salesforce & AWS Developer, Amazon Shipping](https://www.amazon.jobs/en/jobs/10627636/system-development-engineer-salesforce-aws-developer-amazon-shipping) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-14 |
+| [EF Operation Executive, Vendor flex](https://www.amazon.jobs/en/jobs/10627598/ef-operation-executive-vendor-flex) | Chennai, Tamil Nadu, IND | December 14, 2026 | 2026-12-14 |
+| [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10627648/support-engineer-intelligent-document-processing-cors-rapid-solutions) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
+| [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10627646/support-engineer-intelligent-document-processing-cors-rapid-solutions) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
+| [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10627647/support-engineer-intelligent-document-processing-cors-rapid-solutions) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
+| [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10627639/support-engineer-intelligent-document-processing-cors-rapid-solutions) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
+| [ACES Analyst I, ATS ACES](https://www.amazon.jobs/en/jobs/10627850/aces-analyst-i-ats-aces) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
+| [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10627644/support-engineer-intelligent-document-processing-cors-rapid-solutions) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
+| [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10627624/support-engineer-intelligent-document-processing-cors-rapid-solutions) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
+| [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10627825/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-14 |
+| [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10627824/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-14 |
 | [Financial Analyst, GFS FP&A](https://www.amazon.jobs/en/jobs/10626671/financial-analyst-gfs-fp-a) | Bengaluru, Karnataka, IND | December 11, 2026 | 2026-12-11 |
 | [VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10626387/vrmo-seller-onboard-asc-chinese-in-person-verification-var) | Bengaluru, Karnataka, IND | December 10, 2026 | 2026-12-11 |
 | [Fin Ops Analyst - AP, Global AP Retail -Finops](https://www.amazon.jobs/en/jobs/10619902/fin-ops-analyst-ap-global-ap-retail-finops) | Hyderabad, Telangana, IND | December 10, 2026 | 2026-12-10 |
@@ -114,24 +112,24 @@ _Updated 2026-12-15 10:20 UTC_
 | [SPS Associate, SPS](https://www.amazon.jobs/en/jobs/10620798/sps-associate-sps) | Mumbai, Maharashtra, IND | December  4, 2026 | 2026-12-06 |
 | [SPS Associate, SPS](https://www.amazon.jobs/en/jobs/10620797/sps-associate-sps) | Kolkata, West Bengal, IND | December  4, 2026 | 2026-12-06 |
 | [Investigation Specialist, AbbizOps](https://www.amazon.jobs/en/jobs/10617494/investigation-specialist-abbizops) | Bengaluru, Karnataka, IND | December  1, 2026 | 2026-12-06 |
-| [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10617616/associate-quality-services) | Chennai, Tamil Nadu, IND | December  1, 2026 | 2026-12-06 |
 | [Transportation Specialist, EU Fleet](https://www.amazon.jobs/en/jobs/10616350/transportation-specialist-eu-fleet) | Mumbai, Maharashtra, IND | November 30, 2026 | 2026-12-06 |
-| [Investigation Specialist - EN (KYC)](https://www.amazon.jobs/en/jobs/10616239/investigation-specialist-en-kyc) | Bengaluru, Karnataka, IND | November 30, 2026 | 2026-12-06 |
 
 ## 💻 Google · SDE (1)
 
-_Updated 2026-12-15 10:20 UTC_
+_Updated 2026-12-16 04:49 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 | [Software Engineer, Security/Privacy](https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-securityprivacy) | Hyderabad, Telangana, India | Early | 2026-12-12 |
 
-## 🎓 Google · Fresher (13)
+## 🎓 Google · Fresher (15)
 
-_Updated 2026-12-15 10:20 UTC_
+_Updated 2026-12-16 04:49 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
+| 🆕 [Administrative Business Partner (English)](https://www.google.com/about/careers/applications/jobs/results/112458042095608518-administrative-business-partner-english) | Navi Mumbai, Maharashtra, India | Early | 2026-12-16 |
+| 🆕 [Account Strategist, Commerce, Mid-Market Sales, Google Customer Solutions](https://www.google.com/about/careers/applications/jobs/results/106915403979989702-account-strategist-commerce-midmarket-sales-google-customer-solutions) | Mumbai, Maharashtra, India | Early | 2026-12-16 |
 | 🆕 [Data Center Technician II](https://www.google.com/about/careers/applications/jobs/results/137199115304870598-data-center-technician-ii) | Mumbai, Maharashtra, India | Early | 2026-12-15 |
 | [Data Center Technician](https://www.google.com/about/careers/applications/jobs/results/120323570323595974-data-center-technician) | Navi Mumbai, Maharashtra, India | Early | 2026-12-12 |
 | [Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)](https://www.google.com/about/careers/applications/jobs/results/139460656104383174-customer-and-partner-solutions-engineering-intern-bsms-summer-2027-english) | Bengaluru, Karnataka, India | Intern & Apprentice | 2026-12-10 |
