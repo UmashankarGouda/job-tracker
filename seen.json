@@ -282,24 +282,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10590891/software-development-engineer-amazon-regulatory-and-trade-services-arts-tech"
    },
    {
-    "id": "10589519",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "October 27, 2026",
-    "title": "Software Development Engineer - Connectivity, Emerging Device Software",
-    "url": "https://www.amazon.jobs/en/jobs/10589519/software-development-engineer-connectivity-emerging-device-software"
-   },
-   {
-    "id": "10624515",
-    "kind": "SDE",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 11, 2026",
-    "title": "Software Development Engineer, Amazon Time & Pay Innovation",
-    "url": "https://www.amazon.jobs/en/jobs/10624515/software-development-engineer-amazon-time-pay-innovation"
-   },
-   {
     "id": "10631741",
     "kind": "Fresher",
     "level": "",
@@ -759,7 +741,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10624106/system-development-engineer"
    }
   ],
-  "open_updated": "2026-12-17 20:41 UTC",
+  "open_updated": "2026-12-17 23:54 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2094,7 +2076,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-17 20:41 UTC",
+  "open_updated": "2026-12-17 23:54 UTC",
   "seeded": [
    "SDE",
    "Fresher"

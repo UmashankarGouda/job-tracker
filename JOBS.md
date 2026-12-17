@@ -1,20 +1,19 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-17 20:41 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-17 23:54 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
-## 💻 Amazon · SDE (34)
+## 💻 Amazon · SDE (32)
 
-_Updated 2026-12-17 20:41 UTC_
+_Updated 2026-12-17 23:54 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
 | 🆕 [Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS](https://www.amazon.jobs/en/jobs/10615126/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss) | Hyderabad, Telangana, IND | December 17, 2026 | 2026-12-17 |
-| 🆕 [Software Development Engineer, Advertising Trust, Advertising Trust Tech](https://www.amazon.jobs/en/jobs/10631343/software-development-engineer-advertising-trust-advertising-trust-tech) | Bengaluru, Karnataka, IND | December 16, 2026 | 2026-12-16 |
+| [Software Development Engineer, Advertising Trust, Advertising Trust Tech](https://www.amazon.jobs/en/jobs/10631343/software-development-engineer-advertising-trust-advertising-trust-tech) | Bengaluru, Karnataka, IND | December 16, 2026 | 2026-12-16 |
 | [Software Development Engineer, Prime Video - Linear Experience](https://www.amazon.jobs/en/jobs/10618709/software-development-engineer-prime-video-linear-experience) | Bengaluru, Karnataka, IND | December 15, 2026 | 2026-12-15 |
 | [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
 | [Software Development Engineer, Time & Pay Innovation](https://www.amazon.jobs/en/jobs/10627463/software-development-engineer-time-pay-innovation) | Hyderabad, Telangana, IND | December 13, 2026 | 2026-12-13 |
 | [Software Development Engineer, Time & Pay Innovation](https://www.amazon.jobs/en/jobs/10627460/software-development-engineer-time-pay-innovation) | Hyderabad, Telangana, IND | December 13, 2026 | 2026-12-13 |
-| [Software Development Engineer, Amazon Time & Pay Innovation](https://www.amazon.jobs/en/jobs/10624515/software-development-engineer-amazon-time-pay-innovation) | Hyderabad, Telangana, IND | December 11, 2026 | 2026-12-11 |
 | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10624127/software-development-engineer) | Hyderabad, Telangana, IND | December  9, 2026 | 2026-12-09 |
 | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10613775/software-development-engineer) | Hyderabad, Telangana, IND | November 25, 2026 | 2026-12-09 |
 | [Software Development Engineer, Amazon](https://www.amazon.jobs/en/jobs/10623362/software-development-engineer-amazon) | Bengaluru, Karnataka, IND | December  8, 2026 | 2026-12-09 |
@@ -41,11 +40,10 @@ _Updated 2026-12-17 20:41 UTC_
 | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10593656/software-development-engineer) | Hyderabad, Telangana, IND | October 30, 2026 | 2026-12-06 |
 | [Software Development Engineer, Alexa Connections](https://www.amazon.jobs/en/jobs/10592247/software-development-engineer-alexa-connections) | Chennai, Tamil Nadu, IND | October 29, 2026 | 2026-12-06 |
 | [Software Development Engineer, Amazon Regulatory and Trade Services (ARTS Tech)](https://www.amazon.jobs/en/jobs/10590891/software-development-engineer-amazon-regulatory-and-trade-services-arts-tech) | Bengaluru, Karnataka, IND | October 28, 2026 | 2026-12-06 |
-| [Software Development Engineer - Connectivity, Emerging Device Software](https://www.amazon.jobs/en/jobs/10589519/software-development-engineer-connectivity-emerging-device-software) | Bengaluru, Karnataka, IND | October 27, 2026 | 2026-12-06 |
 
 ## 🎓 Amazon · Fresher (50)
 
-_Updated 2026-12-17 20:41 UTC_
+_Updated 2026-12-17 23:54 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -102,7 +100,7 @@ _Updated 2026-12-17 20:41 UTC_
 
 ## 💻 Google · SDE (1)
 
-_Updated 2026-12-17 20:41 UTC_
+_Updated 2026-12-17 23:54 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
@@ -110,7 +108,7 @@ _Updated 2026-12-17 20:41 UTC_
 
 ## 🎓 Google · Fresher (16)
 
-_Updated 2026-12-17 20:41 UTC_
+_Updated 2026-12-17 23:54 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
