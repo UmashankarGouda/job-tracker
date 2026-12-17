@@ -1,13 +1,14 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-17 09:48 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-17 16:17 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
-## 💻 Amazon · SDE (33)
+## 💻 Amazon · SDE (34)
 
-_Updated 2026-12-17 09:48 UTC_
+_Updated 2026-12-17 16:17 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
+| 🆕 [Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS](https://www.amazon.jobs/en/jobs/10615126/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss) | Hyderabad, Telangana, IND | December 17, 2026 | 2026-12-17 |
 | 🆕 [Software Development Engineer, Advertising Trust, Advertising Trust Tech](https://www.amazon.jobs/en/jobs/10631343/software-development-engineer-advertising-trust-advertising-trust-tech) | Bengaluru, Karnataka, IND | December 16, 2026 | 2026-12-16 |
 | [Software Development Engineer, Prime Video - Linear Experience](https://www.amazon.jobs/en/jobs/10618709/software-development-engineer-prime-video-linear-experience) | Bengaluru, Karnataka, IND | December 15, 2026 | 2026-12-15 |
 | [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-14 |
@@ -42,29 +43,29 @@ _Updated 2026-12-17 09:48 UTC_
 | [Software Development Engineer, Amazon Regulatory and Trade Services (ARTS Tech)](https://www.amazon.jobs/en/jobs/10590891/software-development-engineer-amazon-regulatory-and-trade-services-arts-tech) | Bengaluru, Karnataka, IND | October 28, 2026 | 2026-12-06 |
 | [Software Development Engineer - Connectivity, Emerging Device Software](https://www.amazon.jobs/en/jobs/10589519/software-development-engineer-connectivity-emerging-device-software) | Bengaluru, Karnataka, IND | October 27, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (52)
+## 🎓 Amazon · Fresher (50)
 
-_Updated 2026-12-17 09:48 UTC_
+_Updated 2026-12-17 16:17 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
-| 🆕 [Associate](https://www.amazon.jobs/en/jobs/10631747/associate) | Hyderabad, Telangana, IND | December 17, 2026 | 2026-12-17 |
+| 🆕 [Data Center Engineering Operations Engineer, BOM  DCEO](https://www.amazon.jobs/en/jobs/10631771/data-center-engineering-operations-engineer-bom-dceo) | Mumbai, Maharashtra, IND | December 17, 2026 | 2026-12-17 |
 | 🆕 [Data Center Engineering Operations engineer, BOM Infraops](https://www.amazon.jobs/en/jobs/10631741/data-center-engineering-operations-engineer-bom-infraops) | Mumbai, Maharashtra, IND | December 17, 2026 | 2026-12-17 |
 | 🆕 [Data Center Engineering Operations (DCEO) Engineer, BOM InfraOps](https://www.amazon.jobs/en/jobs/10631740/data-center-engineering-operations-dceo-engineer-bom-infraops) | Mumbai, Maharashtra, IND | December 17, 2026 | 2026-12-17 |
 | 🆕 [DCEO Engineer, DCEO, BOM InfraOps](https://www.amazon.jobs/en/jobs/10631743/dceo-engineer-dceo-bom-infraops) | Mumbai, Maharashtra, IND | December 17, 2026 | 2026-12-17 |
-| 🆕 [Risk Specialist - Spanish, SPIV-IPI](https://www.amazon.jobs/en/jobs/10630592/risk-specialist-spanish-spiv-ipi) | Bengaluru, Karnataka, IND | December 16, 2026 | 2026-12-16 |
-| 🆕 [Device Associate, Alexa AI, Alexa ADE DA team](https://www.amazon.jobs/en/jobs/10630623/device-associate-alexa-ai-alexa-ade-da-team) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
-| 🆕 [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10627494/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
-| 🆕 [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10626799/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
-| 🆕 [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10626797/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
-| 🆕 [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10628118/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
-| 🆕 [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10626798/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
-| 🆕 [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10628131/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
-| 🆕 [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10626795/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
-| 🆕 [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10626796/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
-| 🆕 [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10626794/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
-| 🆕 [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10628120/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
-| 🆕 [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10628119/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
+| [Risk Specialist - Spanish, SPIV-IPI](https://www.amazon.jobs/en/jobs/10630592/risk-specialist-spanish-spiv-ipi) | Bengaluru, Karnataka, IND | December 16, 2026 | 2026-12-16 |
+| [Device Associate, Alexa AI, Alexa ADE DA team](https://www.amazon.jobs/en/jobs/10630623/device-associate-alexa-ai-alexa-ade-da-team) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
+| [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10627494/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
+| [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10626799/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
+| [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10626797/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
+| [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10628118/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
+| [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10626798/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
+| [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10628131/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
+| [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10626795/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
+| [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10626796/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
+| [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10626794/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
+| [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10628120/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
+| [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10628119/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
 | [HR Associate Partner](https://www.amazon.jobs/en/jobs/10629346/hr-associate-partner) | Mumbai, Maharashtra, IND | December 15, 2026 | 2026-12-16 |
 | [VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10630272/vrmo-seller-onboard-asc-chinese-in-person-verification-var) | Bengaluru, Karnataka, IND | December 15, 2026 | 2026-12-16 |
 | [VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10630276/vrmo-seller-onboard-asc-chinese-in-person-verification-var) | Bengaluru, Karnataka, IND | December 15, 2026 | 2026-12-16 |
@@ -97,13 +98,11 @@ _Updated 2026-12-17 09:48 UTC_
 | [Trainer, L&D](https://www.amazon.jobs/en/jobs/10624350/trainer-l-d) | Hyderabad, Telangana, IND | December  9, 2026 | 2026-12-09 |
 | [System Development Engineer](https://www.amazon.jobs/en/jobs/10624106/system-development-engineer) | Bengaluru, Karnataka, IND | December  9, 2026 | 2026-12-09 |
 | [Quality Assurance Engineer I, Amazon Leo](https://www.amazon.jobs/en/jobs/10622856/quality-assurance-engineer-i-amazon-leo) | Bengaluru, Karnataka, IND | December  8, 2026 | 2026-12-08 |
-| [Transportation Representative](https://www.amazon.jobs/en/jobs/10619873/transportation-representative) | Hyderabad, Telangana, IND | December  7, 2026 | 2026-12-07 |
 | [Data Engineer I, ISS Central Science and Analytics](https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics) | Bengaluru, Karnataka, IND | December  4, 2026 | 2026-12-06 |
-| [Transportation Representative, Transportation Representative](https://www.amazon.jobs/en/jobs/10620780/transportation-representative-transportation-representative) | Mumbai, Maharashtra, IND | December  4, 2026 | 2026-12-06 |
 
 ## 💻 Google · SDE (1)
 
-_Updated 2026-12-17 09:48 UTC_
+_Updated 2026-12-17 16:17 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
@@ -111,7 +110,7 @@ _Updated 2026-12-17 09:48 UTC_
 
 ## 🎓 Google · Fresher (16)
 
-_Updated 2026-12-17 09:48 UTC_
+_Updated 2026-12-17 16:17 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|

@@ -174,6 +174,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10616535/software-development-engineer-contractor-row-sc-tech"
    },
    {
+    "id": "10615126",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 17, 2026",
+    "title": "Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS",
+    "url": "https://www.amazon.jobs/en/jobs/10615126/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss"
+   },
+   {
     "id": "10600480",
     "kind": "SDE",
     "level": "",
@@ -291,15 +300,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10624515/software-development-engineer-amazon-time-pay-innovation"
    },
    {
-    "id": "10631747",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 17, 2026",
-    "title": "Associate",
-    "url": "https://www.amazon.jobs/en/jobs/10631747/associate"
-   },
-   {
     "id": "10631741",
     "kind": "Fresher",
     "level": "",
@@ -334,6 +334,15 @@
     "posted": "December 15, 2026",
     "title": "HR Associate Partner",
     "url": "https://www.amazon.jobs/en/jobs/10629346/hr-associate-partner"
+   },
+   {
+    "id": "10631771",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Mumbai, Maharashtra, IND",
+    "posted": "December 17, 2026",
+    "title": "Data Center Engineering Operations Engineer, BOM  DCEO",
+    "url": "https://www.amazon.jobs/en/jobs/10631771/data-center-engineering-operations-engineer-bom-dceo"
    },
    {
     "id": "10627610",
@@ -579,15 +588,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10627850/aces-analyst-i-ats-aces"
    },
    {
-    "id": "10620780",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Mumbai, Maharashtra, IND",
-    "posted": "December  4, 2026",
-    "title": "Transportation Representative, Transportation Representative",
-    "url": "https://www.amazon.jobs/en/jobs/10620780/transportation-representative-transportation-representative"
-   },
-   {
     "id": "10624548",
     "kind": "Fresher",
     "level": "",
@@ -757,18 +757,9 @@
     "posted": "December  9, 2026",
     "title": "System Development Engineer",
     "url": "https://www.amazon.jobs/en/jobs/10624106/system-development-engineer"
-   },
-   {
-    "id": "10619873",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  7, 2026",
-    "title": "Transportation Representative",
-    "url": "https://www.amazon.jobs/en/jobs/10619873/transportation-representative"
    }
   ],
-  "open_updated": "2026-12-17 09:48 UTC",
+  "open_updated": "2026-12-17 16:17 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1128,6 +1119,11 @@
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "SDE",
     "title": "Software Development Engineer II, Prime Benefits"
+   },
+   "10615126": {
+    "first_seen": "2026-12-17 16:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS"
    },
    "10615143": {
     "first_seen": "2026-12-06 08:17 UTC",
@@ -1933,6 +1929,11 @@
     "first_seen": "2026-12-17 09:48 UTC",
     "kind": "Fresher",
     "title": "Associate"
+   },
+   "10631771": {
+    "first_seen": "2026-12-17 16:17 UTC",
+    "kind": "Fresher",
+    "title": "Data Center Engineering Operations Engineer, BOM  DCEO"
    }
   }
  },
@@ -2093,7 +2094,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-17 09:48 UTC",
+  "open_updated": "2026-12-17 16:17 UTC",
   "seeded": [
    "SDE",
    "Fresher"
