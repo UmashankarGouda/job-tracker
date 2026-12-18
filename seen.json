@@ -3,6 +3,15 @@
   "failures": 0,
   "open": [
    {
+    "id": "10633418",
+    "kind": "SDE",
+    "level": "",
+    "location": "Pune, Maharashtra, IND",
+    "posted": "December 18, 2026",
+    "title": "Software Development Engineer, Alexa Endpoint Experiences",
+    "url": "https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences"
+   },
+   {
     "id": "10627794",
     "kind": "SDE",
     "level": "",
@@ -273,15 +282,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10592247/software-development-engineer-alexa-connections"
    },
    {
-    "id": "10590891",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "October 28, 2026",
-    "title": "Software Development Engineer, Amazon Regulatory and Trade Services (ARTS Tech)",
-    "url": "https://www.amazon.jobs/en/jobs/10590891/software-development-engineer-amazon-regulatory-and-trade-services-arts-tech"
-   },
-   {
     "id": "10631741",
     "kind": "Fresher",
     "level": "",
@@ -372,6 +372,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10625261/data-engineer-i-data-engineer-i"
    },
    {
+    "id": "10633505",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 18, 2026",
+    "title": "System Development Engineer, Amazon Global Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10633505/system-development-engineer-amazon-global-logistics"
+   },
+   {
     "id": "10627762",
     "kind": "Fresher",
     "level": "",
@@ -397,6 +406,15 @@
     "posted": "December  9, 2026",
     "title": "BI Financial Analyst, AFFS Accounting Onboarding",
     "url": "https://www.amazon.jobs/en/jobs/10624370/bi-financial-analyst-affs-accounting-onboarding"
+   },
+   {
+    "id": "10633529",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 18, 2026",
+    "title": "Risk Specialist I, WW Transportation Controllership",
+    "url": "https://www.amazon.jobs/en/jobs/10633529/risk-specialist-i-ww-transportation-controllership"
    },
    {
     "id": "10627803",
@@ -595,72 +613,9 @@
     "posted": "December 16, 2026",
     "title": "Campaign Ops Associate, GSS-Campaign Operations",
     "url": "https://www.amazon.jobs/en/jobs/10626799/campaign-ops-associate-gss-campaign-operations"
-   },
-   {
-    "id": "10626797",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "December 16, 2026",
-    "title": "Campaign Ops Associate, GSS-Campaign Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10626797/campaign-ops-associate-gss-campaign-operations"
-   },
-   {
-    "id": "10628118",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "December 16, 2026",
-    "title": "Campaign Ops Associate, GSS-Campaign Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10628118/campaign-ops-associate-gss-campaign-operations"
-   },
-   {
-    "id": "10626798",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "December 16, 2026",
-    "title": "Campaign Ops Associate, GSS-Campaign Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10626798/campaign-ops-associate-gss-campaign-operations"
-   },
-   {
-    "id": "10628131",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "December 16, 2026",
-    "title": "Campaign Ops Associate, GSS-Campaign Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10628131/campaign-ops-associate-gss-campaign-operations"
-   },
-   {
-    "id": "10626795",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "December 16, 2026",
-    "title": "Campaign Ops Associate, GSS-Campaign Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10626795/campaign-ops-associate-gss-campaign-operations"
-   },
-   {
-    "id": "10626796",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "December 16, 2026",
-    "title": "Campaign Ops Associate, GSS-Campaign Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10626796/campaign-ops-associate-gss-campaign-operations"
-   },
-   {
-    "id": "10626794",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "December 16, 2026",
-    "title": "Campaign Ops Associate, GSS-Campaign Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10626794/campaign-ops-associate-gss-campaign-operations"
    }
   ],
-  "open_updated": "2026-12-18 16:27 UTC",
+  "open_updated": "2026-12-18 20:44 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1845,6 +1800,21 @@
     "first_seen": "2026-12-18 10:27 UTC",
     "kind": "Fresher",
     "title": "Associate, ML Data Operations, GO-AI Operations"
+   },
+   "10633418": {
+    "first_seen": "2026-12-18 20:44 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Alexa Endpoint Experiences"
+   },
+   "10633505": {
+    "first_seen": "2026-12-18 20:44 UTC",
+    "kind": "Fresher",
+    "title": "System Development Engineer, Amazon Global Logistics"
+   },
+   "10633529": {
+    "first_seen": "2026-12-18 20:44 UTC",
+    "kind": "Fresher",
+    "title": "Risk Specialist I, WW Transportation Controllership"
    }
   }
  },
@@ -1868,15 +1838,6 @@
     "posted": "",
     "title": "Data Center Technician II, Global Server Operations",
     "url": "https://www.google.com/about/careers/applications/jobs/results/137918827269628614-data-center-technician-ii-global-server-operations"
-   },
-   {
-    "id": "116142381006234310",
-    "kind": "Fresher",
-    "level": "Early",
-    "location": "Hyderabad, Telangana, India",
-    "posted": "",
-    "title": "GXO Specialist",
-    "url": "https://www.google.com/about/careers/applications/jobs/results/116142381006234310-gxo-specialist"
    },
    {
     "id": "112458042095608518",
@@ -2014,7 +1975,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-18 16:27 UTC",
+  "open_updated": "2026-12-18 20:44 UTC",
   "seeded": [
    "SDE",
    "Fresher"
