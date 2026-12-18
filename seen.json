@@ -237,15 +237,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10603992/software-development-engineer-in-amazon-business"
    },
    {
-    "id": "10593656",
-    "kind": "SDE",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "October 30, 2026",
-    "title": "Software Development Engineer",
-    "url": "https://www.amazon.jobs/en/jobs/10593656/software-development-engineer"
-   },
-   {
     "id": "10602100",
     "kind": "SDE",
     "level": "",
@@ -334,6 +325,15 @@
     "posted": "December 14, 2026",
     "title": "Data Center Security Intern, Data Center Security",
     "url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security"
+   },
+   {
+    "id": "10633020",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Mumbai, Maharashtra, IND",
+    "posted": "December 18, 2026",
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10633020/associate-ml-data-operations-go-ai-operations"
    },
    {
     "id": "10628059",
@@ -579,15 +579,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10624548/system-development-engineer-aft-support"
    },
    {
-    "id": "10622856",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  8, 2026",
-    "title": "Quality Assurance Engineer I, Amazon Leo",
-    "url": "https://www.amazon.jobs/en/jobs/10622856/quality-assurance-engineer-i-amazon-leo"
-   },
-   {
     "id": "10627494",
     "kind": "Fresher",
     "level": "",
@@ -676,72 +667,9 @@
     "posted": "December 16, 2026",
     "title": "Campaign Ops Associate, GSS-Campaign Operations",
     "url": "https://www.amazon.jobs/en/jobs/10628120/campaign-ops-associate-gss-campaign-operations"
-   },
-   {
-    "id": "10627644",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December 14, 2026",
-    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions",
-    "url": "https://www.amazon.jobs/en/jobs/10627644/support-engineer-intelligent-document-processing-cors-rapid-solutions"
-   },
-   {
-    "id": "10627624",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December 14, 2026",
-    "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions",
-    "url": "https://www.amazon.jobs/en/jobs/10627624/support-engineer-intelligent-document-processing-cors-rapid-solutions"
-   },
-   {
-    "id": "10628119",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "December 16, 2026",
-    "title": "Campaign Ops Associate, GSS-Campaign Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10628119/campaign-ops-associate-gss-campaign-operations"
-   },
-   {
-    "id": "10627825",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 14, 2026",
-    "title": "System Development Engineer, Amazon Global Logistics",
-    "url": "https://www.amazon.jobs/en/jobs/10627825/system-development-engineer-amazon-global-logistics"
-   },
-   {
-    "id": "10627824",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 14, 2026",
-    "title": "System Development Engineer, Amazon Global Logistics",
-    "url": "https://www.amazon.jobs/en/jobs/10627824/system-development-engineer-amazon-global-logistics"
-   },
-   {
-    "id": "10625256",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "December 10, 2026",
-    "title": "Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility, Accessibility",
-    "url": "https://www.amazon.jobs/en/jobs/10625256/testing-associate-accessibility-trust-privacy-accessibility-accessibility-accessibility"
-   },
-   {
-    "id": "10624106",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  9, 2026",
-    "title": "System Development Engineer",
-    "url": "https://www.amazon.jobs/en/jobs/10624106/system-development-engineer"
    }
   ],
-  "open_updated": "2026-12-18 03:58 UTC",
+  "open_updated": "2026-12-18 10:27 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1916,6 +1844,11 @@
     "first_seen": "2026-12-17 16:17 UTC",
     "kind": "Fresher",
     "title": "Data Center Engineering Operations Engineer, BOM  DCEO"
+   },
+   "10633020": {
+    "first_seen": "2026-12-18 10:27 UTC",
+    "kind": "Fresher",
+    "title": "Associate, ML Data Operations, GO-AI Operations"
    }
   }
  },
@@ -2076,7 +2009,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-18 03:58 UTC",
+  "open_updated": "2026-12-18 10:27 UTC",
   "seeded": [
    "SDE",
    "Fresher"
