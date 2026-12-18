@@ -201,6 +201,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10618395/software-development-engineer-fintech-general-ledger"
    },
    {
+    "id": "10632079",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 18, 2026",
+    "title": "Software Development Engineer, ESI",
+    "url": "https://www.amazon.jobs/en/jobs/10632079/software-development-engineer-esi"
+   },
+   {
     "id": "10601865",
     "kind": "SDE",
     "level": "",
@@ -298,15 +307,6 @@
     "posted": "December 17, 2026",
     "title": "DCEO Engineer, DCEO, BOM InfraOps",
     "url": "https://www.amazon.jobs/en/jobs/10631743/dceo-engineer-dceo-bom-infraops"
-   },
-   {
-    "id": "10629346",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Mumbai, Maharashtra, IND",
-    "posted": "December 15, 2026",
-    "title": "HR Associate Partner",
-    "url": "https://www.amazon.jobs/en/jobs/10629346/hr-associate-partner"
    },
    {
     "id": "10631771",
@@ -658,18 +658,9 @@
     "posted": "December 16, 2026",
     "title": "Campaign Ops Associate, GSS-Campaign Operations",
     "url": "https://www.amazon.jobs/en/jobs/10626794/campaign-ops-associate-gss-campaign-operations"
-   },
-   {
-    "id": "10628120",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "December 16, 2026",
-    "title": "Campaign Ops Associate, GSS-Campaign Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10628120/campaign-ops-associate-gss-campaign-operations"
    }
   ],
-  "open_updated": "2026-12-18 10:27 UTC",
+  "open_updated": "2026-12-18 16:27 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1845,6 +1836,11 @@
     "kind": "Fresher",
     "title": "Data Center Engineering Operations Engineer, BOM  DCEO"
    },
+   "10632079": {
+    "first_seen": "2026-12-18 16:27 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, ESI"
+   },
    "10633020": {
     "first_seen": "2026-12-18 10:27 UTC",
     "kind": "Fresher",
@@ -1863,6 +1859,15 @@
     "posted": "",
     "title": "Software Engineer, Security/Privacy",
     "url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-securityprivacy"
+   },
+   {
+    "id": "137918827269628614",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Mumbai, Maharashtra, India",
+    "posted": "",
+    "title": "Data Center Technician II, Global Server Operations",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/137918827269628614-data-center-technician-ii-global-server-operations"
    },
    {
     "id": "116142381006234310",
@@ -2009,7 +2014,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-18 10:27 UTC",
+  "open_updated": "2026-12-18 16:27 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2089,6 +2094,11 @@
     "first_seen": "2026-12-15 10:20 UTC",
     "kind": "Fresher",
     "title": "Data Center Technician II"
+   },
+   "137918827269628614": {
+    "first_seen": "2026-12-18 16:27 UTC",
+    "kind": "Fresher",
+    "title": "Data Center Technician II, Global Server Operations"
    },
    "139460656104383174": {
     "first_seen": "2026-12-10 20:54 UTC",
