@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-19 10:06 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-19 15:28 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (32)
 
-_Updated 2026-12-19 10:06 UTC_
+_Updated 2026-12-19 15:28 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -43,13 +43,13 @@ _Updated 2026-12-19 10:06 UTC_
 
 ## 🎓 Amazon · Fresher (36)
 
-_Updated 2026-12-19 10:06 UTC_
+_Updated 2026-12-19 15:28 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
 | 🆕 [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10633505/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 18, 2026 | 2026-12-18 |
 | 🆕 [Risk Specialist I, WW Transportation Controllership](https://www.amazon.jobs/en/jobs/10633529/risk-specialist-i-ww-transportation-controllership) | Hyderabad, Telangana, IND | December 18, 2026 | 2026-12-18 |
-| 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10633020/associate-ml-data-operations-go-ai-operations) | Mumbai, Maharashtra, IND | December 18, 2026 | 2026-12-18 |
+| [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10633020/associate-ml-data-operations-go-ai-operations) | Mumbai, Maharashtra, IND | December 18, 2026 | 2026-12-18 |
 | [Data Center Engineering Operations Engineer, BOM  DCEO](https://www.amazon.jobs/en/jobs/10631771/data-center-engineering-operations-engineer-bom-dceo) | Mumbai, Maharashtra, IND | December 17, 2026 | 2026-12-17 |
 | [Data Center Engineering Operations engineer, BOM Infraops](https://www.amazon.jobs/en/jobs/10631741/data-center-engineering-operations-engineer-bom-infraops) | Mumbai, Maharashtra, IND | December 17, 2026 | 2026-12-17 |
 | [Data Center Engineering Operations (DCEO) Engineer, BOM InfraOps](https://www.amazon.jobs/en/jobs/10631740/data-center-engineering-operations-dceo-engineer-bom-infraops) | Mumbai, Maharashtra, IND | December 17, 2026 | 2026-12-17 |
@@ -86,7 +86,7 @@ _Updated 2026-12-19 10:06 UTC_
 
 ## 💻 Google · SDE (1)
 
-_Updated 2026-12-19 10:06 UTC_
+_Updated 2026-12-19 15:28 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
@@ -94,7 +94,7 @@ _Updated 2026-12-19 10:06 UTC_
 
 ## 🎓 Google · Fresher (16)
 
-_Updated 2026-12-19 10:06 UTC_
+_Updated 2026-12-19 15:28 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
