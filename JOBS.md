@@ -1,15 +1,15 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-19 15:28 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-19 19:14 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (32)
 
-_Updated 2026-12-19 15:28 UTC_
+_Updated 2026-12-19 19:14 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
 | 🆕 [Software Development Engineer, Alexa Endpoint Experiences](https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences) | Pune, Maharashtra, IND | December 18, 2026 | 2026-12-18 |
-| 🆕 [Software Development Engineer, ESI](https://www.amazon.jobs/en/jobs/10632079/software-development-engineer-esi) | Hyderabad, Telangana, IND | December 18, 2026 | 2026-12-18 |
+| [Software Development Engineer, ESI](https://www.amazon.jobs/en/jobs/10632079/software-development-engineer-esi) | Hyderabad, Telangana, IND | December 18, 2026 | 2026-12-18 |
 | [Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS](https://www.amazon.jobs/en/jobs/10615126/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss) | Hyderabad, Telangana, IND | December 17, 2026 | 2026-12-17 |
 | [Software Development Engineer, Advertising Trust, Advertising Trust Tech](https://www.amazon.jobs/en/jobs/10631343/software-development-engineer-advertising-trust-advertising-trust-tech) | Bengaluru, Karnataka, IND | December 16, 2026 | 2026-12-16 |
 | [Software Development Engineer, Prime Video - Linear Experience](https://www.amazon.jobs/en/jobs/10618709/software-development-engineer-prime-video-linear-experience) | Bengaluru, Karnataka, IND | December 15, 2026 | 2026-12-15 |
@@ -41,9 +41,9 @@ _Updated 2026-12-19 15:28 UTC_
 | [Software Development Engineer, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | November  4, 2026 | 2026-12-06 |
 | [Software Development Engineer, Alexa Connections](https://www.amazon.jobs/en/jobs/10592247/software-development-engineer-alexa-connections) | Chennai, Tamil Nadu, IND | October 29, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (36)
+## 🎓 Amazon · Fresher (35)
 
-_Updated 2026-12-19 15:28 UTC_
+_Updated 2026-12-19 19:14 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -56,7 +56,6 @@ _Updated 2026-12-19 15:28 UTC_
 | [DCEO Engineer, DCEO, BOM InfraOps](https://www.amazon.jobs/en/jobs/10631743/dceo-engineer-dceo-bom-infraops) | Mumbai, Maharashtra, IND | December 17, 2026 | 2026-12-17 |
 | [Risk Specialist - Spanish, SPIV-IPI](https://www.amazon.jobs/en/jobs/10630592/risk-specialist-spanish-spiv-ipi) | Bengaluru, Karnataka, IND | December 16, 2026 | 2026-12-16 |
 | [Device Associate, Alexa AI, Alexa ADE DA team](https://www.amazon.jobs/en/jobs/10630623/device-associate-alexa-ai-alexa-ade-da-team) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
-| [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10627494/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
 | [Campaign Ops Associate, GSS-Campaign Operations](https://www.amazon.jobs/en/jobs/10626799/campaign-ops-associate-gss-campaign-operations) | Chennai, Tamil Nadu, IND | December 16, 2026 | 2026-12-16 |
 | [VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10630272/vrmo-seller-onboard-asc-chinese-in-person-verification-var) | Bengaluru, Karnataka, IND | December 15, 2026 | 2026-12-16 |
 | [VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10630276/vrmo-seller-onboard-asc-chinese-in-person-verification-var) | Bengaluru, Karnataka, IND | December 15, 2026 | 2026-12-16 |
@@ -86,7 +85,7 @@ _Updated 2026-12-19 15:28 UTC_
 
 ## 💻 Google · SDE (1)
 
-_Updated 2026-12-19 15:28 UTC_
+_Updated 2026-12-19 19:14 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
@@ -94,11 +93,11 @@ _Updated 2026-12-19 15:28 UTC_
 
 ## 🎓 Google · Fresher (16)
 
-_Updated 2026-12-19 15:28 UTC_
+_Updated 2026-12-19 19:14 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
-| 🆕 [Data Center Technician II, Global Server Operations](https://www.google.com/about/careers/applications/jobs/results/137918827269628614-data-center-technician-ii-global-server-operations) | Mumbai, Maharashtra, India | Early | 2026-12-18 |
+| [Data Center Technician II, Global Server Operations](https://www.google.com/about/careers/applications/jobs/results/137918827269628614-data-center-technician-ii-global-server-operations) | Mumbai, Maharashtra, India | Early | 2026-12-18 |
 | [Administrative Business Partner (English)](https://www.google.com/about/careers/applications/jobs/results/112458042095608518-administrative-business-partner-english) | Navi Mumbai, Maharashtra, India | Early | 2026-12-16 |
 | [Account Strategist, Commerce, Mid-Market Sales, Google Customer Solutions](https://www.google.com/about/careers/applications/jobs/results/106915403979989702-account-strategist-commerce-midmarket-sales-google-customer-solutions) | Mumbai, Maharashtra, India | Early | 2026-12-16 |
 | [Data Center Technician II](https://www.google.com/about/careers/applications/jobs/results/137199115304870598-data-center-technician-ii) | Mumbai, Maharashtra, India | Early | 2026-12-15 |
