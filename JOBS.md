@@ -1,14 +1,14 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-19 19:14 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-19 22:16 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (32)
 
-_Updated 2026-12-19 19:14 UTC_
+_Updated 2026-12-19 22:16 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
-| 🆕 [Software Development Engineer, Alexa Endpoint Experiences](https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences) | Pune, Maharashtra, IND | December 18, 2026 | 2026-12-18 |
+| [Software Development Engineer, Alexa Endpoint Experiences](https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences) | Pune, Maharashtra, IND | December 18, 2026 | 2026-12-18 |
 | [Software Development Engineer, ESI](https://www.amazon.jobs/en/jobs/10632079/software-development-engineer-esi) | Hyderabad, Telangana, IND | December 18, 2026 | 2026-12-18 |
 | [Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS](https://www.amazon.jobs/en/jobs/10615126/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss) | Hyderabad, Telangana, IND | December 17, 2026 | 2026-12-17 |
 | [Software Development Engineer, Advertising Trust, Advertising Trust Tech](https://www.amazon.jobs/en/jobs/10631343/software-development-engineer-advertising-trust-advertising-trust-tech) | Bengaluru, Karnataka, IND | December 16, 2026 | 2026-12-16 |
@@ -43,12 +43,12 @@ _Updated 2026-12-19 19:14 UTC_
 
 ## 🎓 Amazon · Fresher (35)
 
-_Updated 2026-12-19 19:14 UTC_
+_Updated 2026-12-19 22:16 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
-| 🆕 [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10633505/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 18, 2026 | 2026-12-18 |
-| 🆕 [Risk Specialist I, WW Transportation Controllership](https://www.amazon.jobs/en/jobs/10633529/risk-specialist-i-ww-transportation-controllership) | Hyderabad, Telangana, IND | December 18, 2026 | 2026-12-18 |
+| [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10633505/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 18, 2026 | 2026-12-18 |
+| [Risk Specialist I, WW Transportation Controllership](https://www.amazon.jobs/en/jobs/10633529/risk-specialist-i-ww-transportation-controllership) | Hyderabad, Telangana, IND | December 18, 2026 | 2026-12-18 |
 | [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10633020/associate-ml-data-operations-go-ai-operations) | Mumbai, Maharashtra, IND | December 18, 2026 | 2026-12-18 |
 | [Data Center Engineering Operations Engineer, BOM  DCEO](https://www.amazon.jobs/en/jobs/10631771/data-center-engineering-operations-engineer-bom-dceo) | Mumbai, Maharashtra, IND | December 17, 2026 | 2026-12-17 |
 | [Data Center Engineering Operations engineer, BOM Infraops](https://www.amazon.jobs/en/jobs/10631741/data-center-engineering-operations-engineer-bom-infraops) | Mumbai, Maharashtra, IND | December 17, 2026 | 2026-12-17 |
@@ -85,7 +85,7 @@ _Updated 2026-12-19 19:14 UTC_
 
 ## 💻 Google · SDE (1)
 
-_Updated 2026-12-19 19:14 UTC_
+_Updated 2026-12-19 22:16 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
@@ -93,7 +93,7 @@ _Updated 2026-12-19 19:14 UTC_
 
 ## 🎓 Google · Fresher (16)
 
-_Updated 2026-12-19 19:14 UTC_
+_Updated 2026-12-19 22:16 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
