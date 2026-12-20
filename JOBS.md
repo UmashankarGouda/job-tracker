@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-20 06:52 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-20 13:02 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
-## 💻 Amazon · SDE (32)
+## 💻 Amazon · SDE (33)
 
-_Updated 2026-12-20 06:52 UTC_
+_Updated 2026-12-20 13:02 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -40,10 +40,11 @@ _Updated 2026-12-20 06:52 UTC_
 | [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) | Hyderabad, Telangana, IND | November 11, 2026 | 2026-12-06 |
 | [Software Development Engineer, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | November  4, 2026 | 2026-12-06 |
 | [Software Development Engineer, Alexa Connections](https://www.amazon.jobs/en/jobs/10592247/software-development-engineer-alexa-connections) | Chennai, Tamil Nadu, IND | October 29, 2026 | 2026-12-06 |
+| [Software Development Engineer, Amazon Regulatory and Trade Services (ARTS Tech)](https://www.amazon.jobs/en/jobs/10590891/software-development-engineer-amazon-regulatory-and-trade-services-arts-tech) | Bengaluru, Karnataka, IND | October 28, 2026 | 2026-12-06 |
 
 ## 🎓 Amazon · Fresher (35)
 
-_Updated 2026-12-20 06:52 UTC_
+_Updated 2026-12-20 13:02 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -85,7 +86,7 @@ _Updated 2026-12-20 06:52 UTC_
 
 ## 💻 Google · SDE (1)
 
-_Updated 2026-12-20 06:52 UTC_
+_Updated 2026-12-20 13:02 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
@@ -93,7 +94,7 @@ _Updated 2026-12-20 06:52 UTC_
 
 ## 🎓 Google · Fresher (16)
 
-_Updated 2026-12-20 06:52 UTC_
+_Updated 2026-12-20 13:02 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|

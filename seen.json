@@ -282,6 +282,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10592247/software-development-engineer-alexa-connections"
    },
    {
+    "id": "10590891",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "October 28, 2026",
+    "title": "Software Development Engineer, Amazon Regulatory and Trade Services (ARTS Tech)",
+    "url": "https://www.amazon.jobs/en/jobs/10590891/software-development-engineer-amazon-regulatory-and-trade-services-arts-tech"
+   },
+   {
     "id": "10631741",
     "kind": "Fresher",
     "level": "",
@@ -606,7 +615,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10626799/campaign-ops-associate-gss-campaign-operations"
    }
   ],
-  "open_updated": "2026-12-20 06:52 UTC",
+  "open_updated": "2026-12-20 13:02 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1966,7 +1975,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-20 06:52 UTC",
+  "open_updated": "2026-12-20 13:02 UTC",
   "seeded": [
    "SDE",
    "Fresher"
