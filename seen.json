@@ -12,15 +12,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences"
    },
    {
-    "id": "10627794",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December 14, 2026",
-    "title": "SDE I Intern, Amazon University Talent Acquisition",
-    "url": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition"
-   },
-   {
     "id": "10624127",
     "kind": "SDE",
     "level": "",
@@ -264,31 +255,58 @@
     "url": "https://www.amazon.jobs/en/jobs/10602100/software-development-engineer-agentic-data-infrastructure-partner-data-and-analytics"
    },
    {
-    "id": "10596193",
-    "kind": "SDE",
+    "id": "10634022",
+    "kind": "Fresher",
     "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  2, 2026",
-    "title": "Software Development Engineer, Buyer Fraud Prevention",
-    "url": "https://www.amazon.jobs/en/jobs/10596193/software-development-engineer-buyer-fraud-prevention"
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 21, 2026",
+    "title": "System Development Engineer, Amazon Global Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10634022/system-development-engineer-amazon-global-logistics"
    },
    {
-    "id": "10592247",
-    "kind": "SDE",
+    "id": "10634023",
+    "kind": "Fresher",
     "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "October 29, 2026",
-    "title": "Software Development Engineer, Alexa Connections",
-    "url": "https://www.amazon.jobs/en/jobs/10592247/software-development-engineer-alexa-connections"
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 21, 2026",
+    "title": "System Development Engineer, Amazon Global Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10634023/system-development-engineer-amazon-global-logistics"
    },
    {
-    "id": "10590891",
-    "kind": "SDE",
+    "id": "10634024",
+    "kind": "Fresher",
     "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "October 28, 2026",
-    "title": "Software Development Engineer, Amazon Regulatory and Trade Services (ARTS Tech)",
-    "url": "https://www.amazon.jobs/en/jobs/10590891/software-development-engineer-amazon-regulatory-and-trade-services-arts-tech"
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 21, 2026",
+    "title": "System Development Engineer, Amazon Global Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10634024/system-development-engineer-amazon-global-logistics"
+   },
+   {
+    "id": "10634025",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 21, 2026",
+    "title": "System Development Engineer, Amazon Global Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10634025/system-development-engineer-amazon-global-logistics"
+   },
+   {
+    "id": "10634021",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 21, 2026",
+    "title": "System Development Engineer, Amazon Global Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10634021/system-development-engineer-amazon-global-logistics"
+   },
+   {
+    "id": "10634030",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Mumbai, Maharashtra, IND",
+    "posted": "December 21, 2026",
+    "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
+    "url": "https://www.amazon.jobs/en/jobs/10634030/data-center-logistics-specialist-data-center-logistics-specialist"
    },
    {
     "id": "10631741",
@@ -604,18 +622,9 @@
     "posted": "December  9, 2026",
     "title": "System Development Engineer, AFT Support",
     "url": "https://www.amazon.jobs/en/jobs/10624548/system-development-engineer-aft-support"
-   },
-   {
-    "id": "10626799",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "December 16, 2026",
-    "title": "Campaign Ops Associate, GSS-Campaign Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10626799/campaign-ops-associate-gss-campaign-operations"
    }
   ],
-  "open_updated": "2026-12-21 00:23 UTC",
+  "open_updated": "2026-12-21 06:01 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1815,6 +1824,36 @@
     "first_seen": "2026-12-18 20:44 UTC",
     "kind": "Fresher",
     "title": "Risk Specialist I, WW Transportation Controllership"
+   },
+   "10634021": {
+    "first_seen": "2026-12-21 06:01 UTC",
+    "kind": "Fresher",
+    "title": "System Development Engineer, Amazon Global Logistics"
+   },
+   "10634022": {
+    "first_seen": "2026-12-21 06:01 UTC",
+    "kind": "Fresher",
+    "title": "System Development Engineer, Amazon Global Logistics"
+   },
+   "10634023": {
+    "first_seen": "2026-12-21 06:01 UTC",
+    "kind": "Fresher",
+    "title": "System Development Engineer, Amazon Global Logistics"
+   },
+   "10634024": {
+    "first_seen": "2026-12-21 06:01 UTC",
+    "kind": "Fresher",
+    "title": "System Development Engineer, Amazon Global Logistics"
+   },
+   "10634025": {
+    "first_seen": "2026-12-21 06:01 UTC",
+    "kind": "Fresher",
+    "title": "System Development Engineer, Amazon Global Logistics"
+   },
+   "10634030": {
+    "first_seen": "2026-12-21 06:01 UTC",
+    "kind": "Fresher",
+    "title": "Data Center Logistics Specialist, Data Center Logistics Specialist"
    }
   }
  },
@@ -1975,7 +2014,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-21 00:23 UTC",
+  "open_updated": "2026-12-21 06:01 UTC",
   "seeded": [
    "SDE",
    "Fresher"
