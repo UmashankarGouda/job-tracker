@@ -12,6 +12,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences"
    },
    {
+    "id": "10627794",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 14, 2026",
+    "title": "SDE I Intern, Amazon University Talent Acquisition",
+    "url": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition"
+   },
+   {
     "id": "10624127",
     "kind": "SDE",
     "level": "",
@@ -183,6 +192,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10615126/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss"
    },
    {
+    "id": "10615122",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 21, 2026",
+    "title": "Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS",
+    "url": "https://www.amazon.jobs/en/jobs/10615122/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss"
+   },
+   {
     "id": "10618395",
     "kind": "SDE",
     "level": "",
@@ -235,15 +253,6 @@
     "posted": "November 13, 2026",
     "title": "Software Development Engineer, IN Amazon Business",
     "url": "https://www.amazon.jobs/en/jobs/10603992/software-development-engineer-in-amazon-business"
-   },
-   {
-    "id": "10602100",
-    "kind": "SDE",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "November 17, 2026",
-    "title": "Software Development Engineer - Agentic Data Infrastructure, Partner Data And Analytics",
-    "url": "https://www.amazon.jobs/en/jobs/10602100/software-development-engineer-agentic-data-infrastructure-partner-data-and-analytics"
    },
    {
     "id": "10634090",
@@ -615,7 +624,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10630623/device-associate-alexa-ai-alexa-ade-da-team"
    }
   ],
-  "open_updated": "2026-12-21 15:17 UTC",
+  "open_updated": "2026-12-21 22:41 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -975,6 +984,11 @@
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "SDE",
     "title": "Software Development Engineer II, Prime Benefits"
+   },
+   "10615122": {
+    "first_seen": "2026-12-21 22:41 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS"
    },
    "10615126": {
     "first_seen": "2026-12-17 16:17 UTC",
@@ -2016,7 +2030,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-21 15:17 UTC",
+  "open_updated": "2026-12-21 22:41 UTC",
   "seeded": [
    "SDE",
    "Fresher"
