@@ -30,15 +30,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10622990/software-development-engineer-vendor-experience"
    },
    {
-    "id": "10627463",
-    "kind": "SDE",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 13, 2026",
-    "title": "Software Development Engineer, Time & Pay Innovation",
-    "url": "https://www.amazon.jobs/en/jobs/10627463/software-development-engineer-time-pay-innovation"
-   },
-   {
     "id": "10627460",
     "kind": "SDE",
     "level": "",
@@ -73,6 +64,15 @@
     "posted": "November 27, 2026",
     "title": "Software Development Engineer, Finance Technology",
     "url": "https://www.amazon.jobs/en/jobs/10615646/software-development-engineer-finance-technology"
+   },
+   {
+    "id": "10617654",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 21, 2026",
+    "title": "Software Development Engineer, Seller and AM GenAI Tools",
+    "url": "https://www.amazon.jobs/en/jobs/10617654/software-development-engineer-seller-and-am-genai-tools"
    },
    {
     "id": "10622890",
@@ -183,15 +183,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10615126/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss"
    },
    {
-    "id": "10600480",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  2, 2026",
-    "title": "Software Development Engineer, Just Walk Out",
-    "url": "https://www.amazon.jobs/en/jobs/10600480/software-development-engineer-just-walk-out"
-   },
-   {
     "id": "10618395",
     "kind": "SDE",
     "level": "",
@@ -255,6 +246,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10602100/software-development-engineer-agentic-data-infrastructure-partner-data-and-analytics"
    },
    {
+    "id": "10634090",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 21, 2026",
+    "title": "Quality Auditor, NOC Vigil",
+    "url": "https://www.amazon.jobs/en/jobs/10634090/quality-auditor-noc-vigil"
+   },
+   {
     "id": "10634022",
     "kind": "Fresher",
     "level": "",
@@ -280,6 +280,15 @@
     "posted": "December 21, 2026",
     "title": "System Development Engineer, Amazon Global Logistics",
     "url": "https://www.amazon.jobs/en/jobs/10634024/system-development-engineer-amazon-global-logistics"
+   },
+   {
+    "id": "10634075",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 21, 2026",
+    "title": "Quality Auditor, NOC Vigil",
+    "url": "https://www.amazon.jobs/en/jobs/10634075/quality-auditor-noc-vigil"
    },
    {
     "id": "10634025",
@@ -343,6 +352,15 @@
     "posted": "December 17, 2026",
     "title": "Data Center Engineering Operations Engineer, BOM  DCEO",
     "url": "https://www.amazon.jobs/en/jobs/10631771/data-center-engineering-operations-engineer-bom-dceo"
+   },
+   {
+    "id": "10627800",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Karnataka, IND",
+    "posted": "December 21, 2026",
+    "title": "Central Operations Support Executive, IN External Fulfillment",
+    "url": "https://www.amazon.jobs/en/jobs/10627800/central-operations-support-executive-in-external-fulfillment"
    },
    {
     "id": "10627610",
@@ -595,36 +613,9 @@
     "posted": "December 16, 2026",
     "title": "Device Associate, Alexa AI, Alexa ADE DA team",
     "url": "https://www.amazon.jobs/en/jobs/10630623/device-associate-alexa-ai-alexa-ade-da-team"
-   },
-   {
-    "id": "10620761",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December  4, 2026",
-    "title": "Data Engineer I, ISS Central Science and Analytics",
-    "url": "https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics"
-   },
-   {
-    "id": "10627850",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December 14, 2026",
-    "title": "ACES Analyst I, ATS ACES",
-    "url": "https://www.amazon.jobs/en/jobs/10627850/aces-analyst-i-ats-aces"
-   },
-   {
-    "id": "10624548",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  9, 2026",
-    "title": "System Development Engineer, AFT Support",
-    "url": "https://www.amazon.jobs/en/jobs/10624548/system-development-engineer-aft-support"
    }
   ],
-  "open_updated": "2026-12-21 06:01 UTC",
+  "open_updated": "2026-12-21 15:17 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1109,6 +1100,11 @@
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "Fresher",
     "title": "CST Operations Executive, IN External Fulfillment"
+   },
+   "10617654": {
+    "first_seen": "2026-12-21 15:17 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Seller and AM GenAI Tools"
    },
    "10617926": {
     "first_seen": "2026-12-06 08:17 UTC",
@@ -1650,6 +1646,11 @@
     "kind": "SDE",
     "title": "SDE I Intern, Amazon University Talent Acquisition"
    },
+   "10627800": {
+    "first_seen": "2026-12-21 15:17 UTC",
+    "kind": "Fresher",
+    "title": "Central Operations Support Executive, IN External Fulfillment"
+   },
    "10627803": {
     "first_seen": "2026-12-14 12:32 UTC",
     "kind": "Fresher",
@@ -1854,6 +1855,16 @@
     "first_seen": "2026-12-21 06:01 UTC",
     "kind": "Fresher",
     "title": "Data Center Logistics Specialist, Data Center Logistics Specialist"
+   },
+   "10634075": {
+    "first_seen": "2026-12-21 15:17 UTC",
+    "kind": "Fresher",
+    "title": "Quality Auditor, NOC Vigil"
+   },
+   "10634090": {
+    "first_seen": "2026-12-21 15:17 UTC",
+    "kind": "Fresher",
+    "title": "Quality Auditor, NOC Vigil"
    }
   }
  },
@@ -1861,13 +1872,13 @@
   "failures": 0,
   "open": [
    {
-    "id": "142947946210435782",
-    "kind": "SDE",
+    "id": "101687548312462022",
+    "kind": "Fresher",
     "level": "Early",
     "location": "Hyderabad, Telangana, India",
     "posted": "",
-    "title": "Software Engineer, Security/Privacy",
-    "url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-securityprivacy"
+    "title": "Content Specialist, YouTube Trust and Safety",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/101687548312462022-content-specialist-youtube-trust-and-safety"
    },
    {
     "id": "137918827269628614",
@@ -1913,15 +1924,6 @@
     "posted": "",
     "title": "Data Center Technician",
     "url": "https://www.google.com/about/careers/applications/jobs/results/120323570323595974-data-center-technician"
-   },
-   {
-    "id": "139460656104383174",
-    "kind": "Fresher",
-    "level": "Intern & Apprentice",
-    "location": "Bengaluru, Karnataka, India",
-    "posted": "",
-    "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
-    "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174-customer-and-partner-solutions-engineering-intern-bsms-summer-2027-english"
    },
    {
     "id": "79555345612972742",
@@ -2014,12 +2016,17 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-21 06:01 UTC",
+  "open_updated": "2026-12-21 15:17 UTC",
   "seeded": [
    "SDE",
    "Fresher"
   ],
   "seen": {
+   "101687548312462022": {
+    "first_seen": "2026-12-21 15:17 UTC",
+    "kind": "Fresher",
+    "title": "Content Specialist, YouTube Trust and Safety"
+   },
    "105262628623786694": {
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "Fresher",
