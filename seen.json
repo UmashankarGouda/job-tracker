@@ -264,6 +264,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10601865/software-development-engineer-esi"
    },
    {
+    "id": "10636041",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 22, 2026",
+    "title": "Quality Auditor, NOC Vigil",
+    "url": "https://www.amazon.jobs/en/jobs/10636041/quality-auditor-noc-vigil"
+   },
+   {
     "id": "10634968",
     "kind": "Fresher",
     "level": "",
@@ -397,6 +406,15 @@
     "posted": "December 17, 2026",
     "title": "Data Center Engineering Operations (DCEO) Engineer, BOM InfraOps",
     "url": "https://www.amazon.jobs/en/jobs/10631740/data-center-engineering-operations-dceo-engineer-bom-infraops"
+   },
+   {
+    "id": "10636030",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 22, 2026",
+    "title": "VOD-LC Specialist, Amazon Flex, Voice Of Driver – Listening Channels",
+    "url": "https://www.amazon.jobs/en/jobs/10636030/vod-lc-specialist-amazon-flex-voice-of-driver-listening-channels"
    },
    {
     "id": "10631743",
@@ -687,7 +705,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10628139/risk-specialist-i-transportation-controllership"
    }
   ],
-  "open_updated": "2026-12-22 17:50 UTC",
+  "open_updated": "2026-12-22 22:44 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2037,6 +2055,16 @@
     "first_seen": "2026-12-22 17:50 UTC",
     "kind": "SDE",
     "title": "Software Development Engineer, Alexa Kids Experience"
+   },
+   "10636030": {
+    "first_seen": "2026-12-22 22:44 UTC",
+    "kind": "Fresher",
+    "title": "VOD-LC Specialist, Amazon Flex, Voice Of Driver – Listening Channels"
+   },
+   "10636041": {
+    "first_seen": "2026-12-22 22:44 UTC",
+    "kind": "Fresher",
+    "title": "Quality Auditor, NOC Vigil"
    }
   }
  },
@@ -2188,7 +2216,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-22 17:50 UTC",
+  "open_updated": "2026-12-22 22:44 UTC",
   "seeded": [
    "SDE",
    "Fresher"
