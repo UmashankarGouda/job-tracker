@@ -12,6 +12,24 @@
     "url": "https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences"
    },
    {
+    "id": "10635427",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 22, 2026",
+    "title": "Software Development Engineer, Alexa Kids Experience",
+    "url": "https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience"
+   },
+   {
+    "id": "10635429",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 22, 2026",
+    "title": "Software Development Engineer, Alexa Kids Experience",
+    "url": "https://www.amazon.jobs/en/jobs/10635429/software-development-engineer-alexa-kids-experience"
+   },
+   {
     "id": "10627794",
     "kind": "SDE",
     "level": "",
@@ -246,33 +264,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10601865/software-development-engineer-esi"
    },
    {
-    "id": "10596459",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November  4, 2026",
-    "title": "Software Development Engineer, Alexa Connectivity Devices",
-    "url": "https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices"
-   },
-   {
-    "id": "10605712",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November 16, 2026",
-    "title": "Software Development Engineer, Amazon Business India",
-    "url": "https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india"
-   },
-   {
-    "id": "10603992",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November 13, 2026",
-    "title": "Software Development Engineer, IN Amazon Business",
-    "url": "https://www.amazon.jobs/en/jobs/10603992/software-development-engineer-in-amazon-business"
-   },
-   {
     "id": "10634968",
     "kind": "Fresher",
     "level": "",
@@ -280,6 +271,33 @@
     "posted": "December 22, 2026",
     "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
     "url": "https://www.amazon.jobs/en/jobs/10634968/data-center-logistics-specialist-data-center-logistics-specialist"
+   },
+   {
+    "id": "10635220",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 22, 2026",
+    "title": "EU FBA Ops Specialist",
+    "url": "https://www.amazon.jobs/en/jobs/10635220/eu-fba-ops-specialist"
+   },
+   {
+    "id": "10635219",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 22, 2026",
+    "title": "EU FBA Ops Specialist",
+    "url": "https://www.amazon.jobs/en/jobs/10635219/eu-fba-ops-specialist"
+   },
+   {
+    "id": "10635221",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 22, 2026",
+    "title": "EU FBA Ops Specialist",
+    "url": "https://www.amazon.jobs/en/jobs/10635221/eu-fba-ops-specialist"
    },
    {
     "id": "10634090",
@@ -667,27 +685,9 @@
     "posted": "December 14, 2026",
     "title": "Risk Specialist I, Transportation Controllership",
     "url": "https://www.amazon.jobs/en/jobs/10628139/risk-specialist-i-transportation-controllership"
-   },
-   {
-    "id": "10628226",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 14, 2026",
-    "title": "System Development Engineer I, Transportation Financial System",
-    "url": "https://www.amazon.jobs/en/jobs/10628226/system-development-engineer-i-transportation-financial-system"
-   },
-   {
-    "id": "10627598",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Chennai, Tamil Nadu, IND",
-    "posted": "December 14, 2026",
-    "title": "EF Operation Executive, Vendor flex",
-    "url": "https://www.amazon.jobs/en/jobs/10627598/ef-operation-executive-vendor-flex"
    }
   ],
-  "open_updated": "2026-12-22 10:48 UTC",
+  "open_updated": "2026-12-22 17:50 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2012,6 +2012,31 @@
     "first_seen": "2026-12-22 10:48 UTC",
     "kind": "Fresher",
     "title": "Applied Scientist I, Prime Video Experiences Technology"
+   },
+   "10635219": {
+    "first_seen": "2026-12-22 17:50 UTC",
+    "kind": "Fresher",
+    "title": "EU FBA Ops Specialist"
+   },
+   "10635220": {
+    "first_seen": "2026-12-22 17:50 UTC",
+    "kind": "Fresher",
+    "title": "EU FBA Ops Specialist"
+   },
+   "10635221": {
+    "first_seen": "2026-12-22 17:50 UTC",
+    "kind": "Fresher",
+    "title": "EU FBA Ops Specialist"
+   },
+   "10635427": {
+    "first_seen": "2026-12-22 17:50 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Alexa Kids Experience"
+   },
+   "10635429": {
+    "first_seen": "2026-12-22 17:50 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Alexa Kids Experience"
    }
   }
  },
@@ -2163,7 +2188,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-22 10:48 UTC",
+  "open_updated": "2026-12-22 17:50 UTC",
   "seeded": [
    "SDE",
    "Fresher"
