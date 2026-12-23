@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-22 22:44 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-23 02:57 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (29)
 
-_Updated 2026-12-22 22:44 UTC_
+_Updated 2026-12-23 02:57 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -38,12 +38,13 @@ _Updated 2026-12-22 22:44 UTC_
 | [Software Development Engineer, SW-Device OS](https://www.amazon.jobs/en/jobs/10605092/software-development-engineer-sw-device-os) | Bengaluru, Karnataka, IND | November 13, 2026 | 2026-12-06 |
 | [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) | Hyderabad, Telangana, IND | November 11, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (49)
+## 🎓 Amazon · Fresher (50)
 
-_Updated 2026-12-22 22:44 UTC_
+_Updated 2026-12-23 02:57 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
+| 🆕 [HR Business Partner, INFC - PXT](https://www.amazon.jobs/en/jobs/10632947/hr-business-partner-infc-pxt) | Surat, Gujarat, IND | December 18, 2026 | 2026-12-23 |
 | 🆕 [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10636041/quality-auditor-noc-vigil) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
 | 🆕 [VOD-LC Specialist, Amazon Flex, Voice Of Driver – Listening Channels](https://www.amazon.jobs/en/jobs/10636030/vod-lc-specialist-amazon-flex-voice-of-driver-listening-channels) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
 | 🆕 [EU FBA Ops Specialist](https://www.amazon.jobs/en/jobs/10635220/eu-fba-ops-specialist) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
@@ -96,14 +97,14 @@ _Updated 2026-12-22 22:44 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-22 22:44 UTC_
+_Updated 2026-12-23 02:57 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (16)
 
-_Updated 2026-12-22 22:44 UTC_
+_Updated 2026-12-23 02:57 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
