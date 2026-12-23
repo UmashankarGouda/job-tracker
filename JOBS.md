@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-23 02:57 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-23 09:44 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
-## 💻 Amazon · SDE (29)
+## 💻 Amazon · SDE (30)
 
-_Updated 2026-12-23 02:57 UTC_
+_Updated 2026-12-23 09:44 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -37,19 +37,20 @@ _Updated 2026-12-23 02:57 UTC_
 | [Software Development Engineer, Last Mile Platform Services, SDE](https://www.amazon.jobs/en/jobs/10607822/software-development-engineer-last-mile-platform-services-sde) | Gurugram, Haryana, IND | November 18, 2026 | 2026-12-06 |
 | [Software Development Engineer, SW-Device OS](https://www.amazon.jobs/en/jobs/10605092/software-development-engineer-sw-device-os) | Bengaluru, Karnataka, IND | November 13, 2026 | 2026-12-06 |
 | [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) | Hyderabad, Telangana, IND | November 11, 2026 | 2026-12-06 |
+| [Software Development Engineer, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | November  4, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (50)
+## 🎓 Amazon · Fresher (45)
 
-_Updated 2026-12-23 02:57 UTC_
+_Updated 2026-12-23 09:44 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
+| 🆕 [Packaging Associate (S), IN Packaging](https://www.amazon.jobs/en/jobs/10636344/packaging-associate-s-in-packaging) | Bengaluru, Karnataka, IND | December 23, 2026 | 2026-12-23 |
+| 🆕 [Quality Audit Representative, NOC Vigil](https://www.amazon.jobs/en/jobs/10634076/quality-audit-representative-noc-vigil) | Hyderabad, Telangana, IND | December 23, 2026 | 2026-12-23 |
+| 🆕 [Quality Service Associate](https://www.amazon.jobs/en/jobs/10636316/quality-service-associate) | Chennai, Tamil Nadu, IND | December 23, 2026 | 2026-12-23 |
 | 🆕 [HR Business Partner, INFC - PXT](https://www.amazon.jobs/en/jobs/10632947/hr-business-partner-infc-pxt) | Surat, Gujarat, IND | December 18, 2026 | 2026-12-23 |
 | 🆕 [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10636041/quality-auditor-noc-vigil) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
 | 🆕 [VOD-LC Specialist, Amazon Flex, Voice Of Driver – Listening Channels](https://www.amazon.jobs/en/jobs/10636030/vod-lc-specialist-amazon-flex-voice-of-driver-listening-channels) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
-| 🆕 [EU FBA Ops Specialist](https://www.amazon.jobs/en/jobs/10635220/eu-fba-ops-specialist) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
-| 🆕 [EU FBA Ops Specialist](https://www.amazon.jobs/en/jobs/10635219/eu-fba-ops-specialist) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
-| 🆕 [EU FBA Ops Specialist](https://www.amazon.jobs/en/jobs/10635221/eu-fba-ops-specialist) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
 | 🆕 [Data Center Logistics Specialist, Data Center Logistics Specialist](https://www.amazon.jobs/en/jobs/10634968/data-center-logistics-specialist-data-center-logistics-specialist) | Mumbai, Maharashtra, IND | December 22, 2026 | 2026-12-22 |
 | 🆕 [Applied Scientist I, Prime Video Experiences Technology](https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology) | Bengaluru, Karnataka, IND | December 22, 2026 | 2026-12-22 |
 | 🆕 [Transportation Representative, AmazonNowCO, RoW APEX](https://www.amazon.jobs/en/jobs/10634027/transportation-representative-amazonnowco-row-apex) | Delhi, IND | December 22, 2026 | 2026-12-22 |
@@ -79,35 +80,31 @@ _Updated 2026-12-23 02:57 UTC_
 | [Data Center Engineering Operations (DCEO) Engineer, BOM InfraOps](https://www.amazon.jobs/en/jobs/10631740/data-center-engineering-operations-dceo-engineer-bom-infraops) | Mumbai, Maharashtra, IND | December 17, 2026 | 2026-12-17 |
 | [DCEO Engineer, DCEO, BOM InfraOps](https://www.amazon.jobs/en/jobs/10631743/dceo-engineer-dceo-bom-infraops) | Mumbai, Maharashtra, IND | December 17, 2026 | 2026-12-17 |
 | [Risk Specialist - Spanish, SPIV-IPI](https://www.amazon.jobs/en/jobs/10630592/risk-specialist-spanish-spiv-ipi) | Bengaluru, Karnataka, IND | December 16, 2026 | 2026-12-16 |
-| [VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10630272/vrmo-seller-onboard-asc-chinese-in-person-verification-var) | Bengaluru, Karnataka, IND | December 15, 2026 | 2026-12-16 |
-| [VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10630276/vrmo-seller-onboard-asc-chinese-in-person-verification-var) | Bengaluru, Karnataka, IND | December 15, 2026 | 2026-12-16 |
-| [VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10630274/vrmo-seller-onboard-asc-chinese-in-person-verification-var) | Bengaluru, Karnataka, IND | December 15, 2026 | 2026-12-16 |
 | [Data Center Security Intern, Data Center Security](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | Mumbai, Maharashtra, IND | December 14, 2026 | 2026-12-15 |
 | [Quality Assurance Engineer I, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10628059/quality-assurance-engineer-i-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-15 |
 | [Quality Assurance Engineer I, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10628384/quality-assurance-engineer-i-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | December 14, 2026 | 2026-12-15 |
-| [Risk Specialist I, Transportation Controllership](https://www.amazon.jobs/en/jobs/10628139/risk-specialist-i-transportation-controllership) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-15 |
 | [Oracle Applications Functional Analyst - FinTech, FinTech OFA CashApp](https://www.amazon.jobs/en/jobs/10627853/oracle-applications-functional-analyst-fintech-fintech-ofa-cashapp) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-14 |
 | [Systems Development Engineer I, FO Support, FO Support](https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-14 |
 | [CTL-EDSP, AMZL](https://www.amazon.jobs/en/jobs/10627803/ctl-edsp-amzl) | Kolkata, West Bengal, IND | December 14, 2026 | 2026-12-14 |
 | [System Development Engineer, Salesforce & AWS Developer, Amazon Shipping](https://www.amazon.jobs/en/jobs/10627636/system-development-engineer-salesforce-aws-developer-amazon-shipping) | Hyderabad, Telangana, IND | December 14, 2026 | 2026-12-14 |
-| [VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10626387/vrmo-seller-onboard-asc-chinese-in-person-verification-var) | Bengaluru, Karnataka, IND | December 10, 2026 | 2026-12-11 |
 | [Data Engineer I, Data Engineer I](https://www.amazon.jobs/en/jobs/10625261/data-engineer-i-data-engineer-i) | Bengaluru, Karnataka, IND | December 10, 2026 | 2026-12-10 |
 | [BI Financial Analyst, AFFS Accounting Onboarding](https://www.amazon.jobs/en/jobs/10624370/bi-financial-analyst-affs-accounting-onboarding) | Pune, Maharashtra, IND | December  9, 2026 | 2026-12-10 |
 | [Trainer, L&D](https://www.amazon.jobs/en/jobs/10624350/trainer-l-d) | Hyderabad, Telangana, IND | December  9, 2026 | 2026-12-09 |
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-23 02:57 UTC_
+_Updated 2026-12-23 09:44 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
-## 🎓 Google · Fresher (16)
+## 🎓 Google · Fresher (17)
 
-_Updated 2026-12-23 02:57 UTC_
+_Updated 2026-12-23 09:44 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
+| 🆕 [Data and AI Engineer](https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer) | Hyderabad, Telangana, India | Early | 2026-12-23 |
 | [Content Specialist, YouTube Trust and Safety](https://www.google.com/about/careers/applications/jobs/results/101687548312462022-content-specialist-youtube-trust-and-safety) | Hyderabad, Telangana, India | Early | 2026-12-21 |
 | [Data Center Technician II, Global Server Operations](https://www.google.com/about/careers/applications/jobs/results/137918827269628614-data-center-technician-ii-global-server-operations) | Mumbai, Maharashtra, India | Early | 2026-12-18 |
 | [Administrative Business Partner (English)](https://www.google.com/about/careers/applications/jobs/results/112458042095608518-administrative-business-partner-english) | Navi Mumbai, Maharashtra, India | Early | 2026-12-16 |

@@ -264,6 +264,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10601865/software-development-engineer-esi"
    },
    {
+    "id": "10596459",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November  4, 2026",
+    "title": "Software Development Engineer, Alexa Connectivity Devices",
+    "url": "https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices"
+   },
+   {
     "id": "10636041",
     "kind": "Fresher",
     "level": "",
@@ -280,33 +289,6 @@
     "posted": "December 22, 2026",
     "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
     "url": "https://www.amazon.jobs/en/jobs/10634968/data-center-logistics-specialist-data-center-logistics-specialist"
-   },
-   {
-    "id": "10635220",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 22, 2026",
-    "title": "EU FBA Ops Specialist",
-    "url": "https://www.amazon.jobs/en/jobs/10635220/eu-fba-ops-specialist"
-   },
-   {
-    "id": "10635219",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 22, 2026",
-    "title": "EU FBA Ops Specialist",
-    "url": "https://www.amazon.jobs/en/jobs/10635219/eu-fba-ops-specialist"
-   },
-   {
-    "id": "10635221",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 22, 2026",
-    "title": "EU FBA Ops Specialist",
-    "url": "https://www.amazon.jobs/en/jobs/10635221/eu-fba-ops-specialist"
    },
    {
     "id": "10634090",
@@ -370,6 +352,24 @@
     "posted": "December 21, 2026",
     "title": "System Development Engineer, Amazon Global Logistics",
     "url": "https://www.amazon.jobs/en/jobs/10634021/system-development-engineer-amazon-global-logistics"
+   },
+   {
+    "id": "10636344",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 23, 2026",
+    "title": "Packaging Associate (S), IN Packaging",
+    "url": "https://www.amazon.jobs/en/jobs/10636344/packaging-associate-s-in-packaging"
+   },
+   {
+    "id": "10634076",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 23, 2026",
+    "title": "Quality Audit Representative, NOC Vigil",
+    "url": "https://www.amazon.jobs/en/jobs/10634076/quality-audit-representative-noc-vigil"
    },
    {
     "id": "10634030",
@@ -651,6 +651,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10627803/ctl-edsp-amzl"
    },
    {
+    "id": "10636316",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 23, 2026",
+    "title": "Quality Service Associate",
+    "url": "https://www.amazon.jobs/en/jobs/10636316/quality-service-associate"
+   },
+   {
     "id": "10627636",
     "kind": "Fresher",
     "level": "",
@@ -667,54 +676,9 @@
     "posted": "December 16, 2026",
     "title": "Risk Specialist - Spanish, SPIV-IPI",
     "url": "https://www.amazon.jobs/en/jobs/10630592/risk-specialist-spanish-spiv-ipi"
-   },
-   {
-    "id": "10626387",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December 10, 2026",
-    "title": "VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR",
-    "url": "https://www.amazon.jobs/en/jobs/10626387/vrmo-seller-onboard-asc-chinese-in-person-verification-var"
-   },
-   {
-    "id": "10630272",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December 15, 2026",
-    "title": "VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR",
-    "url": "https://www.amazon.jobs/en/jobs/10630272/vrmo-seller-onboard-asc-chinese-in-person-verification-var"
-   },
-   {
-    "id": "10630276",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December 15, 2026",
-    "title": "VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR",
-    "url": "https://www.amazon.jobs/en/jobs/10630276/vrmo-seller-onboard-asc-chinese-in-person-verification-var"
-   },
-   {
-    "id": "10630274",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December 15, 2026",
-    "title": "VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR",
-    "url": "https://www.amazon.jobs/en/jobs/10630274/vrmo-seller-onboard-asc-chinese-in-person-verification-var"
-   },
-   {
-    "id": "10628139",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 14, 2026",
-    "title": "Risk Specialist I, Transportation Controllership",
-    "url": "https://www.amazon.jobs/en/jobs/10628139/risk-specialist-i-transportation-controllership"
    }
   ],
-  "open_updated": "2026-12-23 02:57 UTC",
+  "open_updated": "2026-12-23 09:44 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1980,6 +1944,11 @@
     "kind": "Fresher",
     "title": "Quality Auditor, NOC Vigil"
    },
+   "10634076": {
+    "first_seen": "2026-12-23 09:44 UTC",
+    "kind": "Fresher",
+    "title": "Quality Audit Representative, NOC Vigil"
+   },
    "10634090": {
     "first_seen": "2026-12-21 15:17 UTC",
     "kind": "Fresher",
@@ -2079,12 +2048,31 @@
     "first_seen": "2026-12-22 22:44 UTC",
     "kind": "Fresher",
     "title": "Quality Auditor, NOC Vigil"
+   },
+   "10636316": {
+    "first_seen": "2026-12-23 09:44 UTC",
+    "kind": "Fresher",
+    "title": "Quality Service Associate"
+   },
+   "10636344": {
+    "first_seen": "2026-12-23 09:44 UTC",
+    "kind": "Fresher",
+    "title": "Packaging Associate (S), IN Packaging"
    }
   }
  },
  "google": {
   "failures": 0,
   "open": [
+   {
+    "id": "88935756050899654",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "",
+    "title": "Data and AI Engineer",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer"
+   },
    {
     "id": "101687548312462022",
     "kind": "Fresher",
@@ -2230,7 +2218,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-23 02:57 UTC",
+  "open_updated": "2026-12-23 09:44 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2365,6 +2353,11 @@
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "Fresher",
     "title": "Web Solutions Engineer I, YouTube"
+   },
+   "88935756050899654": {
+    "first_seen": "2026-12-23 09:44 UTC",
+    "kind": "Fresher",
+    "title": "Data and AI Engineer"
    },
    "90911900568560326": {
     "first_seen": "2026-12-06 08:17 UTC",
