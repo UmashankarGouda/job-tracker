@@ -57,15 +57,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10622990/software-development-engineer-vendor-experience"
    },
    {
-    "id": "10627460",
-    "kind": "SDE",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 13, 2026",
-    "title": "Software Development Engineer, Time & Pay Innovation",
-    "url": "https://www.amazon.jobs/en/jobs/10627460/software-development-engineer-time-pay-innovation"
-   },
-   {
     "id": "10618709",
     "kind": "SDE",
     "level": "",
@@ -165,15 +156,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde"
    },
    {
-    "id": "10607822",
-    "kind": "SDE",
-    "level": "",
-    "location": "Gurugram, Haryana, IND",
-    "posted": "November 18, 2026",
-    "title": "Software Development Engineer, Last Mile Platform Services, SDE",
-    "url": "https://www.amazon.jobs/en/jobs/10607822/software-development-engineer-last-mile-platform-services-sde"
-   },
-   {
     "id": "10605092",
     "kind": "SDE",
     "level": "",
@@ -271,6 +253,33 @@
     "posted": "November  4, 2026",
     "title": "Software Development Engineer, Alexa Connectivity Devices",
     "url": "https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices"
+   },
+   {
+    "id": "10605712",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 16, 2026",
+    "title": "Software Development Engineer, Amazon Business India",
+    "url": "https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india"
+   },
+   {
+    "id": "10603992",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 13, 2026",
+    "title": "Software Development Engineer, IN Amazon Business",
+    "url": "https://www.amazon.jobs/en/jobs/10603992/software-development-engineer-in-amazon-business"
+   },
+   {
+    "id": "10636423",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 23, 2026",
+    "title": "Investigation Associate, Middle Mile Product & Technology",
+    "url": "https://www.amazon.jobs/en/jobs/10636423/investigation-associate-middle-mile-product-technology"
    },
    {
     "id": "10636041",
@@ -658,27 +667,9 @@
     "posted": "December 23, 2026",
     "title": "Quality Service Associate",
     "url": "https://www.amazon.jobs/en/jobs/10636316/quality-service-associate"
-   },
-   {
-    "id": "10627636",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 14, 2026",
-    "title": "System Development Engineer, Salesforce & AWS Developer, Amazon Shipping",
-    "url": "https://www.amazon.jobs/en/jobs/10627636/system-development-engineer-salesforce-aws-developer-amazon-shipping"
-   },
-   {
-    "id": "10630592",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December 16, 2026",
-    "title": "Risk Specialist - Spanish, SPIV-IPI",
-    "url": "https://www.amazon.jobs/en/jobs/10630592/risk-specialist-spanish-spiv-ipi"
    }
   ],
-  "open_updated": "2026-12-23 09:44 UTC",
+  "open_updated": "2026-12-23 16:53 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2058,12 +2049,26 @@
     "first_seen": "2026-12-23 09:44 UTC",
     "kind": "Fresher",
     "title": "Packaging Associate (S), IN Packaging"
+   },
+   "10636423": {
+    "first_seen": "2026-12-23 16:53 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Associate, Middle Mile Product & Technology"
    }
   }
  },
  "google": {
   "failures": 0,
   "open": [
+   {
+    "id": "137868421533442758",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Pune, Maharashtra, India",
+    "posted": "",
+    "title": "API Management Engineer",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/137868421533442758-api-management-engineer"
+   },
    {
     "id": "88935756050899654",
     "kind": "Fresher",
@@ -2218,7 +2223,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-23 09:44 UTC",
+  "open_updated": "2026-12-23 16:53 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2303,6 +2308,11 @@
     "first_seen": "2026-12-15 10:20 UTC",
     "kind": "Fresher",
     "title": "Data Center Technician II"
+   },
+   "137868421533442758": {
+    "first_seen": "2026-12-23 16:53 UTC",
+    "kind": "Fresher",
+    "title": "API Management Engineer"
    },
    "137918827269628614": {
     "first_seen": "2026-12-18 16:27 UTC",
