@@ -1,15 +1,15 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-23 16:53 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-23 21:50 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
-## 💻 Amazon · SDE (30)
+## 💻 Amazon · SDE (29)
 
-_Updated 2026-12-23 16:53 UTC_
+_Updated 2026-12-23 21:50 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
-| 🆕 [Software Development Engineer, Alexa Kids Experience](https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
-| 🆕 [Software Development Engineer, Alexa Kids Experience](https://www.amazon.jobs/en/jobs/10635429/software-development-engineer-alexa-kids-experience) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
+| [Software Development Engineer, Alexa Kids Experience](https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
+| [Software Development Engineer, Alexa Kids Experience](https://www.amazon.jobs/en/jobs/10635429/software-development-engineer-alexa-kids-experience) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
 | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10634198/software-development-engineer) | Noida, Uttar Pradesh, IND | December 22, 2026 | 2026-12-22 |
 | [Software Development Engineer, ESI](https://www.amazon.jobs/en/jobs/10632080/software-development-engineer-esi) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
 | [Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS](https://www.amazon.jobs/en/jobs/10615122/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
@@ -35,20 +35,18 @@ _Updated 2026-12-23 16:53 UTC_
 | [Software Development Engineer, Last Mile Platform Services, SDE](https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde) | Bengaluru, Karnataka, IND | November 18, 2026 | 2026-12-06 |
 | [Software Development Engineer, Amazon Business India](https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india) | Bengaluru, Karnataka, IND | November 16, 2026 | 2026-12-06 |
 | [Software Development Engineer, SW-Device OS](https://www.amazon.jobs/en/jobs/10605092/software-development-engineer-sw-device-os) | Bengaluru, Karnataka, IND | November 13, 2026 | 2026-12-06 |
-| [Software Development Engineer, IN Amazon Business](https://www.amazon.jobs/en/jobs/10603992/software-development-engineer-in-amazon-business) | Bengaluru, Karnataka, IND | November 13, 2026 | 2026-12-06 |
 | [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) | Hyderabad, Telangana, IND | November 11, 2026 | 2026-12-06 |
 | [Software Development Engineer, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | November  4, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (44)
+## 🎓 Amazon · Fresher (43)
 
-_Updated 2026-12-23 16:53 UTC_
+_Updated 2026-12-23 21:50 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
 | 🆕 [Investigation Associate, Middle Mile Product & Technology](https://www.amazon.jobs/en/jobs/10636423/investigation-associate-middle-mile-product-technology) | Bengaluru, Karnataka, IND | December 23, 2026 | 2026-12-23 |
 | 🆕 [Packaging Associate (S), IN Packaging](https://www.amazon.jobs/en/jobs/10636344/packaging-associate-s-in-packaging) | Bengaluru, Karnataka, IND | December 23, 2026 | 2026-12-23 |
 | 🆕 [Quality Audit Representative, NOC Vigil](https://www.amazon.jobs/en/jobs/10634076/quality-audit-representative-noc-vigil) | Hyderabad, Telangana, IND | December 23, 2026 | 2026-12-23 |
-| 🆕 [Quality Service Associate](https://www.amazon.jobs/en/jobs/10636316/quality-service-associate) | Chennai, Tamil Nadu, IND | December 23, 2026 | 2026-12-23 |
 | 🆕 [HR Business Partner, INFC - PXT](https://www.amazon.jobs/en/jobs/10632947/hr-business-partner-infc-pxt) | Surat, Gujarat, IND | December 18, 2026 | 2026-12-23 |
 | 🆕 [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10636041/quality-auditor-noc-vigil) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
 | 🆕 [VOD-LC Specialist, Amazon Flex, Voice Of Driver – Listening Channels](https://www.amazon.jobs/en/jobs/10636030/vod-lc-specialist-amazon-flex-voice-of-driver-listening-channels) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
@@ -92,14 +90,14 @@ _Updated 2026-12-23 16:53 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-23 16:53 UTC_
+_Updated 2026-12-23 21:50 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (18)
 
-_Updated 2026-12-23 16:53 UTC_
+_Updated 2026-12-23 21:50 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
