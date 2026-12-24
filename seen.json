@@ -156,15 +156,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde"
    },
    {
-    "id": "10605092",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November 13, 2026",
-    "title": "Software Development Engineer, SW-Device OS",
-    "url": "https://www.amazon.jobs/en/jobs/10605092/software-development-engineer-sw-device-os"
-   },
-   {
     "id": "10631343",
     "kind": "SDE",
     "level": "",
@@ -190,6 +181,15 @@
     "posted": "November 30, 2026",
     "title": "Software Development Engineer - Contractor, RoW SC Tech",
     "url": "https://www.amazon.jobs/en/jobs/10616535/software-development-engineer-contractor-row-sc-tech"
+   },
+   {
+    "id": "10615120",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 24, 2026",
+    "title": "Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS",
+    "url": "https://www.amazon.jobs/en/jobs/10615120/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss"
    },
    {
     "id": "10615126",
@@ -237,15 +237,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10632080/software-development-engineer-esi"
    },
    {
-    "id": "10601865",
-    "kind": "SDE",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  2, 2026",
-    "title": "Software Development Engineer, ESI",
-    "url": "https://www.amazon.jobs/en/jobs/10601865/software-development-engineer-esi"
-   },
-   {
     "id": "10596459",
     "kind": "SDE",
     "level": "",
@@ -253,6 +244,42 @@
     "posted": "November  4, 2026",
     "title": "Software Development Engineer, Alexa Connectivity Devices",
     "url": "https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices"
+   },
+   {
+    "id": "10605712",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 16, 2026",
+    "title": "Software Development Engineer, Amazon Business India",
+    "url": "https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india"
+   },
+   {
+    "id": "10603992",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November 13, 2026",
+    "title": "Software Development Engineer, IN Amazon Business",
+    "url": "https://www.amazon.jobs/en/jobs/10603992/software-development-engineer-in-amazon-business"
+   },
+   {
+    "id": "10637301",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 24, 2026",
+    "title": "SPS Associate, SPS",
+    "url": "https://www.amazon.jobs/en/jobs/10637301/sps-associate-sps"
+   },
+   {
+    "id": "10637303",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Kolkata, West Bengal, IND",
+    "posted": "December 24, 2026",
+    "title": "SPS Associate, SPS",
+    "url": "https://www.amazon.jobs/en/jobs/10637303/sps-associate-sps"
    },
    {
     "id": "10636423",
@@ -631,27 +658,9 @@
     "posted": "December 22, 2026",
     "title": "Transportation Representative, AmazonNowCO, RoW APEX",
     "url": "https://www.amazon.jobs/en/jobs/10634098/transportation-representative-amazonnowco-row-apex"
-   },
-   {
-    "id": "10624350",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December  9, 2026",
-    "title": "Trainer, L&D",
-    "url": "https://www.amazon.jobs/en/jobs/10624350/trainer-l-d"
-   },
-   {
-    "id": "10624370",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Pune, Maharashtra, IND",
-    "posted": "December  9, 2026",
-    "title": "BI Financial Analyst, AFFS Accounting Onboarding",
-    "url": "https://www.amazon.jobs/en/jobs/10624370/bi-financial-analyst-affs-accounting-onboarding"
    }
   ],
-  "open_updated": "2026-12-24 09:08 UTC",
+  "open_updated": "2026-12-24 16:29 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1011,6 +1020,11 @@
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "SDE",
     "title": "Software Development Engineer II, Prime Benefits"
+   },
+   "10615120": {
+    "first_seen": "2026-12-24 16:29 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS"
    },
    "10615122": {
     "first_seen": "2026-12-21 22:41 UTC",
@@ -2051,12 +2065,31 @@
     "first_seen": "2026-12-24 09:08 UTC",
     "kind": "Fresher",
     "title": "Advertising Account Specialist, Amazon"
+   },
+   "10637301": {
+    "first_seen": "2026-12-24 16:29 UTC",
+    "kind": "Fresher",
+    "title": "SPS Associate, SPS"
+   },
+   "10637303": {
+    "first_seen": "2026-12-24 16:29 UTC",
+    "kind": "Fresher",
+    "title": "SPS Associate, SPS"
    }
   }
  },
  "google": {
   "failures": 0,
   "open": [
+   {
+    "id": "131764895048704710",
+    "kind": "Fresher",
+    "level": "Early",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "",
+    "title": "Pre-Doctoral Researcher, University Graduate, 2027 Starts (Fixed-Term Contract)",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/131764895048704710-predoctoral-researcher-university-graduate-2027-starts-fixedterm-contract"
+   },
    {
     "id": "137868421533442758",
     "kind": "Fresher",
@@ -2220,7 +2253,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-24 09:08 UTC",
+  "open_updated": "2026-12-24 16:29 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2295,6 +2328,11 @@
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "SDE",
     "title": "Software Engineer III, Security/Privacy, gTech Risk"
+   },
+   "131764895048704710": {
+    "first_seen": "2026-12-24 16:29 UTC",
+    "kind": "Fresher",
+    "title": "Pre-Doctoral Researcher, University Graduate, 2027 Starts (Fixed-Term Contract)"
    },
    "133022797554164422": {
     "first_seen": "2026-12-06 08:17 UTC",
