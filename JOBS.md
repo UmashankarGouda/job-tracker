@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-23 21:50 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-24 02:16 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (29)
 
-_Updated 2026-12-23 21:50 UTC_
+_Updated 2026-12-24 02:16 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -40,7 +40,7 @@ _Updated 2026-12-23 21:50 UTC_
 
 ## 🎓 Amazon · Fresher (43)
 
-_Updated 2026-12-23 21:50 UTC_
+_Updated 2026-12-24 02:16 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -48,8 +48,8 @@ _Updated 2026-12-23 21:50 UTC_
 | 🆕 [Packaging Associate (S), IN Packaging](https://www.amazon.jobs/en/jobs/10636344/packaging-associate-s-in-packaging) | Bengaluru, Karnataka, IND | December 23, 2026 | 2026-12-23 |
 | 🆕 [Quality Audit Representative, NOC Vigil](https://www.amazon.jobs/en/jobs/10634076/quality-audit-representative-noc-vigil) | Hyderabad, Telangana, IND | December 23, 2026 | 2026-12-23 |
 | 🆕 [HR Business Partner, INFC - PXT](https://www.amazon.jobs/en/jobs/10632947/hr-business-partner-infc-pxt) | Surat, Gujarat, IND | December 18, 2026 | 2026-12-23 |
-| 🆕 [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10636041/quality-auditor-noc-vigil) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
-| 🆕 [VOD-LC Specialist, Amazon Flex, Voice Of Driver – Listening Channels](https://www.amazon.jobs/en/jobs/10636030/vod-lc-specialist-amazon-flex-voice-of-driver-listening-channels) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
+| [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10636041/quality-auditor-noc-vigil) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
+| [VOD-LC Specialist, Amazon Flex, Voice Of Driver – Listening Channels](https://www.amazon.jobs/en/jobs/10636030/vod-lc-specialist-amazon-flex-voice-of-driver-listening-channels) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
 | [Data Center Logistics Specialist, Data Center Logistics Specialist](https://www.amazon.jobs/en/jobs/10634968/data-center-logistics-specialist-data-center-logistics-specialist) | Mumbai, Maharashtra, IND | December 22, 2026 | 2026-12-22 |
 | [Applied Scientist I, Prime Video Experiences Technology](https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology) | Bengaluru, Karnataka, IND | December 22, 2026 | 2026-12-22 |
 | [Transportation Representative, AmazonNowCO, RoW APEX](https://www.amazon.jobs/en/jobs/10634027/transportation-representative-amazonnowco-row-apex) | Delhi, IND | December 22, 2026 | 2026-12-22 |
@@ -90,14 +90,14 @@ _Updated 2026-12-23 21:50 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-23 21:50 UTC_
+_Updated 2026-12-24 02:16 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (18)
 
-_Updated 2026-12-23 21:50 UTC_
+_Updated 2026-12-24 02:16 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
