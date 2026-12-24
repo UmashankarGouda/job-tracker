@@ -255,15 +255,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices"
    },
    {
-    "id": "10605712",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November 16, 2026",
-    "title": "Software Development Engineer, Amazon Business India",
-    "url": "https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india"
-   },
-   {
     "id": "10636423",
     "kind": "Fresher",
     "level": "",
@@ -273,6 +264,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10636423/investigation-associate-middle-mile-product-technology"
    },
    {
+    "id": "10637186",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 24, 2026",
+    "title": "System Devlopment Engineer",
+    "url": "https://www.amazon.jobs/en/jobs/10637186/system-devlopment-engineer"
+   },
+   {
     "id": "10636041",
     "kind": "Fresher",
     "level": "",
@@ -280,6 +280,24 @@
     "posted": "December 22, 2026",
     "title": "Quality Auditor, NOC Vigil",
     "url": "https://www.amazon.jobs/en/jobs/10636041/quality-auditor-noc-vigil"
+   },
+   {
+    "id": "10637187",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 24, 2026",
+    "title": "System Development Engineer, Kindle Ingestion eXperience",
+    "url": "https://www.amazon.jobs/en/jobs/10637187/system-development-engineer-kindle-ingestion-experience"
+   },
+   {
+    "id": "10637221",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 24, 2026",
+    "title": "Advertising Account Specialist, Amazon",
+    "url": "https://www.amazon.jobs/en/jobs/10637221/advertising-account-specialist-amazon"
    },
    {
     "id": "10634968",
@@ -631,27 +649,9 @@
     "posted": "December  9, 2026",
     "title": "BI Financial Analyst, AFFS Accounting Onboarding",
     "url": "https://www.amazon.jobs/en/jobs/10624370/bi-financial-analyst-affs-accounting-onboarding"
-   },
-   {
-    "id": "10633529",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 18, 2026",
-    "title": "Risk Specialist I, WW Transportation Controllership",
-    "url": "https://www.amazon.jobs/en/jobs/10633529/risk-specialist-i-ww-transportation-controllership"
-   },
-   {
-    "id": "10627803",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Kolkata, West Bengal, IND",
-    "posted": "December 14, 2026",
-    "title": "CTL-EDSP, AMZL",
-    "url": "https://www.amazon.jobs/en/jobs/10627803/ctl-edsp-amzl"
    }
   ],
-  "open_updated": "2026-12-24 02:16 UTC",
+  "open_updated": "2026-12-24 09:08 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2036,6 +2036,21 @@
     "first_seen": "2026-12-23 16:53 UTC",
     "kind": "Fresher",
     "title": "Investigation Associate, Middle Mile Product & Technology"
+   },
+   "10637186": {
+    "first_seen": "2026-12-24 09:08 UTC",
+    "kind": "Fresher",
+    "title": "System Devlopment Engineer"
+   },
+   "10637187": {
+    "first_seen": "2026-12-24 09:08 UTC",
+    "kind": "Fresher",
+    "title": "System Development Engineer, Kindle Ingestion eXperience"
+   },
+   "10637221": {
+    "first_seen": "2026-12-24 09:08 UTC",
+    "kind": "Fresher",
+    "title": "Advertising Account Specialist, Amazon"
    }
   }
  },
@@ -2205,7 +2220,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-24 02:16 UTC",
+  "open_updated": "2026-12-24 09:08 UTC",
   "seeded": [
    "SDE",
    "Fresher"
