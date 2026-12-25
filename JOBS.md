@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-25 01:34 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-25 08:07 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (29)
 
-_Updated 2026-12-25 01:34 UTC_
+_Updated 2026-12-25 08:07 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -38,12 +38,13 @@ _Updated 2026-12-25 01:34 UTC_
 | [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) | Hyderabad, Telangana, IND | November 11, 2026 | 2026-12-06 |
 | [Software Development Engineer, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | November  4, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (44)
+## 🎓 Amazon · Fresher (43)
 
-_Updated 2026-12-25 01:34 UTC_
+_Updated 2026-12-25 08:07 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
+| 🆕 [Process Assistant, Inbound Operations](https://www.amazon.jobs/en/jobs/10637605/process-assistant-inbound-operations) | Hyderabad, Telangana, IND | December 25, 2026 | 2026-12-25 |
 | 🆕 [SPS Associate, SPS](https://www.amazon.jobs/en/jobs/10637301/sps-associate-sps) | Hyderabad, Telangana, IND | December 24, 2026 | 2026-12-24 |
 | 🆕 [SPS Associate, SPS](https://www.amazon.jobs/en/jobs/10637303/sps-associate-sps) | Kolkata, West Bengal, IND | December 24, 2026 | 2026-12-24 |
 | 🆕 [System Devlopment Engineer](https://www.amazon.jobs/en/jobs/10637186/system-devlopment-engineer) | Chennai, Tamil Nadu, IND | December 24, 2026 | 2026-12-24 |
@@ -63,8 +64,6 @@ _Updated 2026-12-25 01:34 UTC_
 | [Transportation Representative, AmazonNowCO, RoW APEX](https://www.amazon.jobs/en/jobs/10634123/transportation-representative-amazonnowco-row-apex) | Telangana, IND | December 22, 2026 | 2026-12-22 |
 | [Transportation Representative, AmazonNowCO, RoW APEX](https://www.amazon.jobs/en/jobs/10634101/transportation-representative-amazonnowco-row-apex) | Punjab, IND | December 22, 2026 | 2026-12-22 |
 | [Transportation Representative, AmazonNowCO, RoW APEX](https://www.amazon.jobs/en/jobs/10634100/transportation-representative-amazonnowco-row-apex) | Andhra Pradesh, IND | December 22, 2026 | 2026-12-22 |
-| [Transportation Representative, AmazonNowCO, RoW APEX](https://www.amazon.jobs/en/jobs/10634099/transportation-representative-amazonnowco-row-apex) | Andhra Pradesh, IND | December 22, 2026 | 2026-12-22 |
-| [Transportation Representative, AmazonNowCO, RoW APEX](https://www.amazon.jobs/en/jobs/10634098/transportation-representative-amazonnowco-row-apex) | Delhi, IND | December 22, 2026 | 2026-12-22 |
 | [Transportation Representative, AmazonNowCO, RoW APEX](https://www.amazon.jobs/en/jobs/10634125/transportation-representative-amazonnowco-row-apex) | Telangana, IND | December 21, 2026 | 2026-12-22 |
 | [Transportation Representative, AmazonNowCO, RoW APEX](https://www.amazon.jobs/en/jobs/10634124/transportation-representative-amazonnowco-row-apex) | Telangana, IND | December 21, 2026 | 2026-12-22 |
 | [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10634090/quality-auditor-noc-vigil) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
@@ -91,14 +90,14 @@ _Updated 2026-12-25 01:34 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-25 01:34 UTC_
+_Updated 2026-12-25 08:07 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (18)
 
-_Updated 2026-12-25 01:34 UTC_
+_Updated 2026-12-25 08:07 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|

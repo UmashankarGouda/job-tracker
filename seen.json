@@ -480,6 +480,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10631743/dceo-engineer-dceo-bom-infraops"
    },
    {
+    "id": "10637605",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 25, 2026",
+    "title": "Process Assistant, Inbound Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10637605/process-assistant-inbound-operations"
+   },
+   {
     "id": "10631771",
     "kind": "Fresher",
     "level": "",
@@ -640,27 +649,9 @@
     "posted": "December 22, 2026",
     "title": "Transportation Representative, AmazonNowCO, RoW APEX",
     "url": "https://www.amazon.jobs/en/jobs/10634100/transportation-representative-amazonnowco-row-apex"
-   },
-   {
-    "id": "10634099",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Andhra Pradesh, IND",
-    "posted": "December 22, 2026",
-    "title": "Transportation Representative, AmazonNowCO, RoW APEX",
-    "url": "https://www.amazon.jobs/en/jobs/10634099/transportation-representative-amazonnowco-row-apex"
-   },
-   {
-    "id": "10634098",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Delhi, IND",
-    "posted": "December 22, 2026",
-    "title": "Transportation Representative, AmazonNowCO, RoW APEX",
-    "url": "https://www.amazon.jobs/en/jobs/10634098/transportation-representative-amazonnowco-row-apex"
    }
   ],
-  "open_updated": "2026-12-25 01:34 UTC",
+  "open_updated": "2026-12-25 08:07 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2075,6 +2066,11 @@
     "first_seen": "2026-12-24 16:29 UTC",
     "kind": "Fresher",
     "title": "SPS Associate, SPS"
+   },
+   "10637605": {
+    "first_seen": "2026-12-25 08:07 UTC",
+    "kind": "Fresher",
+    "title": "Process Assistant, Inbound Operations"
    }
   }
  },
@@ -2244,7 +2240,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-25 01:34 UTC",
+  "open_updated": "2026-12-25 08:07 UTC",
   "seeded": [
    "SDE",
    "Fresher"
