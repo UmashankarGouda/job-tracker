@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-24 21:26 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-25 01:34 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (29)
 
-_Updated 2026-12-24 21:26 UTC_
+_Updated 2026-12-25 01:34 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -40,7 +40,7 @@ _Updated 2026-12-24 21:26 UTC_
 
 ## 🎓 Amazon · Fresher (44)
 
-_Updated 2026-12-24 21:26 UTC_
+_Updated 2026-12-25 01:34 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -91,14 +91,14 @@ _Updated 2026-12-24 21:26 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-24 21:26 UTC_
+_Updated 2026-12-25 01:34 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (18)
 
-_Updated 2026-12-24 21:26 UTC_
+_Updated 2026-12-25 01:34 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
