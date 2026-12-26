@@ -291,6 +291,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10636423/investigation-associate-middle-mile-product-technology"
    },
    {
+    "id": "10637634",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 26, 2026",
+    "title": "AI Benchmarking Spec. -Spanish",
+    "url": "https://www.amazon.jobs/en/jobs/10637634/ai-benchmarking-spec-spanish"
+   },
+   {
     "id": "10637186",
     "kind": "Fresher",
     "level": "",
@@ -624,7 +633,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10624370/bi-financial-analyst-affs-accounting-onboarding"
    }
   ],
-  "open_updated": "2026-12-26 06:58 UTC",
+  "open_updated": "2026-12-26 14:04 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2044,6 +2053,11 @@
     "first_seen": "2026-12-25 08:07 UTC",
     "kind": "Fresher",
     "title": "Process Assistant, Inbound Operations"
+   },
+   "10637634": {
+    "first_seen": "2026-12-26 14:04 UTC",
+    "kind": "Fresher",
+    "title": "AI Benchmarking Spec. -Spanish"
    }
   }
  },
@@ -2213,7 +2227,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-26 06:58 UTC",
+  "open_updated": "2026-12-26 14:04 UTC",
   "seeded": [
    "SDE",
    "Fresher"

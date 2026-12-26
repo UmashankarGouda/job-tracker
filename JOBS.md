@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-26 06:58 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-26 14:04 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (29)
 
-_Updated 2026-12-26 06:58 UTC_
+_Updated 2026-12-26 14:04 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -38,13 +38,14 @@ _Updated 2026-12-26 06:58 UTC_
 | [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) | Hyderabad, Telangana, IND | November 11, 2026 | 2026-12-06 |
 | [Software Development Engineer, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | November  4, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (40)
+## 🎓 Amazon · Fresher (41)
 
-_Updated 2026-12-26 06:58 UTC_
+_Updated 2026-12-26 14:04 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
-| 🆕 [Process Assistant, Inbound Operations](https://www.amazon.jobs/en/jobs/10637605/process-assistant-inbound-operations) | Hyderabad, Telangana, IND | December 25, 2026 | 2026-12-25 |
+| 🆕 [AI Benchmarking Spec. -Spanish](https://www.amazon.jobs/en/jobs/10637634/ai-benchmarking-spec-spanish) | Bengaluru, Karnataka, IND | December 26, 2026 | 2026-12-26 |
+| [Process Assistant, Inbound Operations](https://www.amazon.jobs/en/jobs/10637605/process-assistant-inbound-operations) | Hyderabad, Telangana, IND | December 25, 2026 | 2026-12-25 |
 | [SPS Associate, SPS](https://www.amazon.jobs/en/jobs/10637301/sps-associate-sps) | Hyderabad, Telangana, IND | December 24, 2026 | 2026-12-24 |
 | [SPS Associate, SPS](https://www.amazon.jobs/en/jobs/10637303/sps-associate-sps) | Kolkata, West Bengal, IND | December 24, 2026 | 2026-12-24 |
 | [System Devlopment Engineer](https://www.amazon.jobs/en/jobs/10637186/system-devlopment-engineer) | Chennai, Tamil Nadu, IND | December 24, 2026 | 2026-12-24 |
@@ -87,14 +88,14 @@ _Updated 2026-12-26 06:58 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-26 06:58 UTC_
+_Updated 2026-12-26 14:04 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (18)
 
-_Updated 2026-12-26 06:58 UTC_
+_Updated 2026-12-26 14:04 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
