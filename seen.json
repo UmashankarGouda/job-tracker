@@ -264,6 +264,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10603992/software-development-engineer-in-amazon-business"
    },
    {
+    "id": "10637640",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 26, 2026",
+    "title": "Investigation Associate, Middle Mile Product & Technology",
+    "url": "https://www.amazon.jobs/en/jobs/10637640/investigation-associate-middle-mile-product-technology"
+   },
+   {
     "id": "10637301",
     "kind": "Fresher",
     "level": "",
@@ -507,6 +516,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10631771/data-center-engineering-operations-engineer-bom-dceo"
    },
    {
+    "id": "10628174",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Gurugram, Haryana, IND",
+    "posted": "December 26, 2026",
+    "title": "Transportation Specialist, EU Fleet",
+    "url": "https://www.amazon.jobs/en/jobs/10628174/transportation-specialist-eu-fleet"
+   },
+   {
     "id": "10627800",
     "kind": "Fresher",
     "level": "",
@@ -622,18 +640,9 @@
     "posted": "December  9, 2026",
     "title": "Trainer, L&D",
     "url": "https://www.amazon.jobs/en/jobs/10624350/trainer-l-d"
-   },
-   {
-    "id": "10624370",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Pune, Maharashtra, IND",
-    "posted": "December  9, 2026",
-    "title": "BI Financial Analyst, AFFS Accounting Onboarding",
-    "url": "https://www.amazon.jobs/en/jobs/10624370/bi-financial-analyst-affs-accounting-onboarding"
    }
   ],
-  "open_updated": "2026-12-26 14:04 UTC",
+  "open_updated": "2026-12-26 18:51 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1744,6 +1753,11 @@
     "kind": "Fresher",
     "title": "Transportation Specialist, EU Fleet"
    },
+   "10628174": {
+    "first_seen": "2026-12-26 18:51 UTC",
+    "kind": "Fresher",
+    "title": "Transportation Specialist, EU Fleet"
+   },
    "10628177": {
     "first_seen": "2026-12-15 10:20 UTC",
     "kind": "Fresher",
@@ -2058,6 +2072,11 @@
     "first_seen": "2026-12-26 14:04 UTC",
     "kind": "Fresher",
     "title": "AI Benchmarking Spec. -Spanish"
+   },
+   "10637640": {
+    "first_seen": "2026-12-26 18:51 UTC",
+    "kind": "Fresher",
+    "title": "Investigation Associate, Middle Mile Product & Technology"
    }
   }
  },
@@ -2227,7 +2246,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-26 14:04 UTC",
+  "open_updated": "2026-12-26 18:51 UTC",
   "seeded": [
    "SDE",
    "Fresher"
