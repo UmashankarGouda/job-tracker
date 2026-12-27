@@ -498,15 +498,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10631771/data-center-engineering-operations-engineer-bom-dceo"
    },
    {
-    "id": "10628174",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Gurugram, Haryana, IND",
-    "posted": "December 26, 2026",
-    "title": "Transportation Specialist, EU Fleet",
-    "url": "https://www.amazon.jobs/en/jobs/10628174/transportation-specialist-eu-fleet"
-   },
-   {
     "id": "10627800",
     "kind": "Fresher",
     "level": "",
@@ -622,9 +613,18 @@
     "posted": "December  9, 2026",
     "title": "Trainer, L&D",
     "url": "https://www.amazon.jobs/en/jobs/10624350/trainer-l-d"
+   },
+   {
+    "id": "10624370",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Pune, Maharashtra, IND",
+    "posted": "December  9, 2026",
+    "title": "BI Financial Analyst, AFFS Accounting Onboarding",
+    "url": "https://www.amazon.jobs/en/jobs/10624370/bi-financial-analyst-affs-accounting-onboarding"
    }
   ],
-  "open_updated": "2026-12-27 19:56 UTC",
+  "open_updated": "2026-12-27 23:32 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2228,7 +2228,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-27 19:56 UTC",
+  "open_updated": "2026-12-27 23:32 UTC",
   "seeded": [
    "SDE",
    "Fresher"
