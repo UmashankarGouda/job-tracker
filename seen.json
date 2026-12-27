@@ -273,15 +273,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10637640/investigation-associate-middle-mile-product-technology"
    },
    {
-    "id": "10637301",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 24, 2026",
-    "title": "SPS Associate, SPS",
-    "url": "https://www.amazon.jobs/en/jobs/10637301/sps-associate-sps"
-   },
-   {
     "id": "10637303",
     "kind": "Fresher",
     "level": "",
@@ -640,9 +631,18 @@
     "posted": "December  9, 2026",
     "title": "Trainer, L&D",
     "url": "https://www.amazon.jobs/en/jobs/10624350/trainer-l-d"
+   },
+   {
+    "id": "10624370",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Pune, Maharashtra, IND",
+    "posted": "December  9, 2026",
+    "title": "BI Financial Analyst, AFFS Accounting Onboarding",
+    "url": "https://www.amazon.jobs/en/jobs/10624370/bi-financial-analyst-affs-accounting-onboarding"
    }
   ],
-  "open_updated": "2026-12-27 01:55 UTC",
+  "open_updated": "2026-12-27 08:14 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2246,7 +2246,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-27 01:55 UTC",
+  "open_updated": "2026-12-27 08:14 UTC",
   "seeded": [
    "SDE",
    "Fresher"
