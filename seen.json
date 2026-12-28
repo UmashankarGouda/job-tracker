@@ -255,24 +255,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices"
    },
    {
-    "id": "10605712",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November 16, 2026",
-    "title": "Software Development Engineer, Amazon Business India",
-    "url": "https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india"
-   },
-   {
-    "id": "10603992",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November 13, 2026",
-    "title": "Software Development Engineer, IN Amazon Business",
-    "url": "https://www.amazon.jobs/en/jobs/10603992/software-development-engineer-in-amazon-business"
-   },
-   {
     "id": "10637752",
     "kind": "Fresher",
     "level": "",
@@ -451,6 +433,15 @@
     "posted": "December 21, 2026",
     "title": "System Development Engineer, Amazon Global Logistics",
     "url": "https://www.amazon.jobs/en/jobs/10634021/system-development-engineer-amazon-global-logistics"
+   },
+   {
+    "id": "10637819",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 28, 2026",
+    "title": "Content Editor, CS4 (Customer Service Stores Solutions) Content",
+    "url": "https://www.amazon.jobs/en/jobs/10637819/content-editor-cs4-customer-service-stores-solutions-content"
    },
    {
     "id": "10636344",
@@ -705,7 +696,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10628059/quality-assurance-engineer-i-alexa-connectivity-devices"
    }
   ],
-  "open_updated": "2026-12-28 12:07 UTC",
+  "open_updated": "2026-12-28 22:27 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2235,6 +2226,11 @@
     "first_seen": "2026-12-28 12:07 UTC",
     "kind": "Fresher",
     "title": "Catalog Specialist, WWRR Science Annotation Team"
+   },
+   "10637819": {
+    "first_seen": "2026-12-28 22:27 UTC",
+    "kind": "Fresher",
+    "title": "Content Editor, CS4 (Customer Service Stores Solutions) Content"
    }
   }
  },
@@ -2395,7 +2391,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-28 12:07 UTC",
+  "open_updated": "2026-12-28 22:27 UTC",
   "seeded": [
    "SDE",
    "Fresher"

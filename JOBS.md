@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-28 12:07 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-28 22:27 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
-## 💻 Amazon · SDE (30)
+## 💻 Amazon · SDE (28)
 
-_Updated 2026-12-28 12:07 UTC_
+_Updated 2026-12-28 22:27 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -34,17 +34,16 @@ _Updated 2026-12-28 12:07 UTC_
 | [Software Development Engineer , PaySec, StoreSec](https://www.amazon.jobs/en/jobs/10610382/software-development-engineer-paysec-storesec) | Bengaluru, Karnataka, IND | November 23, 2026 | 2026-12-06 |
 | [Software Development Engineer, ASA](https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa) | Bengaluru, Karnataka, IND | November 18, 2026 | 2026-12-06 |
 | [Software Development Engineer, Last Mile Platform Services, SDE](https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde) | Bengaluru, Karnataka, IND | November 18, 2026 | 2026-12-06 |
-| [Software Development Engineer, Amazon Business India](https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india) | Bengaluru, Karnataka, IND | November 16, 2026 | 2026-12-06 |
-| [Software Development Engineer, IN Amazon Business](https://www.amazon.jobs/en/jobs/10603992/software-development-engineer-in-amazon-business) | Bengaluru, Karnataka, IND | November 13, 2026 | 2026-12-06 |
 | [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) | Hyderabad, Telangana, IND | November 11, 2026 | 2026-12-06 |
 | [Software Development Engineer, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | November  4, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (48)
+## 🎓 Amazon · Fresher (49)
 
-_Updated 2026-12-28 12:07 UTC_
+_Updated 2026-12-28 22:27 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
+| 🆕 [Content Editor, CS4 (Customer Service Stores Solutions) Content](https://www.amazon.jobs/en/jobs/10637819/content-editor-cs4-customer-service-stores-solutions-content) | Bengaluru, Karnataka, IND | December 28, 2026 | 2026-12-28 |
 | 🆕 [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/en/jobs/10637752/catalog-specialist-wwrr-science-annotation-team) | Hyderabad, Telangana, IND | December 28, 2026 | 2026-12-28 |
 | 🆕 [Training Specialist, Last Mile - Training Team](https://www.amazon.jobs/en/jobs/10637700/training-specialist-last-mile-training-team) | Gurugram, Haryana, IND | December 28, 2026 | 2026-12-28 |
 | 🆕 [Training Specialist, Last Mile - Training Team](https://www.amazon.jobs/en/jobs/10637699/training-specialist-last-mile-training-team) | New Delhi, Delhi, IND | December 28, 2026 | 2026-12-28 |
@@ -96,14 +95,14 @@ _Updated 2026-12-28 12:07 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-28 12:07 UTC_
+_Updated 2026-12-28 22:27 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (17)
 
-_Updated 2026-12-28 12:07 UTC_
+_Updated 2026-12-28 22:27 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
