@@ -255,6 +255,24 @@
     "url": "https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices"
    },
    {
+    "id": "10638317",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 29, 2026",
+    "title": "Catalog Specialist, WWRR Science Annotation Team",
+    "url": "https://www.amazon.jobs/en/jobs/10638317/catalog-specialist-wwrr-science-annotation-team"
+   },
+   {
+    "id": "10638318",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 29, 2026",
+    "title": "Catalog Specialist, WWRR Science Annotation Team",
+    "url": "https://www.amazon.jobs/en/jobs/10638318/catalog-specialist-wwrr-science-annotation-team"
+   },
+   {
     "id": "10637752",
     "kind": "Fresher",
     "level": "",
@@ -570,6 +588,42 @@
     "url": "https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology"
    },
    {
+    "id": "10637172",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 29, 2026",
+    "title": "Associate, Quality Services",
+    "url": "https://www.amazon.jobs/en/jobs/10637172/associate-quality-services"
+   },
+   {
+    "id": "10637173",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 29, 2026",
+    "title": "Associate, Quality Services",
+    "url": "https://www.amazon.jobs/en/jobs/10637173/associate-quality-services"
+   },
+   {
+    "id": "10637174",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 29, 2026",
+    "title": "Associate, Quality Services",
+    "url": "https://www.amazon.jobs/en/jobs/10637174/associate-quality-services"
+   },
+   {
+    "id": "10637175",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 29, 2026",
+    "title": "Associate, Quality Services",
+    "url": "https://www.amazon.jobs/en/jobs/10637175/associate-quality-services"
+   },
+   {
     "id": "10637180",
     "kind": "Fresher",
     "level": "",
@@ -676,27 +730,9 @@
     "posted": "December 14, 2026",
     "title": "Data Center Security Intern, Data Center Security",
     "url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security"
-   },
-   {
-    "id": "10633020",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Mumbai, Maharashtra, IND",
-    "posted": "December 18, 2026",
-    "title": "Associate, ML Data Operations, GO-AI Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10633020/associate-ml-data-operations-go-ai-operations"
-   },
-   {
-    "id": "10628059",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December 14, 2026",
-    "title": "Quality Assurance Engineer I, Alexa Connectivity Devices",
-    "url": "https://www.amazon.jobs/en/jobs/10628059/quality-assurance-engineer-i-alexa-connectivity-devices"
    }
   ],
-  "open_updated": "2026-12-29 04:21 UTC",
+  "open_updated": "2026-12-29 12:55 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2117,6 +2153,26 @@
     "kind": "Fresher",
     "title": "Associate, Quality Services"
    },
+   "10637172": {
+    "first_seen": "2026-12-29 12:55 UTC",
+    "kind": "Fresher",
+    "title": "Associate, Quality Services"
+   },
+   "10637173": {
+    "first_seen": "2026-12-29 12:55 UTC",
+    "kind": "Fresher",
+    "title": "Associate, Quality Services"
+   },
+   "10637174": {
+    "first_seen": "2026-12-29 12:55 UTC",
+    "kind": "Fresher",
+    "title": "Associate, Quality Services"
+   },
+   "10637175": {
+    "first_seen": "2026-12-29 12:55 UTC",
+    "kind": "Fresher",
+    "title": "Associate, Quality Services"
+   },
    "10637176": {
     "first_seen": "2026-12-28 12:07 UTC",
     "kind": "Fresher",
@@ -2231,6 +2287,16 @@
     "first_seen": "2026-12-28 22:27 UTC",
     "kind": "Fresher",
     "title": "Content Editor, CS4 (Customer Service Stores Solutions) Content"
+   },
+   "10638317": {
+    "first_seen": "2026-12-29 12:55 UTC",
+    "kind": "Fresher",
+    "title": "Catalog Specialist, WWRR Science Annotation Team"
+   },
+   "10638318": {
+    "first_seen": "2026-12-29 12:55 UTC",
+    "kind": "Fresher",
+    "title": "Catalog Specialist, WWRR Science Annotation Team"
    }
   }
  },
@@ -2391,7 +2457,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-29 04:21 UTC",
+  "open_updated": "2026-12-29 12:55 UTC",
   "seeded": [
    "SDE",
    "Fresher"
