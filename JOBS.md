@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-29 12:55 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-29 20:39 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (28)
 
-_Updated 2026-12-29 12:55 UTC_
+_Updated 2026-12-29 20:39 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -37,12 +37,14 @@ _Updated 2026-12-29 12:55 UTC_
 | [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) | Hyderabad, Telangana, IND | November 11, 2026 | 2026-12-06 |
 | [Software Development Engineer, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | November  4, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (53)
+## 🎓 Amazon · Fresher (55)
 
-_Updated 2026-12-29 12:55 UTC_
+_Updated 2026-12-29 20:39 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
+| 🆕 [Data Engineer I, Data Engineer RBS](https://www.amazon.jobs/en/jobs/10638403/data-engineer-i-data-engineer-rbs) | Bengaluru, Karnataka, IND | December 29, 2026 | 2026-12-29 |
+| 🆕 [Digital Content Associate, Kindle SGX Ops](https://www.amazon.jobs/en/jobs/10638818/digital-content-associate-kindle-sgx-ops) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
 | 🆕 [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/en/jobs/10638317/catalog-specialist-wwrr-science-annotation-team) | Hyderabad, Telangana, IND | December 29, 2026 | 2026-12-29 |
 | 🆕 [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/en/jobs/10638318/catalog-specialist-wwrr-science-annotation-team) | Hyderabad, Telangana, IND | December 29, 2026 | 2026-12-29 |
 | 🆕 [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10637172/associate-quality-services) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
@@ -51,7 +53,7 @@ _Updated 2026-12-29 12:55 UTC_
 | 🆕 [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10637175/associate-quality-services) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
 | 🆕 [Content Editor, CS4 (Customer Service Stores Solutions) Content](https://www.amazon.jobs/en/jobs/10637819/content-editor-cs4-customer-service-stores-solutions-content) | Bengaluru, Karnataka, IND | December 28, 2026 | 2026-12-28 |
 | [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/en/jobs/10637752/catalog-specialist-wwrr-science-annotation-team) | Hyderabad, Telangana, IND | December 28, 2026 | 2026-12-28 |
-| [Training Specialist, Last Mile - Training Team](https://www.amazon.jobs/en/jobs/10637700/training-specialist-last-mile-training-team) | Gurugram, Haryana, IND | December 28, 2026 | 2026-12-28 |
+| [Training Specialist, Last Mile - Training Team](https://www.amazon.jobs/en/jobs/10637700/training-specialist-last-mile-training-team) | Faridabad, Haryana, IND | December 28, 2026 | 2026-12-28 |
 | [Training Specialist, Last Mile - Training Team](https://www.amazon.jobs/en/jobs/10637699/training-specialist-last-mile-training-team) | New Delhi, Delhi, IND | December 28, 2026 | 2026-12-28 |
 | [Training Specialist, Last Mile - Training Team](https://www.amazon.jobs/en/jobs/10637701/training-specialist-last-mile-training-team) | Amritsar, Punjab, IND | December 28, 2026 | 2026-12-28 |
 | [Training Specialist, Last Mile - Training Team](https://www.amazon.jobs/en/jobs/10637714/training-specialist-last-mile-training-team) | Dehradun, Uttarakhand, IND | December 28, 2026 | 2026-12-28 |
@@ -99,14 +101,14 @@ _Updated 2026-12-29 12:55 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-29 12:55 UTC_
+_Updated 2026-12-29 20:39 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (17)
 
-_Updated 2026-12-29 12:55 UTC_
+_Updated 2026-12-29 20:39 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|

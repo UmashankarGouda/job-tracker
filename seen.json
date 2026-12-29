@@ -327,6 +327,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10636041/quality-auditor-noc-vigil"
    },
    {
+    "id": "10638403",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 29, 2026",
+    "title": "Data Engineer I, Data Engineer RBS",
+    "url": "https://www.amazon.jobs/en/jobs/10638403/data-engineer-i-data-engineer-rbs"
+   },
+   {
     "id": "10637187",
     "kind": "Fresher",
     "level": "",
@@ -339,7 +348,7 @@
     "id": "10637700",
     "kind": "Fresher",
     "level": "",
-    "location": "Gurugram, Haryana, IND",
+    "location": "Faridabad, Haryana, IND",
     "posted": "December 28, 2026",
     "title": "Training Specialist, Last Mile - Training Team",
     "url": "https://www.amazon.jobs/en/jobs/10637700/training-specialist-last-mile-training-team"
@@ -705,6 +714,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10637702/procurement-executive"
    },
    {
+    "id": "10638818",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "December 29, 2026",
+    "title": "Digital Content Associate, Kindle SGX Ops",
+    "url": "https://www.amazon.jobs/en/jobs/10638818/digital-content-associate-kindle-sgx-ops"
+   },
+   {
     "id": "10631771",
     "kind": "Fresher",
     "level": "",
@@ -732,7 +750,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security"
    }
   ],
-  "open_updated": "2026-12-29 12:55 UTC",
+  "open_updated": "2026-12-29 20:39 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2297,6 +2315,16 @@
     "first_seen": "2026-12-29 12:55 UTC",
     "kind": "Fresher",
     "title": "Catalog Specialist, WWRR Science Annotation Team"
+   },
+   "10638403": {
+    "first_seen": "2026-12-29 20:39 UTC",
+    "kind": "Fresher",
+    "title": "Data Engineer I, Data Engineer RBS"
+   },
+   "10638818": {
+    "first_seen": "2026-12-29 20:39 UTC",
+    "kind": "Fresher",
+    "title": "Digital Content Associate, Kindle SGX Ops"
    }
   }
  },
@@ -2457,7 +2485,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-29 12:55 UTC",
+  "open_updated": "2026-12-29 20:39 UTC",
   "seeded": [
    "SDE",
    "Fresher"
