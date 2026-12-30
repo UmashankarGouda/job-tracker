@@ -714,6 +714,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10637702/procurement-executive"
    },
    {
+    "id": "10638938",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 29, 2026",
+    "title": "VRMO Seller Onboard Asc - ES,  In-Person Verification - VAR",
+    "url": "https://www.amazon.jobs/en/jobs/10638938/vrmo-seller-onboard-asc-es-in-person-verification-var"
+   },
+   {
     "id": "10638818",
     "kind": "Fresher",
     "level": "",
@@ -750,7 +759,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security"
    }
   ],
-  "open_updated": "2026-12-29 20:39 UTC",
+  "open_updated": "2026-12-30 01:38 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2325,6 +2334,11 @@
     "first_seen": "2026-12-29 20:39 UTC",
     "kind": "Fresher",
     "title": "Digital Content Associate, Kindle SGX Ops"
+   },
+   "10638938": {
+    "first_seen": "2026-12-30 01:38 UTC",
+    "kind": "Fresher",
+    "title": "VRMO Seller Onboard Asc - ES,  In-Person Verification - VAR"
    }
   }
  },
@@ -2485,7 +2499,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-29 20:39 UTC",
+  "open_updated": "2026-12-30 01:38 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2654,5 +2668,5 @@
   }
  },
  "jobs_page_announced": true,
- "last_checked_day": "2026-12-29"
+ "last_checked_day": "2026-12-30"
 }
