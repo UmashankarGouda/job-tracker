@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-30 16:34 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-30 22:29 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (29)
 
-_Updated 2026-12-30 16:34 UTC_
+_Updated 2026-12-30 22:29 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -40,15 +40,15 @@ _Updated 2026-12-30 16:34 UTC_
 
 ## 🎓 Amazon · Fresher (57)
 
-_Updated 2026-12-30 16:34 UTC_
+_Updated 2026-12-30 22:29 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
 | 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639106/associate-ml-data-operations-go-ai-operations) | Hyderabad, Telangana, IND | December 30, 2026 | 2026-12-30 |
 | 🆕 [Advocacy Operations Associate](https://www.amazon.jobs/en/jobs/10638145/advocacy-operations-associate) | Hyderabad, Telangana, IND | December 30, 2026 | 2026-12-30 |
 | 🆕 [VRMO Seller Onboard Asc - ES,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10638938/vrmo-seller-onboard-asc-es-in-person-verification-var) | Bengaluru, Karnataka, IND | December 29, 2026 | 2026-12-30 |
-| 🆕 [Data Engineer I, Data Engineer RBS](https://www.amazon.jobs/en/jobs/10638403/data-engineer-i-data-engineer-rbs) | Bengaluru, Karnataka, IND | December 29, 2026 | 2026-12-29 |
-| 🆕 [Digital Content Associate, Kindle SGX Ops](https://www.amazon.jobs/en/jobs/10638818/digital-content-associate-kindle-sgx-ops) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
+| [Data Engineer I, Data Engineer RBS](https://www.amazon.jobs/en/jobs/10638403/data-engineer-i-data-engineer-rbs) | Bengaluru, Karnataka, IND | December 29, 2026 | 2026-12-29 |
+| [Digital Content Associate, Kindle SGX Ops](https://www.amazon.jobs/en/jobs/10638818/digital-content-associate-kindle-sgx-ops) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
 | [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/en/jobs/10638317/catalog-specialist-wwrr-science-annotation-team) | Hyderabad, Telangana, IND | December 29, 2026 | 2026-12-29 |
 | [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/en/jobs/10638318/catalog-specialist-wwrr-science-annotation-team) | Hyderabad, Telangana, IND | December 29, 2026 | 2026-12-29 |
 | [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10637172/associate-quality-services) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
@@ -104,14 +104,14 @@ _Updated 2026-12-30 16:34 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-30 16:34 UTC_
+_Updated 2026-12-30 22:29 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (17)
 
-_Updated 2026-12-30 16:34 UTC_
+_Updated 2026-12-30 22:29 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
