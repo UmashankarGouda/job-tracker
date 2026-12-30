@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-30 08:40 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-30 16:34 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
-## 💻 Amazon · SDE (28)
+## 💻 Amazon · SDE (29)
 
-_Updated 2026-12-30 08:40 UTC_
+_Updated 2026-12-30 16:34 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -36,22 +36,25 @@ _Updated 2026-12-30 08:40 UTC_
 | [Software Development Engineer, ASA](https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa) | Bengaluru, Karnataka, IND | November 18, 2026 | 2026-12-06 |
 | [Software Development Engineer, Last Mile Platform Services, SDE](https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde) | Bengaluru, Karnataka, IND | November 18, 2026 | 2026-12-06 |
 | [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) | Hyderabad, Telangana, IND | November 11, 2026 | 2026-12-06 |
+| [Software Development Engineer, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | November  4, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (56)
+## 🎓 Amazon · Fresher (57)
 
-_Updated 2026-12-30 08:40 UTC_
+_Updated 2026-12-30 16:34 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
+| 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639106/associate-ml-data-operations-go-ai-operations) | Hyderabad, Telangana, IND | December 30, 2026 | 2026-12-30 |
+| 🆕 [Advocacy Operations Associate](https://www.amazon.jobs/en/jobs/10638145/advocacy-operations-associate) | Hyderabad, Telangana, IND | December 30, 2026 | 2026-12-30 |
 | 🆕 [VRMO Seller Onboard Asc - ES,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10638938/vrmo-seller-onboard-asc-es-in-person-verification-var) | Bengaluru, Karnataka, IND | December 29, 2026 | 2026-12-30 |
 | 🆕 [Data Engineer I, Data Engineer RBS](https://www.amazon.jobs/en/jobs/10638403/data-engineer-i-data-engineer-rbs) | Bengaluru, Karnataka, IND | December 29, 2026 | 2026-12-29 |
 | 🆕 [Digital Content Associate, Kindle SGX Ops](https://www.amazon.jobs/en/jobs/10638818/digital-content-associate-kindle-sgx-ops) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
-| 🆕 [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/en/jobs/10638317/catalog-specialist-wwrr-science-annotation-team) | Hyderabad, Telangana, IND | December 29, 2026 | 2026-12-29 |
-| 🆕 [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/en/jobs/10638318/catalog-specialist-wwrr-science-annotation-team) | Hyderabad, Telangana, IND | December 29, 2026 | 2026-12-29 |
-| 🆕 [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10637172/associate-quality-services) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
-| 🆕 [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10637173/associate-quality-services) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
-| 🆕 [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10637174/associate-quality-services) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
-| 🆕 [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10637175/associate-quality-services) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
+| [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/en/jobs/10638317/catalog-specialist-wwrr-science-annotation-team) | Hyderabad, Telangana, IND | December 29, 2026 | 2026-12-29 |
+| [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/en/jobs/10638318/catalog-specialist-wwrr-science-annotation-team) | Hyderabad, Telangana, IND | December 29, 2026 | 2026-12-29 |
+| [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10637172/associate-quality-services) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
+| [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10637173/associate-quality-services) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
+| [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10637174/associate-quality-services) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
+| [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10637175/associate-quality-services) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
 | [Content Editor, CS4 (Customer Service Stores Solutions) Content](https://www.amazon.jobs/en/jobs/10637819/content-editor-cs4-customer-service-stores-solutions-content) | Bengaluru, Karnataka, IND | December 28, 2026 | 2026-12-28 |
 | [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/en/jobs/10637752/catalog-specialist-wwrr-science-annotation-team) | Hyderabad, Telangana, IND | December 28, 2026 | 2026-12-28 |
 | [Training Specialist, Last Mile - Training Team](https://www.amazon.jobs/en/jobs/10637700/training-specialist-last-mile-training-team) | Faridabad, Haryana, IND | December 28, 2026 | 2026-12-28 |
@@ -72,7 +75,6 @@ _Updated 2026-12-30 08:40 UTC_
 | [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10637183/associate-quality-services) | Chennai, Tamil Nadu, IND | December 28, 2026 | 2026-12-28 |
 | [Procurement Executive](https://www.amazon.jobs/en/jobs/10637702/procurement-executive) | Gurugram, Haryana, IND | December 28, 2026 | 2026-12-28 |
 | [Investigation Associate, Middle Mile Product & Technology](https://www.amazon.jobs/en/jobs/10637640/investigation-associate-middle-mile-product-technology) | Bengaluru, Karnataka, IND | December 26, 2026 | 2026-12-26 |
-| [Process Assistant, Inbound Operations](https://www.amazon.jobs/en/jobs/10637605/process-assistant-inbound-operations) | Hyderabad, Telangana, IND | December 25, 2026 | 2026-12-25 |
 | [SPS Associate, SPS](https://www.amazon.jobs/en/jobs/10637303/sps-associate-sps) | Kolkata, West Bengal, IND | December 24, 2026 | 2026-12-24 |
 | [System Devlopment Engineer](https://www.amazon.jobs/en/jobs/10637186/system-devlopment-engineer) | Chennai, Tamil Nadu, IND | December 24, 2026 | 2026-12-24 |
 | [System Development Engineer, Kindle Ingestion eXperience](https://www.amazon.jobs/en/jobs/10637187/system-development-engineer-kindle-ingestion-experience) | Bengaluru, Karnataka, IND | December 24, 2026 | 2026-12-24 |
@@ -102,14 +104,14 @@ _Updated 2026-12-30 08:40 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-30 08:40 UTC_
+_Updated 2026-12-30 16:34 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (17)
 
-_Updated 2026-12-30 08:40 UTC_
+_Updated 2026-12-30 16:34 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|

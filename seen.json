@@ -255,6 +255,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10632080/software-development-engineer-esi"
    },
    {
+    "id": "10596459",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "November  4, 2026",
+    "title": "Software Development Engineer, Alexa Connectivity Devices",
+    "url": "https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices"
+   },
+   {
     "id": "10638317",
     "kind": "Fresher",
     "level": "",
@@ -325,6 +334,15 @@
     "posted": "December 22, 2026",
     "title": "Quality Auditor, NOC Vigil",
     "url": "https://www.amazon.jobs/en/jobs/10636041/quality-auditor-noc-vigil"
+   },
+   {
+    "id": "10639106",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 30, 2026",
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10639106/associate-ml-data-operations-go-ai-operations"
    },
    {
     "id": "10638403",
@@ -552,6 +570,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10631741/data-center-engineering-operations-engineer-bom-infraops"
    },
    {
+    "id": "10638145",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 30, 2026",
+    "title": "Advocacy Operations Associate",
+    "url": "https://www.amazon.jobs/en/jobs/10638145/advocacy-operations-associate"
+   },
+   {
     "id": "10637168",
     "kind": "Fresher",
     "level": "",
@@ -696,15 +723,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10631743/dceo-engineer-dceo-bom-infraops"
    },
    {
-    "id": "10637605",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Hyderabad, Telangana, IND",
-    "posted": "December 25, 2026",
-    "title": "Process Assistant, Inbound Operations",
-    "url": "https://www.amazon.jobs/en/jobs/10637605/process-assistant-inbound-operations"
-   },
-   {
     "id": "10637702",
     "kind": "Fresher",
     "level": "",
@@ -759,7 +777,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security"
    }
   ],
-  "open_updated": "2026-12-30 08:40 UTC",
+  "open_updated": "2026-12-30 16:34 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2315,6 +2333,11 @@
     "kind": "Fresher",
     "title": "Content Editor, CS4 (Customer Service Stores Solutions) Content"
    },
+   "10638145": {
+    "first_seen": "2026-12-30 16:34 UTC",
+    "kind": "Fresher",
+    "title": "Advocacy Operations Associate"
+   },
    "10638317": {
     "first_seen": "2026-12-29 12:55 UTC",
     "kind": "Fresher",
@@ -2344,6 +2367,11 @@
     "first_seen": "2026-12-30 08:40 UTC",
     "kind": "SDE",
     "title": "Software Development Engineer, Ship With Amazon"
+   },
+   "10639106": {
+    "first_seen": "2026-12-30 16:34 UTC",
+    "kind": "Fresher",
+    "title": "Associate, ML Data Operations, GO-AI Operations"
    }
   }
  },
@@ -2504,7 +2532,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-30 08:40 UTC",
+  "open_updated": "2026-12-30 16:34 UTC",
   "seeded": [
    "SDE",
    "Fresher"
