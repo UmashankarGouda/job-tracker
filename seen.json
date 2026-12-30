@@ -3,6 +3,15 @@
   "failures": 0,
   "open": [
    {
+    "id": "10639065",
+    "kind": "SDE",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 30, 2026",
+    "title": "Software Development Engineer, Ship With Amazon",
+    "url": "https://www.amazon.jobs/en/jobs/10639065/software-development-engineer-ship-with-amazon"
+   },
+   {
     "id": "10633418",
     "kind": "SDE",
     "level": "",
@@ -244,15 +253,6 @@
     "posted": "December 22, 2026",
     "title": "Software Development Engineer, ESI",
     "url": "https://www.amazon.jobs/en/jobs/10632080/software-development-engineer-esi"
-   },
-   {
-    "id": "10596459",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November  4, 2026",
-    "title": "Software Development Engineer, Alexa Connectivity Devices",
-    "url": "https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices"
    },
    {
     "id": "10638317",
@@ -759,7 +759,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security"
    }
   ],
-  "open_updated": "2026-12-30 01:38 UTC",
+  "open_updated": "2026-12-30 08:40 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2339,6 +2339,11 @@
     "first_seen": "2026-12-30 01:38 UTC",
     "kind": "Fresher",
     "title": "VRMO Seller Onboard Asc - ES,  In-Person Verification - VAR"
+   },
+   "10639065": {
+    "first_seen": "2026-12-30 08:40 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, Ship With Amazon"
    }
   }
  },
@@ -2499,7 +2504,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-30 01:38 UTC",
+  "open_updated": "2026-12-30 08:40 UTC",
   "seeded": [
    "SDE",
    "Fresher"
