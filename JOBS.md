@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-30 22:29 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-31 02:58 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (29)
 
-_Updated 2026-12-30 22:29 UTC_
+_Updated 2026-12-31 02:58 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -38,15 +38,27 @@ _Updated 2026-12-30 22:29 UTC_
 | [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) | Hyderabad, Telangana, IND | November 11, 2026 | 2026-12-06 |
 | [Software Development Engineer, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | November  4, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (57)
+## 🎓 Amazon · Fresher (68)
 
-_Updated 2026-12-30 22:29 UTC_
+_Updated 2026-12-31 02:58 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
+| 🆕 [Visual Design Associate, GSS - Design Production](https://www.amazon.jobs/en/jobs/10639791/visual-design-associate-gss-design-production) | Chennai, Tamil Nadu, IND | December 31, 2026 | 2026-12-31 |
+| 🆕 [Visual Design Associate, GSS - Design Production](https://www.amazon.jobs/en/jobs/10639793/visual-design-associate-gss-design-production) | Chennai, Tamil Nadu, IND | December 31, 2026 | 2026-12-31 |
+| 🆕 [Visual Design Associate, GSS - Design Production](https://www.amazon.jobs/en/jobs/10639792/visual-design-associate-gss-design-production) | Chennai, Tamil Nadu, IND | December 31, 2026 | 2026-12-31 |
+| 🆕 [Visual Design Associate, GSS - Design Production](https://www.amazon.jobs/en/jobs/10639795/visual-design-associate-gss-design-production) | Chennai, Tamil Nadu, IND | December 31, 2026 | 2026-12-31 |
+| 🆕 [Visual Design Associate, GSS - Design Production](https://www.amazon.jobs/en/jobs/10639794/visual-design-associate-gss-design-production) | Chennai, Tamil Nadu, IND | December 31, 2026 | 2026-12-31 |
+| 🆕 [Visual Design Associate, Global Shared Services - Prime Video](https://www.amazon.jobs/en/jobs/10639796/visual-design-associate-global-shared-services-prime-video) | Bengaluru, Karnataka, IND | December 31, 2026 | 2026-12-31 |
+| 🆕 [Visual Design Associate, Global Shared Services - Prime Video](https://www.amazon.jobs/en/jobs/10639797/visual-design-associate-global-shared-services-prime-video) | Bengaluru, Karnataka, IND | December 31, 2026 | 2026-12-31 |
+| 🆕 [Visual Design Associate, Global Shared Services - Prime Video](https://www.amazon.jobs/en/jobs/10639798/visual-design-associate-global-shared-services-prime-video) | Bengaluru, Karnataka, IND | December 31, 2026 | 2026-12-31 |
+| 🆕 [Visual Design Associate, Global Shared Services - Prime Video](https://www.amazon.jobs/en/jobs/10639800/visual-design-associate-global-shared-services-prime-video) | Bengaluru, Karnataka, IND | December 31, 2026 | 2026-12-31 |
+| 🆕 [Visual Design Associate, Global Shared Services - Prime Video](https://www.amazon.jobs/en/jobs/10639801/visual-design-associate-global-shared-services-prime-video) | Bengaluru, Karnataka, IND | December 31, 2026 | 2026-12-31 |
+| 🆕 [Visual Design Associate, Global Shared Services - Prime Video](https://www.amazon.jobs/en/jobs/10639802/visual-design-associate-global-shared-services-prime-video) | Bengaluru, Karnataka, IND | December 31, 2026 | 2026-12-31 |
+| 🆕 [Visual Design Associate, GSS - Design Production](https://www.amazon.jobs/en/jobs/10639803/visual-design-associate-gss-design-production) | Chennai, Tamil Nadu, IND | December 31, 2026 | 2026-12-31 |
 | 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639106/associate-ml-data-operations-go-ai-operations) | Hyderabad, Telangana, IND | December 30, 2026 | 2026-12-30 |
 | 🆕 [Advocacy Operations Associate](https://www.amazon.jobs/en/jobs/10638145/advocacy-operations-associate) | Hyderabad, Telangana, IND | December 30, 2026 | 2026-12-30 |
-| 🆕 [VRMO Seller Onboard Asc - ES,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10638938/vrmo-seller-onboard-asc-es-in-person-verification-var) | Bengaluru, Karnataka, IND | December 29, 2026 | 2026-12-30 |
+| [VRMO Seller Onboard Asc - ES,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10638938/vrmo-seller-onboard-asc-es-in-person-verification-var) | Bengaluru, Karnataka, IND | December 29, 2026 | 2026-12-30 |
 | [Data Engineer I, Data Engineer RBS](https://www.amazon.jobs/en/jobs/10638403/data-engineer-i-data-engineer-rbs) | Bengaluru, Karnataka, IND | December 29, 2026 | 2026-12-29 |
 | [Digital Content Associate, Kindle SGX Ops](https://www.amazon.jobs/en/jobs/10638818/digital-content-associate-kindle-sgx-ops) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
 | [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/en/jobs/10638317/catalog-specialist-wwrr-science-annotation-team) | Hyderabad, Telangana, IND | December 29, 2026 | 2026-12-29 |
@@ -100,18 +112,17 @@ _Updated 2026-12-30 22:29 UTC_
 | [Data Center Engineering Operations engineer, BOM Infraops](https://www.amazon.jobs/en/jobs/10631741/data-center-engineering-operations-engineer-bom-infraops) | Mumbai, Maharashtra, IND | December 17, 2026 | 2026-12-17 |
 | [Data Center Engineering Operations (DCEO) Engineer, BOM InfraOps](https://www.amazon.jobs/en/jobs/10631740/data-center-engineering-operations-dceo-engineer-bom-infraops) | Mumbai, Maharashtra, IND | December 17, 2026 | 2026-12-17 |
 | [DCEO Engineer, DCEO, BOM InfraOps](https://www.amazon.jobs/en/jobs/10631743/dceo-engineer-dceo-bom-infraops) | Mumbai, Maharashtra, IND | December 17, 2026 | 2026-12-17 |
-| [Data Center Security Intern, Data Center Security](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | Mumbai, Maharashtra, IND | December 14, 2026 | 2026-12-15 |
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-30 22:29 UTC_
+_Updated 2026-12-31 02:58 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (17)
 
-_Updated 2026-12-30 22:29 UTC_
+_Updated 2026-12-31 02:58 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
