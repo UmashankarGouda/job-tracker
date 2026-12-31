@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-31 10:31 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-31 18:14 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (29)
 
-_Updated 2026-12-31 10:31 UTC_
+_Updated 2026-12-31 18:14 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -40,7 +40,7 @@ _Updated 2026-12-31 10:31 UTC_
 
 ## 🎓 Amazon · Fresher (69)
 
-_Updated 2026-12-31 10:31 UTC_
+_Updated 2026-12-31 18:14 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -58,8 +58,8 @@ _Updated 2026-12-31 10:31 UTC_
 | 🆕 [Visual Design Associate, Global Shared Services - Prime Video](https://www.amazon.jobs/en/jobs/10639801/visual-design-associate-global-shared-services-prime-video) | Bengaluru, Karnataka, IND | December 31, 2026 | 2026-12-31 |
 | 🆕 [Visual Design Associate, Global Shared Services - Prime Video](https://www.amazon.jobs/en/jobs/10639802/visual-design-associate-global-shared-services-prime-video) | Bengaluru, Karnataka, IND | December 31, 2026 | 2026-12-31 |
 | 🆕 [Visual Design Associate, GSS - Design Production](https://www.amazon.jobs/en/jobs/10639803/visual-design-associate-gss-design-production) | Chennai, Tamil Nadu, IND | December 31, 2026 | 2026-12-31 |
-| 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639106/associate-ml-data-operations-go-ai-operations) | Hyderabad, Telangana, IND | December 30, 2026 | 2026-12-30 |
-| 🆕 [Advocacy Operations Associate](https://www.amazon.jobs/en/jobs/10638145/advocacy-operations-associate) | Hyderabad, Telangana, IND | December 30, 2026 | 2026-12-30 |
+| [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639106/associate-ml-data-operations-go-ai-operations) | Hyderabad, Telangana, IND | December 30, 2026 | 2026-12-30 |
+| [Advocacy Operations Associate](https://www.amazon.jobs/en/jobs/10638145/advocacy-operations-associate) | Hyderabad, Telangana, IND | December 30, 2026 | 2026-12-30 |
 | [VRMO Seller Onboard Asc - ES,  In-Person Verification - VAR](https://www.amazon.jobs/en/jobs/10638938/vrmo-seller-onboard-asc-es-in-person-verification-var) | Bengaluru, Karnataka, IND | December 29, 2026 | 2026-12-30 |
 | [Data Engineer I, Data Engineer RBS](https://www.amazon.jobs/en/jobs/10638403/data-engineer-i-data-engineer-rbs) | Bengaluru, Karnataka, IND | December 29, 2026 | 2026-12-29 |
 | [Digital Content Associate, Kindle SGX Ops](https://www.amazon.jobs/en/jobs/10638818/digital-content-associate-kindle-sgx-ops) | Chennai, Tamil Nadu, IND | December 29, 2026 | 2026-12-29 |
@@ -100,9 +100,9 @@ _Updated 2026-12-31 10:31 UTC_
 | [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10636041/quality-auditor-noc-vigil) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
 | [VOD-LC Specialist, Amazon Flex, Voice Of Driver – Listening Channels](https://www.amazon.jobs/en/jobs/10636030/vod-lc-specialist-amazon-flex-voice-of-driver-listening-channels) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
 | [Data Center Logistics Specialist, Data Center Logistics Specialist](https://www.amazon.jobs/en/jobs/10634968/data-center-logistics-specialist-data-center-logistics-specialist) | Mumbai, Maharashtra, IND | December 22, 2026 | 2026-12-22 |
-| [Applied Scientist I, Prime Video Experiences Technology](https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology) | Bengaluru, Karnataka, IND | December 22, 2026 | 2026-12-22 |
 | [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10634090/quality-auditor-noc-vigil) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
 | [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10634075/quality-auditor-noc-vigil) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
+| [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10627800/central-operations-support-executive-in-external-fulfillment) | Karnataka, IND | December 21, 2026 | 2026-12-21 |
 | [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10634022/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
 | [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10634023/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
 | [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10634024/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
@@ -116,14 +116,14 @@ _Updated 2026-12-31 10:31 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-31 10:31 UTC_
+_Updated 2026-12-31 18:14 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (17)
 
-_Updated 2026-12-31 10:31 UTC_
+_Updated 2026-12-31 18:14 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|

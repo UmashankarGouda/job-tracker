@@ -741,15 +741,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10637171/associate-quality-services"
    },
    {
-    "id": "10635078",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "December 22, 2026",
-    "title": "Applied Scientist I, Prime Video Experiences Technology",
-    "url": "https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology"
-   },
-   {
     "id": "10637172",
     "kind": "Fresher",
     "level": "",
@@ -883,9 +874,18 @@
     "posted": "December 17, 2026",
     "title": "Data Center Engineering Operations Engineer, BOM  DCEO",
     "url": "https://www.amazon.jobs/en/jobs/10631771/data-center-engineering-operations-engineer-bom-dceo"
+   },
+   {
+    "id": "10627800",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Karnataka, IND",
+    "posted": "December 21, 2026",
+    "title": "Central Operations Support Executive, IN External Fulfillment",
+    "url": "https://www.amazon.jobs/en/jobs/10627800/central-operations-support-executive-in-external-fulfillment"
    }
   ],
-  "open_updated": "2026-12-31 10:31 UTC",
+  "open_updated": "2026-12-31 18:14 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2715,7 +2715,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-31 10:31 UTC",
+  "open_updated": "2026-12-31 18:14 UTC",
   "seeded": [
    "SDE",
    "Fresher"
