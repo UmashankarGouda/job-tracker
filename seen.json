@@ -75,6 +75,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10618709/software-development-engineer-prime-video-linear-experience"
    },
    {
+    "id": "10619095",
+    "kind": "SDE",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 31, 2026",
+    "title": "Software Development Engineer, RBS Tech",
+    "url": "https://www.amazon.jobs/en/jobs/10619095/software-development-engineer-rbs-tech"
+   },
+   {
     "id": "10634198",
     "kind": "SDE",
     "level": "",
@@ -255,15 +264,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10632080/software-development-engineer-esi"
    },
    {
-    "id": "10596459",
-    "kind": "SDE",
-    "level": "",
-    "location": "Bengaluru, Karnataka, IND",
-    "posted": "November  4, 2026",
-    "title": "Software Development Engineer, Alexa Connectivity Devices",
-    "url": "https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices"
-   },
-   {
     "id": "10638317",
     "kind": "Fresher",
     "level": "",
@@ -352,6 +352,15 @@
     "posted": "December 29, 2026",
     "title": "Data Engineer I, Data Engineer RBS",
     "url": "https://www.amazon.jobs/en/jobs/10638403/data-engineer-i-data-engineer-rbs"
+   },
+   {
+    "id": "10637230",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "December 24, 2026",
+    "title": "Process Assistant, Outbound",
+    "url": "https://www.amazon.jobs/en/jobs/10637230/process-assistant-outbound"
    },
    {
     "id": "10639791",
@@ -568,6 +577,15 @@
     "posted": "December 21, 2026",
     "title": "System Development Engineer, Amazon Global Logistics",
     "url": "https://www.amazon.jobs/en/jobs/10634021/system-development-engineer-amazon-global-logistics"
+   },
+   {
+    "id": "10639945",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "December 31, 2026",
+    "title": "Risk Specialist, Inventory Trust",
+    "url": "https://www.amazon.jobs/en/jobs/10639945/risk-specialist-inventory-trust"
    },
    {
     "id": "10637819",
@@ -865,18 +883,9 @@
     "posted": "December 17, 2026",
     "title": "Data Center Engineering Operations Engineer, BOM  DCEO",
     "url": "https://www.amazon.jobs/en/jobs/10631771/data-center-engineering-operations-engineer-bom-dceo"
-   },
-   {
-    "id": "10627800",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Karnataka, IND",
-    "posted": "December 21, 2026",
-    "title": "Central Operations Support Executive, IN External Fulfillment",
-    "url": "https://www.amazon.jobs/en/jobs/10627800/central-operations-support-executive-in-external-fulfillment"
    }
   ],
-  "open_updated": "2026-12-31 02:58 UTC",
+  "open_updated": "2026-12-31 10:31 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -1441,6 +1450,11 @@
     "first_seen": "2026-12-06 08:17 UTC",
     "kind": "Fresher",
     "title": "Transportation Representative"
+   },
+   "10619095": {
+    "first_seen": "2026-12-31 10:31 UTC",
+    "kind": "SDE",
+    "title": "Software Development Engineer, RBS Tech"
    },
    "10619831": {
     "first_seen": "2026-12-06 08:17 UTC",
@@ -2372,6 +2386,11 @@
     "kind": "Fresher",
     "title": "Advertising Account Specialist, Amazon"
    },
+   "10637230": {
+    "first_seen": "2026-12-31 10:31 UTC",
+    "kind": "Fresher",
+    "title": "Process Assistant, Outbound"
+   },
    "10637301": {
     "first_seen": "2026-12-24 16:29 UTC",
     "kind": "Fresher",
@@ -2531,6 +2550,11 @@
     "first_seen": "2026-12-31 02:58 UTC",
     "kind": "Fresher",
     "title": "Visual Design Associate, GSS - Design Production"
+   },
+   "10639945": {
+    "first_seen": "2026-12-31 10:31 UTC",
+    "kind": "Fresher",
+    "title": "Risk Specialist, Inventory Trust"
    }
   }
  },
@@ -2691,7 +2715,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2026-12-31 02:58 UTC",
+  "open_updated": "2026-12-31 10:31 UTC",
   "seeded": [
    "SDE",
    "Fresher"

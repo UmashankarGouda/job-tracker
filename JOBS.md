@@ -1,14 +1,15 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-31 02:58 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2026-12-31 10:31 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (29)
 
-_Updated 2026-12-31 02:58 UTC_
+_Updated 2026-12-31 10:31 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
-| 🆕 [Software Development Engineer, Ship With Amazon](https://www.amazon.jobs/en/jobs/10639065/software-development-engineer-ship-with-amazon) | Hyderabad, Telangana, IND | December 30, 2026 | 2026-12-30 |
+| 🆕 [Software Development Engineer, RBS Tech](https://www.amazon.jobs/en/jobs/10619095/software-development-engineer-rbs-tech) | Bengaluru, Karnataka, IND | December 31, 2026 | 2026-12-31 |
+| [Software Development Engineer, Ship With Amazon](https://www.amazon.jobs/en/jobs/10639065/software-development-engineer-ship-with-amazon) | Hyderabad, Telangana, IND | December 30, 2026 | 2026-12-30 |
 | [Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS](https://www.amazon.jobs/en/jobs/10615119/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss) | Hyderabad, Telangana, IND | December 28, 2026 | 2026-12-28 |
 | [Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS](https://www.amazon.jobs/en/jobs/10615120/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss) | Hyderabad, Telangana, IND | December 24, 2026 | 2026-12-24 |
 | [Software Development Engineer, Alexa Kids Experience](https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience) | Hyderabad, Telangana, IND | December 22, 2026 | 2026-12-22 |
@@ -36,14 +37,15 @@ _Updated 2026-12-31 02:58 UTC_
 | [Software Development Engineer, ASA](https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa) | Bengaluru, Karnataka, IND | November 18, 2026 | 2026-12-06 |
 | [Software Development Engineer, Last Mile Platform Services, SDE](https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde) | Bengaluru, Karnataka, IND | November 18, 2026 | 2026-12-06 |
 | [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) | Hyderabad, Telangana, IND | November 11, 2026 | 2026-12-06 |
-| [Software Development Engineer, Alexa Connectivity Devices](https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices) | Bengaluru, Karnataka, IND | November  4, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (68)
+## 🎓 Amazon · Fresher (69)
 
-_Updated 2026-12-31 02:58 UTC_
+_Updated 2026-12-31 10:31 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
+| 🆕 [Risk Specialist, Inventory Trust](https://www.amazon.jobs/en/jobs/10639945/risk-specialist-inventory-trust) | Bengaluru, Karnataka, IND | December 31, 2026 | 2026-12-31 |
+| 🆕 [Process Assistant, Outbound](https://www.amazon.jobs/en/jobs/10637230/process-assistant-outbound) | Hyderabad, Telangana, IND | December 24, 2026 | 2026-12-31 |
 | 🆕 [Visual Design Associate, GSS - Design Production](https://www.amazon.jobs/en/jobs/10639791/visual-design-associate-gss-design-production) | Chennai, Tamil Nadu, IND | December 31, 2026 | 2026-12-31 |
 | 🆕 [Visual Design Associate, GSS - Design Production](https://www.amazon.jobs/en/jobs/10639793/visual-design-associate-gss-design-production) | Chennai, Tamil Nadu, IND | December 31, 2026 | 2026-12-31 |
 | 🆕 [Visual Design Associate, GSS - Design Production](https://www.amazon.jobs/en/jobs/10639792/visual-design-associate-gss-design-production) | Chennai, Tamil Nadu, IND | December 31, 2026 | 2026-12-31 |
@@ -101,7 +103,6 @@ _Updated 2026-12-31 02:58 UTC_
 | [Applied Scientist I, Prime Video Experiences Technology](https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology) | Bengaluru, Karnataka, IND | December 22, 2026 | 2026-12-22 |
 | [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10634090/quality-auditor-noc-vigil) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
 | [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10634075/quality-auditor-noc-vigil) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
-| [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10627800/central-operations-support-executive-in-external-fulfillment) | Karnataka, IND | December 21, 2026 | 2026-12-21 |
 | [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10634022/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
 | [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10634023/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
 | [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10634024/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
@@ -115,14 +116,14 @@ _Updated 2026-12-31 02:58 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2026-12-31 02:58 UTC_
+_Updated 2026-12-31 10:31 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (17)
 
-_Updated 2026-12-31 02:58 UTC_
+_Updated 2026-12-31 10:31 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
