@@ -1,14 +1,14 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2027-01-01 04:03 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2027-01-01 12:48 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (29)
 
-_Updated 2027-01-01 04:03 UTC_
+_Updated 2027-01-01 12:48 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
-| 🆕 [Software Development Engineer, RBS Tech](https://www.amazon.jobs/en/jobs/10619095/software-development-engineer-rbs-tech) | Bengaluru, Karnataka, IND | December 31, 2026 | 2026-12-31 |
+| [Software Development Engineer, RBS Tech](https://www.amazon.jobs/en/jobs/10619095/software-development-engineer-rbs-tech) | Bengaluru, Karnataka, IND | December 31, 2026 | 2026-12-31 |
 | [Software Development Engineer, Ship With Amazon](https://www.amazon.jobs/en/jobs/10639065/software-development-engineer-ship-with-amazon) | Hyderabad, Telangana, IND | December 30, 2026 | 2026-12-30 |
 | [Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS](https://www.amazon.jobs/en/jobs/10615119/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss) | Hyderabad, Telangana, IND | December 28, 2026 | 2026-12-28 |
 | [Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS](https://www.amazon.jobs/en/jobs/10615120/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss) | Hyderabad, Telangana, IND | December 24, 2026 | 2026-12-24 |
@@ -40,12 +40,12 @@ _Updated 2027-01-01 04:03 UTC_
 
 ## 🎓 Amazon · Fresher (69)
 
-_Updated 2027-01-01 04:03 UTC_
+_Updated 2027-01-01 12:48 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
-| 🆕 [Risk Specialist, Inventory Trust](https://www.amazon.jobs/en/jobs/10639945/risk-specialist-inventory-trust) | Bengaluru, Karnataka, IND | December 31, 2026 | 2026-12-31 |
-| 🆕 [Process Assistant, Outbound](https://www.amazon.jobs/en/jobs/10637230/process-assistant-outbound) | Hyderabad, Telangana, IND | December 24, 2026 | 2026-12-31 |
+| [Risk Specialist, Inventory Trust](https://www.amazon.jobs/en/jobs/10639945/risk-specialist-inventory-trust) | Bengaluru, Karnataka, IND | December 31, 2026 | 2026-12-31 |
+| [Process Assistant, Outbound](https://www.amazon.jobs/en/jobs/10637230/process-assistant-outbound) | Hyderabad, Telangana, IND | December 24, 2026 | 2026-12-31 |
 | [Visual Design Associate, GSS - Design Production](https://www.amazon.jobs/en/jobs/10639791/visual-design-associate-gss-design-production) | Chennai, Tamil Nadu, IND | December 31, 2026 | 2026-12-31 |
 | [Visual Design Associate, GSS - Design Production](https://www.amazon.jobs/en/jobs/10639793/visual-design-associate-gss-design-production) | Chennai, Tamil Nadu, IND | December 31, 2026 | 2026-12-31 |
 | [Visual Design Associate, GSS - Design Production](https://www.amazon.jobs/en/jobs/10639792/visual-design-associate-gss-design-production) | Chennai, Tamil Nadu, IND | December 31, 2026 | 2026-12-31 |
@@ -116,14 +116,14 @@ _Updated 2027-01-01 04:03 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2027-01-01 04:03 UTC_
+_Updated 2027-01-01 12:48 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (17)
 
-_Updated 2027-01-01 04:03 UTC_
+_Updated 2027-01-01 12:48 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
