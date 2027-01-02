@@ -309,6 +309,33 @@
     "url": "https://www.amazon.jobs/en/jobs/10637303/sps-associate-sps"
    },
    {
+    "id": "10639110",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "January  2, 2027",
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10639110/associate-ml-data-operations-go-ai-operations"
+   },
+   {
+    "id": "10639109",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "January  2, 2027",
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10639109/associate-ml-data-operations-go-ai-operations"
+   },
+   {
+    "id": "10639107",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Bengaluru, Karnataka, IND",
+    "posted": "January  2, 2027",
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10639107/associate-ml-data-operations-go-ai-operations"
+   },
+   {
     "id": "10636423",
     "kind": "Fresher",
     "level": "",
@@ -316,6 +343,15 @@
     "posted": "December 23, 2026",
     "title": "Investigation Associate, Middle Mile Product & Technology",
     "url": "https://www.amazon.jobs/en/jobs/10636423/investigation-associate-middle-mile-product-technology"
+   },
+   {
+    "id": "10639103",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Delhi, IND",
+    "posted": "January  2, 2027",
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10639103/associate-ml-data-operations-go-ai-operations"
    },
    {
     "id": "10637186",
@@ -471,6 +507,24 @@
     "url": "https://www.amazon.jobs/en/jobs/10637714/training-specialist-last-mile-training-team"
    },
    {
+    "id": "10639113",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Kolkata, West Bengal, IND",
+    "posted": "January  2, 2027",
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10639113/associate-ml-data-operations-go-ai-operations"
+   },
+   {
+    "id": "10639114",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Chennai, Tamil Nadu, IND",
+    "posted": "January  2, 2027",
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10639114/associate-ml-data-operations-go-ai-operations"
+   },
+   {
     "id": "10639796",
     "kind": "Fresher",
     "level": "",
@@ -606,6 +660,15 @@
     "url": "https://www.amazon.jobs/en/jobs/10636344/packaging-associate-s-in-packaging"
    },
    {
+    "id": "10639843",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Andhra Pradesh, IND",
+    "posted": "January  2, 2027",
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10639843/associate-ml-data-operations-go-ai-operations"
+   },
+   {
     "id": "10639802",
     "kind": "Fresher",
     "level": "",
@@ -613,6 +676,33 @@
     "posted": "December 31, 2026",
     "title": "Visual Design Associate, Global Shared Services - Prime Video",
     "url": "https://www.amazon.jobs/en/jobs/10639802/visual-design-associate-global-shared-services-prime-video"
+   },
+   {
+    "id": "10639841",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Kolkata, West Bengal, IND",
+    "posted": "January  2, 2027",
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10639841/associate-ml-data-operations-go-ai-operations"
+   },
+   {
+    "id": "10639844",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Andhra Pradesh, IND",
+    "posted": "January  2, 2027",
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10639844/associate-ml-data-operations-go-ai-operations"
+   },
+   {
+    "id": "10639836",
+    "kind": "Fresher",
+    "level": "",
+    "location": "Hyderabad, Telangana, IND",
+    "posted": "January  2, 2027",
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10639836/associate-ml-data-operations-go-ai-operations"
    },
    {
     "id": "10634076",
@@ -874,18 +964,9 @@
     "posted": "December 17, 2026",
     "title": "Data Center Engineering Operations Engineer, BOM  DCEO",
     "url": "https://www.amazon.jobs/en/jobs/10631771/data-center-engineering-operations-engineer-bom-dceo"
-   },
-   {
-    "id": "10627800",
-    "kind": "Fresher",
-    "level": "",
-    "location": "Karnataka, IND",
-    "posted": "December 21, 2026",
-    "title": "Central Operations Support Executive, IN External Fulfillment",
-    "url": "https://www.amazon.jobs/en/jobs/10627800/central-operations-support-executive-in-external-fulfillment"
    }
   ],
-  "open_updated": "2027-01-02 08:32 UTC",
+  "open_updated": "2027-01-02 15:51 UTC",
   "seeded": [
    "SDE",
    "Fresher"
@@ -2486,8 +2567,38 @@
     "kind": "SDE",
     "title": "Software Development Engineer, Ship With Amazon"
    },
+   "10639103": {
+    "first_seen": "2027-01-02 15:51 UTC",
+    "kind": "Fresher",
+    "title": "Associate, ML Data Operations, GO-AI Operations"
+   },
    "10639106": {
     "first_seen": "2026-12-30 16:34 UTC",
+    "kind": "Fresher",
+    "title": "Associate, ML Data Operations, GO-AI Operations"
+   },
+   "10639107": {
+    "first_seen": "2027-01-02 15:51 UTC",
+    "kind": "Fresher",
+    "title": "Associate, ML Data Operations, GO-AI Operations"
+   },
+   "10639109": {
+    "first_seen": "2027-01-02 15:51 UTC",
+    "kind": "Fresher",
+    "title": "Associate, ML Data Operations, GO-AI Operations"
+   },
+   "10639110": {
+    "first_seen": "2027-01-02 15:51 UTC",
+    "kind": "Fresher",
+    "title": "Associate, ML Data Operations, GO-AI Operations"
+   },
+   "10639113": {
+    "first_seen": "2027-01-02 15:51 UTC",
+    "kind": "Fresher",
+    "title": "Associate, ML Data Operations, GO-AI Operations"
+   },
+   "10639114": {
+    "first_seen": "2027-01-02 15:51 UTC",
     "kind": "Fresher",
     "title": "Associate, ML Data Operations, GO-AI Operations"
    },
@@ -2550,6 +2661,26 @@
     "first_seen": "2026-12-31 02:58 UTC",
     "kind": "Fresher",
     "title": "Visual Design Associate, GSS - Design Production"
+   },
+   "10639836": {
+    "first_seen": "2027-01-02 15:51 UTC",
+    "kind": "Fresher",
+    "title": "Associate, ML Data Operations, GO-AI Operations"
+   },
+   "10639841": {
+    "first_seen": "2027-01-02 15:51 UTC",
+    "kind": "Fresher",
+    "title": "Associate, ML Data Operations, GO-AI Operations"
+   },
+   "10639843": {
+    "first_seen": "2027-01-02 15:51 UTC",
+    "kind": "Fresher",
+    "title": "Associate, ML Data Operations, GO-AI Operations"
+   },
+   "10639844": {
+    "first_seen": "2027-01-02 15:51 UTC",
+    "kind": "Fresher",
+    "title": "Associate, ML Data Operations, GO-AI Operations"
    },
    "10639945": {
     "first_seen": "2026-12-31 10:31 UTC",
@@ -2715,7 +2846,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer"
    }
   ],
-  "open_updated": "2027-01-02 08:32 UTC",
+  "open_updated": "2027-01-02 15:51 UTC",
   "seeded": [
    "SDE",
    "Fresher"

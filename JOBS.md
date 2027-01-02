@@ -1,10 +1,10 @@
 # Open jobs
 
-Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2027-01-02 08:32 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
+Every open job the tracker currently matches, newest first. Refreshed every 15 minutes (last run 2027-01-02 15:51 UTC). 🆕 = found in the last 24 hours. Tap a role to open it.
 
 ## 💻 Amazon · SDE (29)
 
-_Updated 2027-01-02 08:32 UTC_
+_Updated 2027-01-02 15:51 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
@@ -38,12 +38,22 @@ _Updated 2027-01-02 08:32 UTC_
 | [Software Development Engineer, Last Mile Platform Services, SDE](https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde) | Bengaluru, Karnataka, IND | November 18, 2026 | 2026-12-06 |
 | [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) | Hyderabad, Telangana, IND | November 11, 2026 | 2026-12-06 |
 
-## 🎓 Amazon · Fresher (69)
+## 🎓 Amazon · Fresher (78)
 
-_Updated 2027-01-02 08:32 UTC_
+_Updated 2027-01-02 15:51 UTC_
 
 | Role | Location | Posted | Tracker found |
 |---|---|---|---|
+| 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639110/associate-ml-data-operations-go-ai-operations) | Bengaluru, Karnataka, IND | January  2, 2027 | 2027-01-02 |
+| 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639109/associate-ml-data-operations-go-ai-operations) | Bengaluru, Karnataka, IND | January  2, 2027 | 2027-01-02 |
+| 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639107/associate-ml-data-operations-go-ai-operations) | Bengaluru, Karnataka, IND | January  2, 2027 | 2027-01-02 |
+| 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639103/associate-ml-data-operations-go-ai-operations) | Delhi, IND | January  2, 2027 | 2027-01-02 |
+| 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639113/associate-ml-data-operations-go-ai-operations) | Kolkata, West Bengal, IND | January  2, 2027 | 2027-01-02 |
+| 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639114/associate-ml-data-operations-go-ai-operations) | Chennai, Tamil Nadu, IND | January  2, 2027 | 2027-01-02 |
+| 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639843/associate-ml-data-operations-go-ai-operations) | Andhra Pradesh, IND | January  2, 2027 | 2027-01-02 |
+| 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639841/associate-ml-data-operations-go-ai-operations) | Kolkata, West Bengal, IND | January  2, 2027 | 2027-01-02 |
+| 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639844/associate-ml-data-operations-go-ai-operations) | Andhra Pradesh, IND | January  2, 2027 | 2027-01-02 |
+| 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639836/associate-ml-data-operations-go-ai-operations) | Hyderabad, Telangana, IND | January  2, 2027 | 2027-01-02 |
 | [Risk Specialist, Inventory Trust](https://www.amazon.jobs/en/jobs/10639945/risk-specialist-inventory-trust) | Bengaluru, Karnataka, IND | December 31, 2026 | 2026-12-31 |
 | [Process Assistant, Outbound](https://www.amazon.jobs/en/jobs/10637230/process-assistant-outbound) | Hyderabad, Telangana, IND | December 24, 2026 | 2026-12-31 |
 | [Visual Design Associate, GSS - Design Production](https://www.amazon.jobs/en/jobs/10639791/visual-design-associate-gss-design-production) | Chennai, Tamil Nadu, IND | December 31, 2026 | 2026-12-31 |
@@ -102,7 +112,6 @@ _Updated 2027-01-02 08:32 UTC_
 | [Data Center Logistics Specialist, Data Center Logistics Specialist](https://www.amazon.jobs/en/jobs/10634968/data-center-logistics-specialist-data-center-logistics-specialist) | Mumbai, Maharashtra, IND | December 22, 2026 | 2026-12-22 |
 | [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10634090/quality-auditor-noc-vigil) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
 | [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10634075/quality-auditor-noc-vigil) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
-| [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10627800/central-operations-support-executive-in-external-fulfillment) | Karnataka, IND | December 21, 2026 | 2026-12-21 |
 | [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10634022/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
 | [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10634023/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
 | [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10634024/system-development-engineer-amazon-global-logistics) | Hyderabad, Telangana, IND | December 21, 2026 | 2026-12-21 |
@@ -116,14 +125,14 @@ _Updated 2027-01-02 08:32 UTC_
 
 ## 💻 Google · SDE (0)
 
-_Updated 2027-01-02 08:32 UTC_
+_Updated 2027-01-02 15:51 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
 
 ## 🎓 Google · Fresher (17)
 
-_Updated 2027-01-02 08:32 UTC_
+_Updated 2027-01-02 15:51 UTC_
 
 | Role | Location | Level | Tracker found |
 |---|---|---|---|
